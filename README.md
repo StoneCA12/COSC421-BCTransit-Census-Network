@@ -1,5 +1,4 @@
 # COSC421-BCTransit-Census-Network
-# COSC421-BCTransit-Census-Network
 
 Network analysis of the BC Transit systems in **Kelowna, Kamloops, and Vernon** (COSC 421, UBC Okanagan).
 Each system is modelled as a directed, weighted stop network for a typical **weekday** and a **Sunday**, and combined with 2021 Census data on income and population density to study accessibility, resilience, and equity.
