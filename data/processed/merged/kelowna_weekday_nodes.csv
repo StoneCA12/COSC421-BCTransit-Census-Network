@@ -1,0 +1,855 @@
+"stop_id","stop_name","lat","lon","n_original_stops"
+"102728","Spall Rd at Bernard Ave",49.88798,-119.45463,1
+"102853","Queensway Exchange Bay B",49.88742,-119.4959,1
+"102854","Queensway Exchange Bay J",49.88738,-119.49474,1
+"102855","Queensway Exchange Bay I",49.88738,-119.49449,1
+"102856","Queensway Exchange Bay H",49.88739,-119.49419,1
+"102857","Queensway Exchange Bay G",49.88736,-119.49393,1
+"102858","Queensway Exchange Bay F",49.88725,-119.49405,1
+"102859","Queensway Exchange Bay E",49.88726,-119.49432,1
+"102860","Queensway Exchange Bay D",49.88726,-119.4946,1
+"102861","Queensway Exchange Bay C",49.88726,-119.49483,1
+"102862","Queensway Exchange Bay A",49.88742,-119.49615,1
+"102863","Rutland Rd N at Sumac Rd E",49.90388,-119.38677,1
+"102865","Water St at Doyle Ave",49.88923,-119.49651,1
+"102866","Doyle Ave at Saint Paul St",49.88895,-119.4915,1
+"102867","Doyle Ave at Bertram St",49.88904,-119.49058,1
+"102868","Water St at Leon Ave",49.88467,-119.49665,1
+"102869","Water St at Leon Ave",49.8842,-119.49635,1
+"102870","Water St at Cawston Ave",49.89209,-119.49652,1
+"102874","Bernard Ave at Bertram St",49.88637,-119.48987,1
+"102875","Richter St at Lawrence Ave",49.88563,-119.48856,1
+"102877","Bernard Ave at Richter St",49.88628,-119.48818,1
+"102879","Richter St at Wilson Ave",49.89102,-119.48855,1
+"102880","Richter St at Fuller Ave",49.89061,-119.48841,1
+"102881","Pandosy St at Buckland Ave",49.881505,-119.49502,2
+"102882","Leon Ave at Richter St",49.884495,-119.48678,2
+"102886","Richter St at DeHart Ave",49.88206,-119.488515,2
+"102888","Ellis St at Industrial Ave",49.89581,-119.49349,1
+"102889","Bernard Ave at Ethel St",49.88636,-119.48312,1
+"102890","Leon Ave at Ethel St",49.884485,-119.483775,2
+"102892","Pandosy St at Sutherland Ave",49.8797,-119.49357,1
+"102893","Bernard Ave at Ethel St",49.88627,-119.48235,1
+"102894","Cawston Ave at Ethel St",49.89168,-119.48331,1
+"102895","Richter St at Gaston Ave",49.89568,-119.48854,1
+"102896","Pandosy St at Sutherland Ave",49.87905,-119.49294,1
+"102897","Richter St at Sutherland Ave",49.88004,-119.48842,1
+"102898","Cawston Ave at Ethel St",49.89159,-119.48234,1
+"102899","Sutherland Ave at Richter St",49.87981,-119.48813,1
+"102900","Bernard Ave at Graham St",49.886345,-119.479965,2
+"102901","Ellis St at Recreation Ave",49.89799,-119.49346,1
+"102903","Cawston Ave at Graham St",49.89167,-119.48059,1
+"102905","Graham St at Clement Ave",49.89325,-119.47988,2
+"102906","Sutherland Ave at Ethel St",49.87987,-119.4831,1
+"102907","Bernard Ave at Gordon Dr",49.886345,-119.478035,2
+"102910","Pandosy St at Cadder Ave",49.87673,-119.49122,1
+"102911","Ellis St at Roanoke Ave",49.89957,-119.49347,1
+"102912","Sutherland Ave at Ethel St",49.87979,-119.48227,1
+"102913","Richter St at Bay Ave",49.89928,-119.48853,1
+"102914","Pandosy St at Cadder Ave",49.87589,-119.4913,1
+"102915","Bernard Ave at Gordon Dr",49.88625,-119.47605,1
+"102916","Lawrence Ave at Gordon Dr",49.8853,-119.4761,2
+"102919","Ellis St at Okanagan Blvd",49.90105,-119.49342,1
+"102920","Sutherland Ave at Lequime St",49.87978,-119.47865,1
+"102921","Bernard Ave at D'Anjou St",49.886335,-119.474225,2
+"102922","Richter St at Okanagan Blvd",49.90119,-119.48853,1
+"102924","Ellis St at Oxford Ave",49.90187,-119.49319,1
+"102925","Lawrence Ave at Kelglen Cres",49.885275,-119.47304,2
+"102927","Sutherland Ave at Gordon Dr",49.88026,-119.47594,1
+"102928","Kelowna General Hospital Bay A",49.87391,-119.49134,1
+"102929","Springfield Rd at Ethel St",49.87645,-119.48061,1
+"102930","Kelowna General Hospital Bay C",49.87353,-119.49118,1
+"102931","Sutherland Ave at Gordon Dr",49.88017,-119.47525,1
+"102932","Cambridge Ave at Ellis St",49.9035,-119.4924,1
+"102933","Bernard Ave at Richmond St",49.886325,-119.47111,2
+"102934","Cambridge Ave at Kingsway",49.90348,-119.49063,1
+"102935","Richter St at Cambridge Ave",49.90303,-119.48852,1
+"102937","Lawrence Ave at Richmond St",49.885265,-119.470455,2
+"102938","Sutherland Ave at Capri St",49.88017,-119.47325,1
+"102939","Gordon Dr at Springfield Rd",49.87646,-119.47723,1
+"102941","Springfield Rd at Gordon Dr",49.8768,-119.47659,1
+"102944","Sutherland Ave at Pacific Crt",49.88025,-119.47239,1
+"102945","Sutherland Ave at Pacific Crt",49.88017,-119.4713,1
+"102948","Lawrence Ave at Lakeview St",49.88532,-119.46744,1
+"102950","Springfield Rd at Wilkinson St",49.8771,-119.47202,1
+"102951","Lawrence Ave at Alta Vista Rd",49.88522,-119.46664,1
+"102952","Pandosy St at Morrison Ave",49.86934,-119.49134,1
+"102953","Bernard Ave at Highland Dr S",49.88635,-119.46602,1
+"102954","Springfield Rd at Wilkinson St",49.8769,-119.47106,1
+"102956","Pandosy St at Patterson Ave",49.8686,-119.49115,1
+"102957","Sutherland Ave at Chandler St",49.88024,-119.46766,1
+"102958","Gordon Dr at Guisachan Rd",49.87245,-119.47608,1
+"102959","Clifton Rd at Hartwick St",49.89376,-119.465825,2
+"102961","Pandosy St at Patterson Ave",49.86803,-119.49133,1
+"102962","Burtch Rd at Kelglen Cres",49.88292,-119.465075,2
+"102964","Bernard Ave at Noble Crt",49.88634,-119.46366,1
+"102965","Clifton Rd at Lambert Ave",49.8959,-119.4659,1
+"102966","Clifton Rd at Lambert Ave",49.89544,-119.46565,1
+"102968","Clifton Rd at Lynwood Cres",49.89726,-119.46588,1
+"102969","Lawrence Ave at Burtch Rd",49.884475,-119.462905,2
+"102970","Burtch Rd at Dickson Ave",49.87844,-119.46587,1
+"102973","Springfield Rd at Burtch Rd",49.87707,-119.46632,1
+"102974","Bernard Ave at Burtch Rd",49.88654,-119.46173,1
+"102975","Bernard Ave at Cherry Cres W",49.887,-119.46121,1
+"102976","Pandosy St at Raymer Ave",49.86571,-119.49129,1
+"102977","High Rd at Glengarry St",49.89773,-119.46413,1
+"102978","Gordon Dr at Cameron Ave",49.86989,-119.47471,1
+"102979","Springfield Rd at Burtch Rd",49.87673,-119.46501,1
+"102982","Pandosy St at Groves Ave",49.86339,-119.49129,1
+"102984","Pandosy St at Groves Ave",49.86394,-119.49115,1
+"102985","Harvey Ave at Parkinson Stn",49.88182,-119.45904,1
+"102986","Springfield Rd at Dayton St",49.87693,-119.46171,1
+"102987","High Rd at Tronson Dr",49.89847,-119.46225,1
+"102988","High Rd at Tronson Dr",49.89915,-119.46132,1
+"102989","Harvey Ave at Parkinson Stn",49.88204,-119.45807,1
+"102991","Bernard Ave at Dilworth Cres",49.8884,-119.45621,1
+"102993","Parkinson Way at Ufton Crt",49.883125,-119.45614,2
+"102995","Pandosy St at K.L.O. Rd",49.86229,-119.49117,1
+"102996","Springfield Rd at Kirschner Rd",49.87694,-119.45876,1
+"102997","K.L.O. Rd at Lakeshore Rd",49.86196,-119.49084,1
+"102998","Rutland Rd N at Klassen Rd",49.90721,-119.38669,1
+"102999","Lakeshore Rd at Cedar Ave",49.86167,-119.49131,1
+"103000","Glenmore Rd at Dilworth Cres",49.88976,-119.45456,1
+"103004","Springfield Rd at Kirschner Rd",49.87677,-119.45797,1
+"103005","High Rd at Kennedy St",49.90041,-119.45849,1
+"103006","Gordon Dr at Raymer Ave",49.86463,-119.47438,1
+"103007","Glenmore Rd at Highland Dr N",49.89402,-119.45454,1
+"103008","Glenmore Dr at Highland Dr N",49.89407,-119.45415,1
+"103009","Enterprise Way at Spall Rd",49.88407,-119.45354,1
+"103010","High Rd at Kennedy St",49.90041,-119.45754,1
+"103011","Spall Rd at Windsor Rd",49.88042,-119.4547,1
+"103012","Spall Rd at Windsor Rd",49.88087,-119.45438,1
+"103013","Glenmore Rd at Mountain Ave",49.89592,-119.45449,1
+"103014","Springfield Rd at Spall Rd",49.8772,-119.45597,1
+"103015","Enterprise Way at Spall Rd",49.88415,-119.4529,1
+"103016","South Pandosy Exchange Bay A",49.8604,-119.49115,1
+"103018","Spall Rd at Kent Rd",49.87876,-119.45458,2
+"103020","K.L.O. Rd at Casorso Rd",49.86093,-119.48492,1
+"103022","Mission Rec Exchange Bay B",49.83693,-119.48062,1
+"103023","Mission Rec Exchange Bay C",49.8366,-119.48062,1
+"103025","South Pandosy Exchange Bay B",49.86026,-119.49128,1
+"103026","Glenmore Dr at Mountain Ave",49.89679,-119.45408,1
+"103027","Westside Rd at Nancee Way",49.88307,-119.53813,1
+"103028","Okanagan College Exchange Bay A",49.86127,-119.47932,1
+"103029","Clement Ave at Cerise Dr",49.89239,-119.47059,1
+"103030","Okanagan College Exchange Bay B",49.86105,-119.47988,1
+"103031","Clement Ave at Cerise Dr",49.89277,-119.47138,1
+"103033","Springfield Rd at Spall Rd",49.87716,-119.45386,1
+"103035","Glenmore Rd at High Rd",49.89996,-119.45438,1
+"103036","Enterprise Way at Enterprise Crt",49.88316,-119.45031,1
+"103038","K.L.O. Rd at Gordon Dr",49.86091,-119.47554,1
+"103039","Lanfranco Rd at Lakeshore Rd",49.85815,-119.4903,1
+"103041","Glenmore Rd at Summit Dr",49.90187,-119.45352,1
+"103042","K.L.O. Rd at Holland Rd",49.861,-119.47264,2
+"103043","Westside Rd at Bear Creek Rd",49.89228,-119.54262,1
+"103044","Lakeshore Rd at Lanfranco Rd",49.85714,-119.49113,1
+"103046","Enterprise Way at Hardy St",49.88332,-119.44811,1
+"103047","Westside Rd at Westpoint Park",49.88551,-119.54411,1
+"103048","Glenmore Rd at Glenmeadows Rd",49.904025,-119.453165,2
+"103049","Hwy 97 N at Banks Stn",49.88563,-119.42664,1
+"103050","Enterprise Way at Hardy St",49.88325,-119.44694,1
+"103052","Summit Dr at Valley Rd",49.901155,-119.450225,2
+"103054","K.L.O. Rd at St Amand Rd",49.86099,-119.46653,2
+"103056","Springfield Rd at Barlee Rd",49.87727,-119.44759,2
+"103058","Enterprise Way at Cooper Rd",49.883285,-119.44448,2
+"103061","Harvey Ave at Cooper Stn - Orchard Park",49.88202,-119.44467,1
+"103062","Lakeshore Rd at Richter St",49.854815,-119.489955,2
+"103063","Bear Creek Rd at McNaughton Rd",49.89299,-119.54761,1
+"103065","Boucherie Rd at Carrall Rd",49.82514,-119.60949,1
+"103066","Parkinson Rd at Bear Creek Rd",49.89893,-119.54703,1
+"103067","Harvey Ave at Cooper Stn - Orchard Park",49.88176,-119.44216,1
+"103069","Orchard Park Exchange Bay A",49.88025,-119.44247,1
+"103070","Orchard Park Exchange Bay B",49.88041,-119.44248,1
+"103071","Orchard Park Exchange Bay C",49.88056,-119.44248,1
+"103072","Orchard Park Exchange Bay D",49.88065,-119.44234,1
+"103073","Orchard Park Exchange Bay E",49.8805,-119.44234,1
+"103075","Orchard Park Exchange Bay F",49.88037,-119.44234,1
+"103076","Enterprise Way at Cooper Rd",49.88322,-119.44167,1
+"103077","Orchard Park Exchange Bay H",49.87962,-119.44228,1
+"103078","Boucherie Rd at Hayman Rd",49.87266,-119.5447,1
+"103079","Orchard Park Exchange Bay G",49.88008,-119.44231,1
+"103080","Glenmore Rd at Yates Rd",49.90911,-119.4509,1
+"103081","McCurdy Rd at Alsgard St",49.90129,-119.40612,1
+"103082","Summit Dr at Denali Dr",49.89883,-119.44257,1
+"103083","Summit Dr at Denali Dr",49.89841,-119.44231,1
+"103084","K.L.O. Rd at Benvoulin Rd West Side",49.86104,-119.45854,1
+"103087","Glenmore Rd at Yates Rd",49.90967,-119.45011,1
+"103088","K.L.O. Rd at Benvoulin Rd West Side",49.86088,-119.45995,1
+"103089","Summit Dr at Lillooet Cres W",49.89569,-119.43997,1
+"103090","Yates Rd at Glenmore Rd",49.90895,-119.44894,1
+"103091","Lakeshore Rd at Bechard Rd",49.85151,-119.4869,2
+"103092","Enterprise Way at Dilworth Dr",49.88331,-119.43862,1
+"103094","Parkinson Rd at Westlake Rd",49.89125,-119.55277,1
+"103095","Summit Dr at Chilcotin Cres",49.89592,-119.43912,1
+"103096","Dilworth Dr at Leckie Pl",49.88699,-119.43781,1
+"103097","Springfield Rd at Benvoulin Crt",49.87734,-119.44014,1
+"103098","Yates Rd at Valley Rd",49.90866,-119.44724,1
+"103099","Dilworth Dr at Leckie Rd",49.887,-119.43767,1
+"103101","Dilworth Dr at Enterprise Way",49.884445,-119.43771,2
+"103103","Glenmore Rd at Watson Rd",49.91122,-119.44942,1
+"103104","Glenmore Rd at Cross Rd",49.9224,-119.43994,1
+"103105","Enterprise Way at Dilworth Dr",49.88322,-119.43689,1
+"103107","Glenmore Rd at Watson Rd",49.91165,-119.44873,1
+"103108","Dilworth Dr at Baron Rd",49.8789,-119.43703,1
+"103110","Westlake Rd at Keloka Way",49.88711,-119.55568,1
+"103111","Summit Dr at Skeena Dr",49.8986,-119.43643,1
+"103113","Lakeshore Rd at Barrera Rd",49.84881,-119.486255,2
+"103114","K.L.O. Rd at Como Rd",49.86091,-119.45055,1
+"103115","Westlake Rd at Horizon Dr",49.88503,-119.55698,1
+"103116","K.L.O. Rd at Como Rd",49.86104,-119.44997,1
+"103117","Summit Dr at Skeena Dr",49.89885,-119.43561,1
+"103118","Dilworth Dr at Omineca Pl",49.8912,-119.43322,1
+"103121","Baron Rd at Underhill St",49.87958,-119.43414,1
+"103122","Enterprise Way at Leckie Rd",49.88404,-119.43275,1
+"103123","Dilworth Dr at Omineca Pl",49.89152,-119.43264,1
+"103125","Baron Rd at Underhill St",49.87964,-119.43327,1
+"103126","Enterprise Way at Leckie Rd",49.88561,-119.43186,1
+"103127","Enterprise Way at Hunter Rd",49.88592,-119.43166,1
+"103128","Summit Dr at Lillooet Cres",49.89927,-119.43362,1
+"103129","Summit Dr at Lillooet Cres E",49.89936,-119.43308,1
+"103130","Springfield Rd at Durnin Rd",49.87779,-119.43249,1
+"103131","Glenmore Rd at Ballou Rd",49.91564,-119.44633,1
+"103132","Cross Rd at Glenmore Rd",49.92343,-119.44008,1
+"103133","Lakeshore Rd at Cook Rd",49.84624,-119.48736,1
+"103134","Anders Rd at Thacker Dr",49.859975,-119.54559,2
+"103136","Glenmore Rd at Kane Rd",49.91616,-119.44563,1
+"103138","Springfield Rd at Durnin Rd",49.87814,-119.43089,1
+"103139","Lakeshore Rd at Cook Rd",49.84517,-119.48784,1
+"103140","Kane Rd at Drysdale Blvd",49.91535,-119.44385,1
+"103141","Enterprise Way at Banks Rd",49.88868,-119.42863,1
+"103142","Baron Rd at Leckie Rd",49.882475,-119.42865,2
+"103143","Summit Dr at Purcell Dr",49.89963,-119.43066,1
+"103145","Dilworth Dr at Cascade Pl",49.892815,-119.428135,2
+"103146","K.L.O. Rd at Spiers Rd",49.86053,-119.44232,2
+"103148","Summit Dr at Nahanni Pl",49.89991,-119.4301,1
+"103151","Lakeshore Rd at Truswell Rd",49.843885,-119.48782,2
+"103153","Black Mountain Dr at Large Ave",49.87201,-119.34848,1
+"103154","Glenmore Rd at Dallas Rd",49.91798,-119.44468,1
+"103156","Springfield Rd at Leckie Rd",49.87964,-119.42761,1
+"103159","Glenmore Rd at Dallas Rd",49.91841,-119.44403,1
+"103160","Thacker Dr at Douglas Rd",49.8564,-119.54544,1
+"103161","Westlake Rd at Starlight Cres",49.87915,-119.56426,1
+"103162","Boucherie Rd at Stuart Rd",49.86412,-119.5551,1
+"103163","Anders Rd at Olalla Rd",49.86016,-119.55063,1
+"103164","Anders Rd at Olalla Rd",49.86031,-119.55198,1
+"103165","Enterprise Way at Powick Rd",49.89028,-119.42541,1
+"103166","1000 Blk Dilworth Dr",49.89692,-119.42629,1
+"103167","Thacker Dr at Douglas Rd",49.85579,-119.5457,1
+"103168","Summit Dr at Dilworth Dr",49.898755,-119.4268,2
+"103169","1900 Blk Baron Rd",49.8837,-119.42518,1
+"103171","Baron Rd at Banks Rd",49.88431,-119.42479,1
+"103172","1000 Blk Dilworth Dr",49.89653,-119.426,1
+"103173","Westlake Rd at Caledonia Way",49.87347,-119.56304,1
+"103174","Hwy 97 N at Banks Stn",49.88688,-119.42413,1
+"103178","Westlake Rd at Rosewood Dr",49.8777,-119.5663,1
+"103180","Hudson Rd at Boucherie Rd",49.8624,-119.55669,2
+"103181","Thacker Dr at Collens Hill Rd",49.85383,-119.545785,2
+"103184","Baron Rd at Spedding Crt",49.88633,-119.42192,2
+"103185","Lakeshore Rd at Bluebird Rd",49.84032,-119.48865,1
+"103188","Lakeshore Rd at Lexington Dr",49.84046,-119.48847,1
+"103189","Springfield Rd at Parkview Cres",49.880515,-119.421745,2
+"103192","Hwy 33 E at Rutland Rd N",49.8891,-119.38773,1
+"103193","Rutland Exchange Bay A",49.89064,-119.39239,1
+"103195","Thacker Dr at Beverly Pl",49.85252,-119.54781,1
+"103197","Thacker Dr at Beverly Pl",49.85268,-119.54852,1
+"103198","Lynrick Rd at Loseth Rd",49.86761,-119.35336,1
+"103201","Ziprick Rd at Terai Rd",49.88818,-119.41757,2
+"103202","Springfield Rd at Ziprick Rd",49.880485,-119.418475,2
+"103203","Valley at Longhill",49.91993,-119.43419,1
+"103206","Snowsell St at Cross Rd",49.92446,-119.44177,1
+"103214","Lakeshore Rd at Lequime Rd",49.83651,-119.48721,1
+"103215","Enterprise Way at Hwy 97",49.8955,-119.41605,1
+"103216","Ogden Rd at Boucherie Rd",49.85294,-119.555645,2
+"103219","Alhambra Dr at Brentwood Rd",49.86202,-119.5669,2
+"103221","Hwy 33 W at Nickel Rd",49.88912,-119.4134,1
+"103222","Hwy 33 W at Taylor Rd",49.88903,-119.41316,1
+"103226","Snowsell St at Porthill Dr",49.92719,-119.43902,1
+"103227","Springfield Rd at Graham Rd",49.87976,-119.41336,1
+"103230","1400 Blk Stevens Rd",49.86627,-119.57189,1
+"103231","K.L.O. Rd at McCulloch Rd",49.85963,-119.42418,2
+"103233","Brentwood Rd at Denny Crt",49.861225,-119.56928,2
+"103235","Springfield Rd at Gerstmar Rd",49.87881,-119.41188,1
+"103236","Union Rd at Wyndham Cres",49.92785,-119.43703,1
+"103239","Boucherie Rd at Montigny Rd",49.84895,-119.55707,1
+"103240","Hwy 33 W at Kneller Rd",49.88913,-119.41001,1
+"103243","Union Rd at Valley Rd N",49.9254,-119.43203,1
+"103244","Boucherie Rd at Montigny Rd",49.84871,-119.55757,1
+"103245","Hwy 33 W at Gerstmar Rd",49.88904,-119.40886,1
+"103246","Gerstmar Rd at Thompson Rd",49.879035,-119.40948,2
+"103248","Lakeshore Rd at Old Meadows Rd",49.83198,-119.48779,1
+"103249","Brentwood Rd at Applewood Rd",49.861415,-119.57257,2
+"103251","Ross Rd at Stevens Rd",49.86582,-119.57582,1
+"103252","Graham Rd at Gerstmar Rd",49.88176,-119.40874,1
+"103253","Graham Rd at Irma Rd",49.88185,-119.40857,1
+"103256","Hwy 97 N at McCurdy Stn",49.90021,-119.41008,1
+"103257","Gordon Dr at Welke Rd",49.83149,-119.48334,1
+"103258","Ross Rd at Western Rd",49.86368,-119.57583,1
+"103260","Hwy 33 W at Bryden Rd",49.88912,-119.40635,1
+"103261","Brentwood Rd at Vista Way",49.8614,-119.57523,1
+"103262","Ross Rd at Brentwood Rd",49.86189,-119.57587,1
+"103263","Hwy 97 N at McCurdy Stn",49.90245,-119.40752,1
+"103264","Hwy 33 W at Davie Rd",49.88903,-119.40539,1
+"103265","Ross Rd at Brentwood Rd",49.86081,-119.5774,1
+"103266","Boucherie Rd at Gregory Rd",49.84694,-119.55991,1
+"103268","Boucherie Rd at Gregory Rd",49.84647,-119.56099,1
+"103271","Graham Rd at Matt Rd",49.88186,-119.40343,1
+"103272","Lakeshore Rd at Simeon Crt",49.82834,-119.48876,2
+"103274","Hwy 33 W at Franklyn Rd",49.88911,-119.40301,1
+"103277","Graham Rd at Matt Rd",49.88177,-119.40282,1
+"103278","Hwy 33 W at Barber Rd",49.88902,-119.4018,1
+"103279","Ross Rd at Applegreen Crt",49.86079,-119.580105,2
+"103283","McCurdy Rd at Mayfair Rd",49.90129,-119.40309,1
+"103285","McCulloch Rd at Hart Rd",49.85346,-119.41668,1
+"103286","McCulloch Rd at Hart Rd",49.85344,-119.41593,1
+"103287","Leathead Rd at Franklyn Rd",49.895365,-119.400545,2
+"103289","Hollydell Rd at Stirling Rd",49.88279,-119.39975,2
+"103290","Lakeshore Rd at Willms Rd",49.82601,-119.48877,2
+"103296","Hwy 33 W at Hollywood Rd S",49.88896,-119.39876,1
+"103297","Hwy 33 W at Hollywood Rd N",49.88914,-119.39897,1
+"103299","Ross Rd at Cameron Rd",49.86073,-119.58302,1
+"103300","Finns Rd at Fitzpatrick Rd",49.90654,-119.40249,1
+"103301","Ross Rd at Riffington Pl",49.86086,-119.58389,1
+"103302","Boucherie Rd at Sunnyside Rd",49.84387,-119.56543,1
+"103303","Hollywood Rd S at Perry Rd",49.881005,-119.398225,2
+"103305","Gordon Dr at Balsam Rd",49.82502,-119.48329,1
+"103306","Boucherie Rd at Sunnyside Rd",49.84366,-119.56609,1
+"103307","Hollywood Rd S at Quigley Rd",49.87754,-119.39834,1
+"103308","Hollywood Rd S at Juniper Rd",49.87776,-119.3982,1
+"103309","Hollywood Rd S at Springfield Rd",49.87562,-119.39835,1
+"103310","Hollywood Rd S at Springfield Rd",49.87517,-119.39822,1
+"103312","Hwy 33 W at Aurora Cres",49.88894,-119.39593,1
+"103313","Springfield Rd at Monterey Rd",49.87438,-119.39757,1
+"103317","Lakeshore Rd at DeHart Rd",49.82236,-119.488955,2
+"103321","Hwy 33 W at Dougall Rd N",49.88912,-119.39428,1
+"103322","Leathead Rd at Tartan Rd",49.89539,-119.39396,1
+"103323","McCulloch Rd at Reekie Rd",49.851825,-119.40984,2
+"103325","Gordon Dr at DeHart Rd",49.82218,-119.48322,1
+"103327","Fitzpatrick Rd at Findlay Rd",49.90721,-119.39684,1
+"103328","Ross Rd at Bartley Rd",49.860155,-119.58962,2
+"103331","Springfield Rd at Hollywood Rd S",49.874415,-119.393955,2
+"103335","Leathead Rd at Asher Rd",49.8953,-119.39157,1
+"103337","Lakeshore Rd at Eldorado Rd",49.8206,-119.4911,2
+"103342","4100 Blk Lakeshore Rd",49.83785,-119.48796,1
+"103343","Fitzpatrick Rd at Chichester Crt",49.9072,-119.39401,1
+"103345","Hwy 33 W at Roxby",49.88889,-119.38934,1
+"103347","Lakeshore Rd at Keith Rd",49.81881,-119.49314,1
+"103348","3300 Blk McCulloch Rd",49.846435,-119.40981,2
+"103351","Boucherie Rd at Mission Hill Rd",49.84013,-119.57359,1
+"103354","Leathead Rd at Ford Rd",49.8956,-119.38807,1
+"103357","Springfield Rd at Neptune Rd",49.87771,-119.38854,1
+"103359","Boucherie Rd at Mission Hill Rd",49.83973,-119.57402,1
+"103360","Fitzpatrick Rd at Stafford Rd",49.9072,-119.39121,1
+"103361","Rutland Rd S at Robson Rd W",49.88676,-119.38697,1
+"103362","Hollywood Rd N at Sexsmith Rd",49.918885,-119.397785,2
+"103363","Rutland Rd S at Gray Rd",49.88848,-119.38698,1
+"103364","Rutland Rd S at Holbrook Rd W",49.88519,-119.387,1
+"103365","Rutland Rd N at Shepherd Rd",49.8909,-119.38698,1
+"103367","Rutland Rd S at Jupiter Crt",49.88005,-119.38759,1
+"103369","Rutland Rd S at Benchview Rd",49.8829,-119.38703,1
+"103372","Rutland Rd S at Belgo Rd",49.88213,-119.38689,1
+"103373","Rutland Rd N at Mugford Rd",49.89296,-119.3868,1
+"103375","Rutland Rd N at Hardie Rd",49.89512,-119.38697,1
+"103376","Rutland Rd N at Briarwood Rd",49.89433,-119.38683,1
+"103377","Rutland Rd N at Leathead Rd",49.89668,-119.38696,1
+"103378","Hwy 33 E at Sadler Rd",49.88894,-119.38603,1
+"103379","Ross Rd at Daimler Dr",49.85621,-119.59393,2
+"103380","Rutland Rd N at Hartman Rd",49.89945,-119.38689,1
+"103382","Rutland Rd N at McCurdy Rd",49.90065,-119.38688,1
+"103384","Rutland Rd N at McCurdy Rd E",49.90151,-119.38674,1
+"103385","Rutland Rd N at Sumac Rd E",49.90334,-119.38691,1
+"103387","Fitzpatrick Rd at Aldon Rd",49.90719,-119.38815,1
+"103388","3100 Blk East Boundary Rd",49.84858,-119.589055,2
+"103392","Rutland Rd N at Fitzpatrick Rd",49.90671,-119.38689,1
+"103393","Old Okanagan Hwy at Daimler Dr",49.85604,-119.59664,2
+"103396","McCurdy Rd E at Keyes Rd",49.90123,-119.38454,1
+"103399","McCulloch Rd at June Springs Rd",49.84102,-119.4083,1
+"103403","East Boundary Rd at Vineyard Drive",49.84568,-119.589,1
+"103406","McCulloch Rd at June Springs Rd",49.8408,-119.40699,1
+"103407","East Boundary Rd at Eagle Crt",49.84488,-119.58914,1
+"103408","Gordon Dr at Buck Rd",49.813655,-119.48306,2
+"103410","Molnar Rd at Milton Rd",49.88754,-119.37968,1
+"103411","Molnar Rd at Husch Rd",49.88418,-119.37972,1
+"103412","Molnar Rd at Holbrook Rd E",49.88578,-119.37969,1
+"103416","McCurdy Rd E at Friesen Rd",49.90163,-119.38037,1
+"103417","Boucherie Rd at Green Bay Rd",49.83487,-119.57937,2
+"103419","3500 Blk McCulloch Rd",49.84053,-119.40368,1
+"103420","3500 Blk McCulloch Rd",49.84037,-119.40298,1
+"103421","Muir Rd at McKenzie Rd",49.88973,-119.37732,1
+"103422","East Boundary Rd at Elk Rd",49.84035,-119.58903,2
+"103426","Hardie Rd at Hemlock Rd",49.8949,-119.37682,1
+"103428","Merrifield Rd at Mugford Rd",49.89233,-119.37614,1
+"103429","Craig Rd at Hartman Rd",49.89947,-119.37696,1
+"103430","McCurdy Rd E at Craig Rd",49.90185,-119.37751,1
+"103433","McCulloch Rd at Spaarpak Rd",49.840065,-119.39985,2
+"103434","Old Okanagan Hwy at Shamrock Dr",49.849195,-119.60111,2
+"103446","Hwy 33 E at Toovey Rd",49.8779,-119.36902,1
+"103447","Ridge Estates Dr at Elk Rd",49.8362,-119.59467,1
+"103448","Hwy 33 E at Toovey Rd",49.87883,-119.36932,1
+"103450","Elk Rd at Ridge Estates Dr",49.83628,-119.59588,1
+"103452","Boucherie Rd at Pritchard Dr",49.83094,-119.58828,1
+"103457","Okanagan College Exchange Bay C",49.86095,-119.4812,1
+"103458","McCulloch Rd at McClain Rd",49.83795,-119.39291,1
+"103459","Old Okanagan Hwy at Louie Dr",49.84551,-119.6064,1
+"103460","Pritchard Dr at Boucherie Rd",49.83058,-119.58902,1
+"103461","McCulloch Rd at Eastwood Dr",49.83774,-119.39156,1
+"103462","Old Okanagan Hwy at Louie Dr",49.84547,-119.60728,1
+"103463","Elk Rd at Cougar Rd",49.839,-119.60133,1
+"103465","Elk Rd at Cougar Rd",49.83914,-119.60246,1
+"103467","Old Boucherie Rd at Pritchard Dr",49.82781,-119.58937,1
+"103469","Woodstock Dr at Sandstone Dr",49.84963,-119.6137,1
+"103471","Woodstock Dr at Shannon Crt",49.85085,-119.6149,1
+"103472","Main St at Grant Cres",50.0273,-119.40354,1
+"103473","Old Okanagan Hwy at Skyview Lane",49.84483,-119.60968,2
+"103474","Old Boucherie Rd at Pritchard Dr",49.82791,-119.58995,1
+"103478","Old Vernon Rd at Morrison Rd",49.91821,-119.37012,1
+"103480","Old Vernon Rd at Morrison Rd",49.91807,-119.36946,1
+"103481","Shannon Way at Westville Way",49.84897,-119.6155,2
+"103483","Carrington Rd at Elk Rd",49.83855,-119.609075,2
+"103484","Old Boucherie Rd at Hitchner Rd",49.82774,-119.59299,1
+"103486","Old Boucherie Rd at Hitchner Rd",49.82783,-119.59359,1
+"103489","McCulloch Rd at Gallagher's Canyon Blvd",49.83796,-119.38226,1
+"103490","Hwy 33 E at Hume Ave",49.86878,-119.36109,1
+"103491","1900 Blk Old Boucherie Rd",49.827755,-119.597005,2
+"103493","Shannon Lake Rd at Shannon Way",49.849475,-119.619945,2
+"103497","Louie Dr at Elk Rd",49.8403,-119.612415,2
+"103500","Old Boucherie Rd at Boucherie Rd",49.82767,-119.59875,1
+"103501","Hwy 33 E at Hume Ave",49.86906,-119.36299,1
+"103502","Old Okanagan Hwy at Bayview Dr",49.843555,-119.61735,2
+"103503","Old Vernon Rd at McKenzie Rd",49.91962,-119.36421,2
+"103507","Cooper Rd at Orchard Park Exchange",49.879545,-119.443225,2
+"103508","3500 Blk Carrington Rd",49.836835,-119.611235,2
+"103510","Boucherie Rd at Sonoma Pines Dr",49.82765,-119.60019,1
+"103511","Louie Dr at Butt Rd",49.8385,-119.61494,1
+"103513","Shannon Lake Rd at Old Okanagan Hwy",49.8466,-119.6224,1
+"103515","Loseth Rd at Autumn Rd",49.86608,-119.35416,1
+"103516","Shannon Lake Rd at Old Okanagan Hwy",49.84616,-119.62221,1
+"103518","2030 Blk Boucherie Rd",49.826745,-119.60209,2
+"103520","Quilchena Dr at Providence Ave",49.79664,-119.51164,1
+"103521","Loseth Dr at Feedham Ave",49.86921,-119.3554,1
+"103522","5200 Blk Chute Lake Rd",49.795655,-119.502395,2
+"103523","Quilchena Dr at Thalia St",49.79623,-119.51483,1
+"103524","Sunrise Rd at Loseth Rd",49.86218,-119.35772,1
+"103525","Butt Rd at Carrington Rd",49.83546,-119.614365,2
+"103526","Large Ave at St Clare Crt",49.87188,-119.35377,1
+"103528","Old Okanagan Hwy at Shannon Lake Rd",49.84479,-119.62391,1
+"103529","2040 Blk Boucherie Rd",49.826215,-119.605,2
+"103531","Loseth Rd at Lynrick Rd",49.8675,-119.35471,1
+"103533","400 Blk Quilchena Dr",49.79505,-119.51869,1
+"103535","Butt Rd at Louie Dr",49.836955,-119.619365,2
+"103538","Hwy 33 E at Oswell Dr",49.86825,-119.35058,1
+"103539","Sunrise Rd at Lynrick Rd",49.86315,-119.35367,1
+"103540","Quilchena Dr at Raven Dr",49.79397,-119.52096,1
+"103541","3300 Blk Old Okanagan Hwy",49.8424,-119.62551,2
+"103547","Old Vernon Rd at Scotty Creek Rd",49.933115,-119.36416,2
+"103550","Lynrick Rd at Autumn Rd",49.86528,-119.35062,1
+"103551","Old Okanagan Hwy at Chieftain Rd",49.840255,-119.6255,2
+"103553","Boucherie Rd at Carrall Rd East Side",49.82524,-119.60947,1
+"103554","Black Mountain Dr at Linda Ave",49.8708,-119.34797,1
+"103556","Old Okanagan Hwy at Quince Rd",49.8383,-119.62555,1
+"103557","Black Mountain Dr at Begley Rd",49.86937,-119.34723,1
+"103561","3600 Blk Old Vernon Rd",49.93716,-119.36407,1
+"103562","Quilchena Dr at Providence Ave",49.79129,-119.52185,1
+"103563","Old Okanagan Hwy at Butt Rd",49.8371,-119.6254,1
+"103564","3700 Blk Old Vernon Rd",49.93754,-119.36421,1
+"103565","Old Okanagan Hwy at Butt Rd",49.83656,-119.62553,1
+"103566","Boucherie Rd at Carrall Rd West Side",49.82474,-119.61267,1
+"103569","5600 Blk Airport Way",49.95578,-119.38154,2
+"103573","Elliott Rd at Reece Rd",49.844265,-119.633985,2
+"103575","Old Okanagan Hwy at Bering Rd",49.83419,-119.62551,1
+"103576","Old Vernon Rd at Bulman Rd",49.94041,-119.36411,1
+"103577","Old Vernon Rd at Bulman Rd",49.94079,-119.36455,1
+"103579","Gellatly Rd at Carrington Rd",49.82888,-119.62044,1
+"103580","Gellatly Rd at Witt Rd",49.827465,-119.61887,2
+"103581","Gellatly Rd at Carrington Rd",49.82941,-119.62109,1
+"103584","3600 Blk Old Okanagan Hwy",49.83343,-119.62537,1
+"103585","Elliott Rd at Nuefeld Cres",49.841835,-119.633945,2
+"103586","Boucherie Rd at Gellatly Rd",49.82381,-119.61586,1
+"103589","Smith Creek Rd at Elliott Rd",49.84777,-119.63917,2
+"103590","Boucherie Rd at Gellatly Rd",49.82377,-119.61659,1
+"103593","Old Okanagan Hwy at Drought Rd",49.83067,-119.62549,1
+"103594","Elliott Rd at Butt Rd",49.83642,-119.63117,1
+"103595","Old Okanagan Hwy at Drought Rd",49.83014,-119.62535,1
+"103596","Dobbin Rd at Old Okanagan Hwy",49.82867,-119.62476,1
+"103597","Main St at Hoskins Rd",49.82964,-119.62627,1
+"103598","3600 Blk Elliott Rd",49.83354,-119.63114,1
+"103599","Old Vernon Rd at Black Rd",49.951125,-119.368765,2
+"103602","Elliott Rd at Delray Rd",49.83015,-119.63108,1
+"103604","Airport Way at Lapointe Dr",49.964165,-119.3818,2
+"103608","Lower Glenrosa Rd at Paynter Rd",49.82971,-119.63564,1
+"103609","Airport Way at Old Vernon Rd",49.969635,-119.38357,2
+"103611","Hwy 97 at Old Vernon Rd",49.97077,-119.38572,1
+"103613","Old Vernon Rd at Teather Rd",49.96097,-119.36898,1
+"103614","Webber Rd at Dunbarton Rd",49.83901,-119.65335,1
+"103615","Webber Rd at McAllister Rd",49.84093,-119.65547,1
+"103616","Webber Rd at Gorman Rd",49.83695,-119.65332,1
+"103617","Webber Rd at Aberdeen Rd",49.8354,-119.65331,1
+"103618","Webber Rd at McRae Rd",49.84307,-119.65903,1
+"103619","Old Vernon Rd at Spencer Rd",49.97042,-119.3707,2
+"103621","Lower Glenrosa Rd at Glenway Rd",49.82656,-119.64675,1
+"103622","Webber Rd at McGregor Rd",49.84535,-119.66172,1
+"103623","Webber Rd at Scottstown Rd",49.83283,-119.65316,1
+"103624","McNair Rd at Webber Rd",49.84718,-119.66355,1
+"103625","McIver Rd at McRae Rd",49.84196,-119.662,1
+"103626","McIver Rd at McBain Rd",49.84375,-119.66364,1
+"103627","Webber Rd at Salloum Rd",49.83,-119.6532,1
+"103628","McIver Rd at McTaggart Rd",49.83965,-119.66108,1
+"103629","McIver Rd at McRobbie Rd",49.8467,-119.66575,1
+"103630","Lower Glenrosa Rd at Glenford Rd",49.82818,-119.65282,1
+"103631","McLeod Rd at McGinnis Rd",49.844,-119.66541,1
+"103632","Lower Glenrosa Rd at Glen Crt",49.82501,-119.65077,1
+"103633","McGinnis Rd at McGee Crt",49.84223,-119.66491,1
+"103634","McIver Rd at Glenrosa Rd",49.83432,-119.65978,1
+"103636","McLeod Rd at McCoy Rd",49.84589,-119.66771,1
+"103637","Glenrosa Rd at Glen Abbey Pl",49.83202,-119.65859,1
+"103638","McLeod Rd at Blue Jay Dr",49.84748,-119.66933,1
+"103639","Glenrosa Rd at McIver Rd W",49.83463,-119.66181,1
+"103640","Glenrosa Rd at Parkhurst Rd",49.83652,-119.66334,1
+"103641","Canary Dr at Blue Jay Dr",49.8487,-119.67165,1
+"103642","McGinnis Rd at Liard Crt",49.83894,-119.66637,1
+"103643","Glenrosa Rd at Dunfield Rd",49.8242,-119.65376,1
+"103644","Gates Rd at McMurchie Rd",49.84472,-119.67019,1
+"103645","Glenrosa Rd at Rosedale Crt",49.83822,-119.66739,1
+"103646","Oriole Dr at Canary Dr",49.84766,-119.67301,1
+"103647","Gates Rd at McPherson Rd",49.842,-119.67023,1
+"103648","Salmon Rd at Oriole Dr",49.84566,-119.67284,1
+"103649","Gates Rd at Glenrosa Rd",49.8409,-119.67024,1
+"103650","Hwy 97 at Parkinson Dr",50.00075,-119.40285,1
+"103652","Hwy 97 at Commonwealth Rd",50.00711,-119.40312,1
+"103653","Hwy 97 at Commonwealth Rd",50.00833,-119.4028,1
+"103654","Hwy 97 at Beaver Lake Rd",50.02081,-119.40618,1
+"103655","Hwy 97 at Okanagan Centre Rd",50.02177,-119.40668,1
+"103656","Kelowna Airport",49.95209,-119.38322,2
+"103657","Hwy 97 at Pollard Rd",50.02626,-119.40528,1
+"103658","Main St at Winfield Rd",50.02352,-119.40417,1
+"103659","Okanagan Centre Rd at Berry Rd",50.03079,-119.41034,1
+"103660","Berry Rd at Bottom Wood Lake Rd",50.02947,-119.40276,1
+"103661","Bottom Wood Lake Rd at G Elliot Secondar",50.03105,-119.40199,1
+"103662","Okanagan Centre Rd at Camp Rd",50.03587,-119.41149,1
+"103663","Lodge Rd at Bottom Wood Lake Rd",50.0347,-119.40096,1
+"103664","Lodge Rd at Meadow Rd",50.03467,-119.39688,1
+"103665","Huston Rd at Walker Rd",49.79564,-119.69837,1
+"103666","10300 Blk Lodge Rd",50.03466,-119.39335,1
+"103667","Buchanan Rd at Burdekin Lane",49.79458,-119.69935,1
+"103668","Okanagan Centre Rd at Seaton Rd",50.04127,-119.41452,1
+"103669","Huston Rd at Shaw Rd",49.79477,-119.70139,1
+"103670","Okanagan Centre Rd at Williams Rd",50.04408,-119.41669,1
+"103671","Buchanan Rd at Beach Ave",49.79245,-119.70261,1
+"103672","Huston Rd at Lang Rd",49.79247,-119.70544,1
+"103673","Lodge Rd at Quail Rd",50.04069,-119.39199,1
+"103674","11300 Blk Okanagan Centre Rd",50.04746,-119.41834,1
+"103675","Buchanan Rd at Hwy 97",49.78912,-119.70749,1
+"103676","Lodge Rd at Sherman Dr",50.04299,-119.39142,1
+"103677","Okanagan Centre Rd at Davidson Rd",50.05003,-119.41913,1
+"103678","11200 Blk Lodge Rd",50.04514,-119.39088,1
+"103679","Woodsdale Rd at Turtle Bay Crt",50.049295,-119.407665,2
+"103681","Woodsdale Rd at Bottom Wood Lake Rd",50.04934,-119.40267,1
+"103682","Trepanier Bench Rd at Desert Pines Ave",49.78635,-119.71073,1
+"103683","Woodsdale Rd at Reiswig Rd",50.04933,-119.39768,1
+"103684","Woodsdale Rd at Lodge Rd",50.04938,-119.39092,1
+"103685","Oceola Rd at Pretty Rd",50.05535,-119.41125,1
+"103686","Peachland Village Centre",49.78471,-119.71764,1
+"103688","Okanagan Centre Rd at Oceola Rd",50.06003,-119.41859,1
+"103689","13th St at Lake Ave",49.78267,-119.72322,2
+"103691","Beach Ave at 11th St",49.78188,-119.7291,1
+"103692","Beach Ave at 11th St",49.78121,-119.73113,1
+"103693","Beach Ave at 8th St",49.7805,-119.73201,1
+"103694","Beach Ave at 6th St",49.77759,-119.73379,1
+"103695","Beach Ave at 6th St",49.77638,-119.73427,1
+"103700","Beach Ave at Hwy 97",49.77085,-119.73908,1
+"103701","Beach Ave at Hwy 97",49.77045,-119.73964,1
+"103702","Princeton Ave at Lakeview Ave",49.76999,-119.7425,1
+"103703","Princeton Ave at Princess St",49.76884,-119.74467,1
+"103704","Princeton Ave at Columbia Ave",49.76867,-119.74559,1
+"103705","Princeton Ave at Somerset Ave",49.76668,-119.74825,1
+"103706","Princeton Ave at Somerset Ave",49.76624,-119.74866,1
+"103707","Princeton Ave at Lipsett Ave",49.764685,-119.75157,2
+"103709","Princeton Ave at Gummow Rd",49.76258,-119.75472,1
+"103710","Princeton Ave at Ellison Ave",49.7623,-119.75708,1
+"103711","Princeton Ave at Turner Ave",49.75947,-119.76076,1
+"103712","Princeton Ave at Turner Ave",49.75959,-119.76161,1
+"103713","Princeton Ave at Whinton Cres",49.75694,-119.763775,2
+"103715","Princeton Ave at Vernon Ave",49.75512,-119.76637,1
+"103716","Princeton Ave at Vernon Ave",49.75505,-119.76698,1
+"103717","5000 Blk Princeton Ave",49.753725,-119.77157,2
+"103719","Princeton Ave at Forest Hill Dr",49.75239,-119.77841,1
+"103720","Princeton Ave at Keyes Ave",49.75229,-119.77856,1
+"103721","Princeton Ave at Pineridge Rd",49.75205,-119.783545,2
+"103723","Princeton Ave at Bradbury St",49.75194,-119.78764,1
+"103744","Hwy 97 at Westside Rd Stn",49.88178,-119.53628,1
+"103745","Hwy 97 at Westside Rd Stn",49.88084,-119.535,1
+"103800","Lequime Rd at Gordon Dr",49.835595,-119.4846,2
+"103802","Lakeshore Rd at Old Meadows Rd",49.83254,-119.4873,1
+"103808","Chute Lake Rd at South Crest Dr",49.79838,-119.4991,1
+"103811","Chute Lake Rd at Lark St",49.79539,-119.50863,1
+"103812","Chute Lake Rd at Hedeman Crt",49.79458,-119.51064,1
+"103813","Chute Lake Rd at Lakepointe Dr",49.79132,-119.51333,1
+"103814","South Perimeter Way at Farron Pl",49.78948,-119.51741,1
+"103815","Gordon Dr at Old Meadows Rd",49.8324,-119.48308,1
+"103816","Gordon Dr at Young Rd",49.82893,-119.48313,1
+"103817","Gordon Dr at Young Rd",49.82844,-119.48326,1
+"103818","Gordon Dr at Tozer Crt",49.82426,-119.48314,1
+"103820","Gordon Dr at Raymer Rd",49.81971,-119.48299,1
+"103821","Gordon Dr at Raymer Rd",49.81886,-119.48325,1
+"103824","Gordon Dr at McClure Rd",49.81612,-119.48299,1
+"103825","Gordon Dr at McClure Rd",49.81536,-119.48323,1
+"103827","Gordon Dr at Paret Rd",49.811,-119.477865,2
+"103829","900 Blk Gordon Dr",49.80969,-119.47163,1
+"103844","Princeton Ave at Pierce St",49.75315,-119.7902,1
+"103845","Country Club Dr at Via Centrale",49.955005,-119.399875,2
+"103848","Country Club Dr at Quail Ridge Blvd",49.96292,-119.39911,1
+"103851","Quail Ridge Blvd at Country Club Dr",49.96253,-119.39818,1
+"103852","1800 Blk Country Club Dr",49.953055,-119.39959,2
+"103858","1700 Blk Country Club Dr",49.95116,-119.39982,1
+"104912","Beach Ave at 12th St",49.78188,-119.72608,1
+"104913","Old Vernon Rd at Teather Rd",49.96147,-119.36886,1
+"104916","Innovation Dr at Airport Way",49.95169,-119.38971,2
+"140000","Harvey Ave at Richter Stn",49.88379,-119.49144,1
+"140001","Woodsdale Rd at Rogers Rd",50.04933,-119.40399,1
+"140002","Harvey Ave at Gordon Stn",49.88373,-119.4787,1
+"140003","Harvey Ave at Gordon Stn",49.88333,-119.47533,1
+"140004","Westbank Exchange Bay A",49.82865,-119.63102,1
+"140005","Westbank Exchange Bay B",49.82934,-119.63103,1
+"140006","Westbank Exchange Bay C",49.82876,-119.63088,1
+"140007","Boucherie Mountain Exchange Bay A",49.86207,-119.58528,1
+"140008","Boucherie Mountain Exchange Bay B",49.86209,-119.58489,1
+"140009","Boucherie Mountain Exchange Bay C",49.86198,-119.58509,1
+"140010","Boucherie Mountain Exchange Bay D",49.86154,-119.58522,1
+"140011","Boucherie Mountain Exchange Bay E",49.86139,-119.58522,1
+"140012","Gordon Dr at Lexington Dr",49.83934,-119.48239,1
+"140013","Sneena Rd at Westside Rd",49.88071,-119.5341,1
+"140014","Bottom Wood Lake Rd at Konschuh Rd",50.02872,-119.40067,1
+"140015","Bottom Wood Lake Rd at Seniors Centre",50.02447,-119.39926,1
+"140016","Beaver Lake Rd at Jensen Rd",50.02018,-119.40119,1
+"140017","Main St at Hill Rd",50.02083,-119.40426,1
+"140018","Ellis St at Clement Ave",49.893165,-119.49354,2
+"140019","Clement Ave at Richter St",49.89353,-119.48794,1
+"140020","Clement Ave at Ethel St",49.89351,-119.4823,1
+"140021","Gordon Dr at Coronation Ave",49.89238,-119.47706,1
+"140022","Gordon Dr at Bernard Ave",49.886835,-119.476985,2
+"140023","Gordon Dr at Laurier Ave",49.88237,-119.47716,1
+"140024","Gordon Dr at K.L.O. Rd",49.8602,-119.474315,2
+"140025","Gordon Dr at Lanfranco Rd",49.85706,-119.47451,1
+"140026","Gordon Dr at Casorso Rd",49.85055,-119.47694,1
+"140027","Gordon Dr at Cook Rd",49.84517,-119.48059,1
+"140028","Gordon Dr at Lexington Dr",49.83991,-119.48209,1
+"140029","Gordon Dr at Cook Rd",49.84572,-119.47987,1
+"140030","Gordon Dr at Casorso Rd",49.85125,-119.47618,1
+"140031","Gordon Dr at Bothe Rd",49.85768,-119.4742,1
+"140033","Gordon Dr at Raymer Ave",49.86533,-119.47407,1
+"140034","Gordon Dr at Cameron Ave",49.87056,-119.47472,1
+"140035","Gordon Dr at Guisachan Rd",49.87318,-119.47612,1
+"140036","Gordon Dr at Springfield Rd",49.87724,-119.47694,1
+"140037","Gordon Dr at Harvey Ave",49.88259,-119.47687,1
+"140039","Gordon Dr at Cawston Ave",49.89185,-119.47692,1
+"140040","Clement Ave at Ethel St",49.89359,-119.4833,1
+"140041","Clement Ave at Richter St",49.89365,-119.48933,1
+"140043","Cadder Ave at Richter St",49.87633,-119.48765,1
+"140044","Ellis St at Doyle Ave",49.89038,-119.49347,1
+"140045","Cadder Ave at Ethel St",49.8764,-119.48314,1
+"140046","Cadder Ave at Richter St",49.87642,-119.48892,1
+"140047","Cadder Ave at Pandosy St",49.87632,-119.49074,1
+"140048","Springfield Rd at Gordon Dr",49.87689,-119.47815,1
+"140049","Harvey Ave at Richter Stn",49.88354,-119.49035,1
+"140050","Clement Ave at Gordon Dr",49.89372,-119.47777,1
+"140051","Clement Ave at Gordon Dr",49.8934,-119.47588,1
+"140053","Pandosy St at Osprey Ave",49.86579,-119.49115,1
+"140054","Woodsdale Rd at Bottom Wood Lake Rd",50.04924,-119.404,1
+"140055","K.L.O. Rd at Benvoulin Rd East Side",49.860985,-119.45495,2
+"140056","Bernard Ave at Elm St",49.88626,-119.4658,1
+"140057","Ellis St at Doyle Ave",49.88954,-119.49363,1
+"140058","Asquith Rd at Saddleback Way",49.8507,-119.62354,1
+"140059","Ironridge Rd at Ironridge Pl",49.8545,-119.62783,1
+"140060","Wild Horse Dr at Bridlehill Dr East Side",49.85388,-119.63302,1
+"140061","Wild Horse Dr at Bridlehill Dr West Side",49.85346,-119.63555,1
+"140062","Whispering Hills Dr at Wild Horse Dr",49.85228,-119.64166,1
+"140063","Copper Ridge Dr at Smith Creek Rd",49.85384,-119.643675,2
+"140064","Smith Creek Rd at Sugosa Pl",49.85176,-119.6431,1
+"140065","Hudson Rd at Concord Rd",49.86268,-119.56288,1
+"140066","Hudson Rd at Westlake Rd",49.86265,-119.56391,1
+"140067","Louie Dr at Butt Rd",49.83779,-119.61573,1
+"140069","Stevens Rd at Mcdougall Rd",49.86598,-119.5675,1
+"140071","Hwy 97 at Butt Rd Stn",49.83717,-119.6142,1
+"140072","Hwy 97 at Butt Rd Stn",49.83532,-119.61713,1
+"140073","Hwy 97 at Westlake-Hudson Stn",49.86426,-119.56286,1
+"140074","Hwy 97 at Westlake-Hudson Stn",49.86317,-119.56654,1
+"140077","Bottom Wood Lake Rd at Powley Crt",50.03782,-119.40308,1
+"140078","Bottom Wood Lake Rd at Mayrus Rd",50.04323,-119.403035,2
+"140079","Bottom Wood Lake Rd at Wageman Rd",50.04613,-119.403055,2
+"140080","Lake Hill Dr at Lake Breeze Crt",50.06612,-119.41898,2
+"140081","Shoreline Dr at Stillwater Way",50.06856,-119.42013,1
+"140082","Shoreline Way at Lake Hill Dr",50.07352,-119.41726,1
+"140083","Lake Hill Dr at Shoreline Way",50.07171,-119.41646,1
+"140084","Stillwater Way at Lake Hill Dr",50.06954,-119.41854,1
+"140085","Shoreline Dr at Driftwood Crt",50.06784,-119.41929,1
+"140087","Lake Hill Dr at Oceola Rd",50.061335,-119.418275,2
+"140088","Oceola Rd at Pretty Rd",50.0547,-119.41142,1
+"140092","Bottom Wood Lake Rd at Powley Crt",50.0383,-119.40293,1
+"140093","Bottom Wood Lake Rd at Berry Rd",50.03032,-119.40192,1
+"140094","East Boundary Rd at Wolfe Rd",49.839255,-119.591805,2
+"140098","UBCO Exchange",49.93991,-119.39456,1
+"140099","UBCO Exchange Bay A",49.93929,-119.39492,1
+"140101","UBCO Exchange Bay B",49.93947,-119.39404,1
+"140102","UBCO Exchange Bay C",49.93942,-119.39385,1
+"140103","UBCO Exchange Bay D",49.93939,-119.3937,1
+"140104","UBCO Exchange Bay E",49.93999,-119.39437,1
+"140105","Edwards Rd at Hwy 97",49.92429,-119.38502,1
+"140106","Edwards Rd at Hwy 97",49.92447,-119.3858,1
+"140107","Acland Rd at Penno Rd",49.92214,-119.38407,1
+"140108","Acland Rd at Penno Rd",49.92159,-119.38393,1
+"140109","Acland Rd at Old Vernon Rd",49.9188,-119.384,2
+"140111","Rutland Rd N at Commercial Dr",49.91505,-119.38664,1
+"140112","Rutland Rd N at Commercial Dr",49.91558,-119.3859,1
+"140113","Hwy 97 N at Sexsmith Stn",49.91696,-119.38904,1
+"140114","Hwy 97 N at Sexsmith Stn",49.91939,-119.38664,1
+"140116","Elk Rd at Acorn Dr",49.839175,-119.605985,2
+"140131","Glenmore Rd at Cross Rd",49.92337,-119.43833,1
+"140132","Glenmore Rd at Union Rd",49.92765,-119.43474,1
+"140133","Glenmore Rd at Union Rd",49.9263,-119.43606,1
+"140134","Glenmore Rd N at Scenic Rd",49.932925,-119.433365,2
+"140136","John Hindle Dr at Glenmore Rd N",49.94691,-119.42356,1
+"140137","John Hindle Dr at Glenmore Rd N",49.94758,-119.42474,1
+"140138","John Hindle Dr at Academy Way",49.93838,-119.40154,1
+"140139","John Hindle Dr at Upper Campus Way",49.93867,-119.40171,1
+"140140","Academy Way at Shetland Rd",49.92234,-119.39804,1
+"140141","Academy Way at Arab Rd",49.92285,-119.39965,1
+"140142","Academy Way at Vint Rd",49.92824,-119.400005,2
+"140144","Academy Way at Acadia St",49.932195,-119.40139,2
+"140146","Academy Way at Aberdeen Hall School",49.934665,-119.40123,2
+"140148","Rutland Exchange Bay B",49.89065,-119.39184,1
+"140149","Rutland Exchange Bay C",49.89065,-119.39078,1
+"140150","Rutland Exchange Bay D",49.89055,-119.39235,1
+"140151","Rutland Exchange Bay E",49.89056,-119.39184,1
+"140152","Dougall Rd at Hwy 33 W",49.88946,-119.3928,1
+"140153","Westlake Rd at Peak Point Rd",49.88398,-119.56054,1
+"140154","Parkinson Rd at Pettman Rd",49.89593,-119.54971,1
+"140155","Bear Creek Rd at Vancouver Rd",49.89527,-119.54744,1
+"140156","Sexsmith Rd at Adams Rd",49.91822,-119.38993,1
+"140157","Sexsmith Rd at Adams Rd",49.9181,-119.38901,1
+"140159","Innovation Dr at University Way",49.94257,-119.39061,1
+"140160","Innovation Dr at University Way",49.94336,-119.39014,1
+"140162","John Hindle Dr at Glenmore Landfill",49.94412,-119.41224,2
+"140164","Shepherd Rd at Roxby Rd",49.89056,-119.38882,1
+"140165","Boucherie Mountain Exchange Bay F",49.86222,-119.58388,1
+"140166","Asquith Rd at Saddleback Way",49.8512,-119.62468,1
+"140168","Daimler Dr at Auburn Rd",49.857415,-119.59827,2
+"140169","Shannon Lake Rd at Crystal Dr",49.86732,-119.59091,1
+"140171","Wild Horse Dr at Bridlehill Dr",49.85374,-119.63274,1
+"140172","Elliott Rd at Butt Rd",49.83711,-119.63103,1
+"140174","Elliott Rd at Springer Lane",49.83371,-119.63103,1
+"140176","Elliott Rd at Solar Rd",49.8312,-119.63098,1
+"140177","2200 Blk Shannon Ridge Dr",49.85584,-119.605595,2
+"140178","2600 Blk Wild Horse Dr",49.85309,-119.63649,1
+"140179","2900 Blk Auburn Rd",49.85562,-119.60073,1
+"140180","Bartley Rd at Byland Rd",49.86302,-119.58757,1
+"140181","Byland Rd at Kyle Rd",49.85908,-119.5919,1
+"140182","Byland Rd at Compass Crt",49.86079,-119.589505,2
+"140183","Ironridge Rd at Ironridge Crt",49.85452,-119.62768,1
+"140184","Shannon Lake Rd at Golf Course Dr",49.86354,-119.6094,1
+"140185","Shannon Lake Rd at Shannon View Dr",49.86596,-119.6049,1
+"140186","Shannon Lake Rd at Shannon Lake Dr",49.86691,-119.59986,1
+"140187","Shannon Lake Rd at Shannon Ridge Dr",49.85308,-119.61752,1
+"140188","Shannon Lake Rd at Canyon Crest Dr",49.85824,-119.61687,2
+"140189","Shannon Lake Rd at Alexandria Way",49.85523,-119.617975,2
+"140190","Shannon Lake Rd at Tallus Ridge Dr",49.86248,-119.61289,1
+"140191","Shannon Lake Rd at Tallus Ridge Dr",49.86323,-119.612,1
+"140192","Whispering Hills Dr at Copper Ridge Dr",49.8531,-119.64055,1
+"140193","Woodstock Dr at Sandstone Dr",49.85024,-119.61384,1
+"140194","Shannon Ridge Dr at Ridge Pl",49.85339,-119.61379,1
+"140195","Shannon Ridge Dr at Shannon Green Crt",49.85472,-119.61117,1
+"140197","Smith Creek Rd at Wild Horse Dr",49.85124,-119.64235,1
+"140199","Auburn Rd at Shelby Cres",49.85639,-119.60087,1
+"140200","Auburn Rd at Shannon Ridge Dr",49.85377,-119.60086,1
+"140201","Bartley Rd at Shannon Lake Rd",49.86403,-119.58783,1
+"140203","Byland Rd at Kyle Rd",49.85816,-119.59337,1
+"140206","Shannon Lake Rd at Asquith Rd",49.85159,-119.61851,1
+"140207","Shannon Ridge Dr at Lakeside Crt",49.85361,-119.61363,1
+"140208","Shannon Ridge Dr at Shannon Green Crt",49.85453,-119.61203,1
+"140210","Shannon Lake Rd at Crystal Dr",49.86869,-119.59306,1
+"140212","Shannon Lake Rd at Shannon Woods Dr",49.86578,-119.60611,1
+"140214","Westbank Exchange Bay E",49.82962,-119.63043,1
+"140216","Rutland Rd N at Bach Rd",49.89656,-119.3868,1
+"140221","Beach Ave at 4th St",49.774735,-119.7351,2
+"140223","South Crest at Tungsten",49.79917,-119.49528,1
+"140224","South Crest Dr at Quartz Cres",49.7999,-119.49268,1
+"140226","Kildeer Rd at Frost Rd",49.80261,-119.49187,1
+"140227","Frost Rd at Southridge Dr",49.80307,-119.48303,1
+"140228","McClure Rd at Lakeshore Rd",49.81816,-119.4928,1
+"140229","McClure at Bonjou",49.816725,-119.48869,2
+"140231","South Crest Dr at Chute Lake Rd",49.79858,-119.49864,1
+"140233","Ellis St at Clement Ave",49.89404,-119.49347,1
+"140234","Enterprise Way at Commerce Ave",49.89376,-119.4206,1
+"140235","Enterprise Way at Commerce Ave",49.89403,-119.41983,1
+"140236","Gordon Dr at Sutherland Ave",49.88044,-119.47687,1
+"140237","Gordon Dr at Sutherland Ave",49.87937,-119.47727,1
+"140239","Enterprise Way at Banks Rd",49.88934,-119.42685,1
+"140240","Springfield Rd at Leckie Rd",49.87982,-119.4261,1
+"140241","Glenmore Rd N at Begbie Rd",49.941425,-119.431085,2
+"140245","Rutland Rd N at Rains Rd",49.91014,-119.38691,1
+"140246","Rutland Rd N at Rains Rd",49.91049,-119.38661,1
+"140247","South Perimeter Way at Mountainside Dr",49.78899,-119.52113,1
+"140248","Innovation Dr at Spectrum Ave",49.94787,-119.38919,1
+"140249","Innovation Dr at Spectrum Crt",49.94857,-119.38921,1
+"140250","Innovation Dr at Fleet Ave",49.94975,-119.38983,1
+"140251","Innovation Dr at Fleet Crt",49.95003,-119.38966,1
+"140252","Valley at Glen Park",49.91716,-119.4362,1
+"140253","Glenrosa Rd at Yorkton Rd",49.82797,-119.65451,1
+"140254","Rutland Rd N at McIntosh Rd",49.89226,-119.38696,1
+"140255","Sutherland Ave at Lequime St",49.87989,-119.47761,1
+"140257","Lanfranco Rd at Casorso Rd",49.85769,-119.48585,1
+"140258","Sutherland Ave at Chandler St",49.88028,-119.46876,1
+"140262","Pier Mac Way at Kel Mac Court",49.95462,-119.38839,1
+"140263","Pier Mac Way at Kel Mac Court",49.95432,-119.38873,1
+"140264","Pier Mac Way at Matrix Crst.",49.9579,-119.38675,1
+"140265","Pier Mac Way at Matrix Crst.",49.95746,-119.38704,1
+"140266","Pier Mac Way at Optic Court",49.96082,-119.38656,1
+"140267","Pier Mac Way at Optic Court",49.95993,-119.38662,1
+"140268","Old Vernon Rd at Rutland Crt",49.91808,-119.38608,1
+"140269","Valley Rd at Drysdale Blvd",49.92323,-119.43303,1
+"140270","Gordon at Lequime",49.83538,-119.48309,1
+"140271","Burtch at Springfield",49.8773,-119.46577,1
+"140272","Frost at Gordon Dr (WB)",49.80344,-119.47649,1
+"140273","Frost at Gordon (EB)",49.80339,-119.47637,1
+"140275","Gordon Dr at 900 Blk (WB)",49.8098,-119.4717,1
+"140276","Springfield Rd at Dayton St",49.87675,-119.46025,1
+"140277","Richter St at Clement Ave",49.89295,-119.48854,1
+"140278","Springfield at Benvoulin (EB)",49.87721,-119.43885,1
+"140282","McClure Rd at Gordon Dr (WB)",49.81589,-119.4837,1
+"140283","Steele Rd at Gordon Dr (NB)",49.80532,-119.4724,1
+"140284","Frost Rd at France Ct (EB)",49.80292,-119.4909,1
+"140285","Frost Rd at France Ct (EB)",49.80295,-119.48589,1
+"140286","Frost Rd at South Ridge Dr",49.80294,-119.48331,1
+"140287","Steele Rd at Gordon Dr",49.80555,-119.47217,1
+"140288","Leathead Rd at Lester Rd",49.89539,-119.41266,1
+"140289","Leathead Rd at Deese Rd",49.89551,-119.41007,1
+"140291","Leathead Rd at McPhee St",49.895415,-119.405535,2
+"140294","Leathead Rd at Hollywood Rd N",49.89546,-119.39737,1
+"140295","Leathead Rd at Hollywood Rd N (EB)",49.8953,-119.39716,1
+"140296","Leathead Rd at Montgomery Rd",49.89548,-119.38817,1
+"140297","Rutland Rd S at Holbrooke Rd E",49.88524,-119.38679,1
+"140298"," Rutland Rd S at Robson Rd E (NB)",49.88724,-119.38676,1
+"140299","Hwy 33 E at Prior Rd",49.88918,-119.3841,1
+"140300","Molnar Rd at Scarboro Rd",49.88287,-119.3793,2
+"140302","Molnar Rd at Milton Rd",49.887,-119.37984,1
+"140303","Molnar Rd at Holbrooke",49.88523,-119.3799,1
+"140304","Hwy 33 at Mallach Rd",49.88899,-119.38143,1
+"140305","Hollywood Rd N at Aurora Cr",49.89033,-119.3994,1
+"140306","Hollywood Rd N at Houghton Rd (NB)",49.89232,-119.39772,1
+"140307"," Hollywood Rd N at Houghton Rd",49.89204,-119.39791,1
+"140308","Hollywood Rd N at Leathead Rd (NB)",49.89554,-119.39785,1
+"140309","Hollywood Rd N at Leathead Rd (SB)",49.89523,-119.39802,1
+"140310"," Hollywood Rd N at Pearson Rd (SB)",49.89832,-119.39794,2
+"140312"," Hollywood Rd N at McCurdy Rd (SB)",49.90095,-119.39833,1
+"140313"," McCurdy Rd at Hollywood Rd N (WB)",49.90125,-119.39846,1
+"140314","McCurdy Rd at Euclid Rd (WB)",49.90132,-119.3933,1
+"140315","McCurdy Rd at Rutland Rd N (WB)",49.90128,-119.3872,1
+"140316","Rutland Exchange Bay F",49.89056,-119.39021,1
+"140317","Enterprise Way at Hwy 33",49.89141,-119.42379,1
+"140318","Frost Rd at France Ct",49.80109,-119.49157,1
+"140319","Killdeer Rd at Lefevere Ave (SB)",49.8006,-119.49186,1
+"140320","Frost Rd at Steele Rd (WB)",49.80398,-119.47047,1
+"140321","Frost Rd at Steele Rd (EB)",49.80394,-119.4703,1
+"140322","Hollywood Rd N at Aurora Cr (NB)",49.89136,-119.39789,1
+"140323","Leathead Rd at Hein Rd",49.89535,-119.40832,1
+"140324","Lakeshore at Lanfranco",49.85735,-119.4913,1
+"140325","Mars Rd S at Jupiter Rd",49.88087,-119.38778,1
+"140326","Rutland Rd S at Jupiter Rd",49.87881,-119.38778,1
