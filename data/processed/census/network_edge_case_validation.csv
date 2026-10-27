@@ -1,0 +1,5 @@
+final_node_id,incoming_strength,outgoing_strength,service_frequency,reachable_share,test_case
+A,0,5,5,0.5,directed_terminal_and_isolate
+B,5,0,5,0,directed_terminal_and_isolate
+C,0,0,0,0,directed_terminal_and_isolate
+only,0,0,0,0,singleton

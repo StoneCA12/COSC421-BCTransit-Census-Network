@@ -1,0 +1,4 @@
+variable,CHARACTERISTIC_ID,CHARACTERISTIC_NAME,da_rows
+median_household_income_2020,243,  Median total income of household in 2020 ($),7848
+population,1,"Population, 2021",7848
+population_density_km2,6,Population density per square kilometre,7848

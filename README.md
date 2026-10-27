@@ -34,6 +34,76 @@ source("R/02_plot_networks.R")         # draw the networks to figures/
 ```
 Requires R with the `igraph` package.
 
+## Census and accessibility (Mridul)
+
+Run `R/03_census_accessibility.R` from the repository root after the merged
+networks are available. It consumes the existing networks without rebuilding
+them, discovers the comprehensive 2021 BC Census Profile CSV by its schema, and
+joins Census attributes to 2021 Dissemination Area (DA) boundaries. Download and
+extract the Profile into `data/raw/Census/profile/` and the DA digital shapefile
+(including `.dbf`, `.shx` and `.prj`) into `data/raw/Census/boundaries/`. The
+geography-index CSV and metadata may remain alongside the Profile; they are not
+used as profile observations. Census downloads and the optional local R library
+are ignored by Git.
+
+Dependencies are `sf`, `dplyr`, `tidyr`, `readr`, `igraph` and `ggplot2`.
+Install missing packages once; the analysis never installs packages itself. For
+a repository-local library, run this in R from the project root:
+
+```r
+dir.create(".R-library", showWarnings = FALSE)
+.libPaths(c(".R-library", .libPaths()))
+install.packages(c("sf", "dplyr", "tidyr", "readr", "igraph", "ggplot2"),
+                 lib = ".R-library", repos = "https://cloud.r-project.org")
+```
+
+Then run:
+
+```sh
+Rscript R/03_census_accessibility.R
+```
+
+The final merged `stop_id` is exported as `final_node_id`. Study DAs intersect
+1,200 m buffers around each transit system's combined weekday/Sunday nodes;
+these are regional service footprints, including routes beyond city boundaries.
+All distance calculations use EPSG:3005. For each DA's point-on-surface, access
+is the sum of `F * R * exp(-distance / 400)` over system nodes within 800 m,
+including nodes outside the DA. `F` is the maximum of incoming/outgoing
+`trips_per_hour` strength; `R` is the outward reachable share of the other nodes
+in that day's graph. Weekday and Sunday frequencies are comparable averages
+over each representative day's operating span, with no five-day-total scaling.
+Percent loss uses the raw weekday score as denominator and is `NA` when it is
+zero. Fixed weekday-preferred merged-node coordinates keep day comparisons
+spatially consistent; differences from day-specific points are recorded.
+
+Main outputs in `data/processed/census/`:
+
+- `da_attributes.csv`: the three requested Census variables for all BC DAs.
+- `stop_to_da.csv`: unique final nodes, coordinates, DA assignments and fallback flags.
+- `da_accessibility.csv`: team handoff with Census variables, weekday/Sunday
+  access, loss, retention, nearby/active nodes and local frequency. Its primary
+  key is **city + dauid**; overlapping transit systems can share DAs.
+- `da_accessibility.gpkg`: the same records and complete DA geometries in EPSG:3005.
+- `census_qc.csv`, `stop_mapping_qc.csv`, `accessibility_qc.csv`: principal QC
+  summaries. Additional audit tables retain source flags, merge lineage checks,
+  coordinate shifts, overlapping DAs, missing values, Sunday increases and zeros.
+- `analysis_report.md`, `input_manifest.csv`, `session_info.txt`: run findings,
+  exact input files and dependency versions.
+
+Maps are saved to `figures/accessibility/weekday_accessibility.png` and
+`figures/accessibility/sunday_accessibility_loss.png`. They use common colour
+and spatial scales across cities; weekday square-root scaling is display-only.
+Map frames are translated for faceting; exported spatial coordinates are unchanged.
+
+Interpret these scores as a proximity/service/connectivity index. Whole rural
+DAs can have representative points far from service, and the index does not
+model walking barriers, transfer timing, destinations or population-weighted
+residence locations. The comparison combines 2021 Census DAs/population,
+2020 income and November 2026 transit schedules. Missing/suppressed Census
+values remain `NA`; Sunday increases are retained for inspection. Reachability
+uses each day's own network size, so a smaller Sunday graph can have a higher
+reachable share.
+
 ## Network construction
 - **Nodes** are bus stops. A **directed edge** links consecutive stops on a scheduled trip.
 - **Days used:** Tuesday 2026-11-17 (weekday) and Sunday 2026-11-15, the same for every city.

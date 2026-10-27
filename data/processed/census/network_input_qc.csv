@@ -1,0 +1,7 @@
+city,day_type,date,final_nodes,edges,duplicate_edges_aggregated,missing_coordinates,unknown_edge_endpoints,lineage_mismatches,merged_nodes,operating_span_hours,frequency_field
+kelowna,weekday,2026-11-17,854,1085,0,0,0,0,133,20.416666666666668,trips_per_hour
+kelowna,sunday,2026-11-15,719,882,0,0,0,0,100,18.28333333333333,trips_per_hour
+kamloops,weekday,2026-11-17,533,681,0,0,0,0,56,19.9,trips_per_hour
+kamloops,sunday,2026-11-15,510,608,0,0,0,0,54,17.31666666666666,trips_per_hour
+vernon,weekday,2026-11-17,363,415,0,0,0,0,23,16,trips_per_hour
+vernon,sunday,2026-11-15,294,322,0,0,0,0,12,11.233333333333333,trips_per_hour

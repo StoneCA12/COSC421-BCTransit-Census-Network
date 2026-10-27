@@ -1,0 +1,4 @@
+city,da_count,duplicated_city_dauids,missing_census_joins,missing_population,missing_population_density,missing_median_household_income,weekday_da_coverage,sunday_da_coverage,weekday_zero_accessibility,sunday_zero_accessibility,sunday_gt_weekday,zero_weekday_denominators,inf_values,nan_values,sunday_nodes,weekday_nodes,sunday_zero_frequency_nodes,weekday_zero_frequency_nodes,sunday_zero_reachability_nodes,weekday_zero_reachability_nodes,sunday_mean_reachable_share,weekday_mean_reachable_share
+kamloops,153,0,0,0,0,6,153,153,19,19,0,19,0,0,510,533,0,0,0,0,1,0.9925058894892014
+kelowna,270,0,0,0,0,15,270,270,54,71,0,54,0,0,719,854,0,0,3,3,0.4049070009801603,0.818094835420379
+vernon,177,0,0,0,0,5,177,177,67,87,7,67,0,0,294,363,0,0,0,0,0.662116040955631,0.6124986682495477

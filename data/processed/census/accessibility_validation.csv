@@ -1,0 +1,7 @@
+city,day_type,das_checked,maximum_accessibility_error,cross_boundary_contributing_pairs
+kelowna,weekday,270,3.552713678800501e-15,2535
+kelowna,sunday,270,3.552713678800501e-15,2413
+kamloops,weekday,153,7.105427357601002e-15,1887
+kamloops,sunday,153,3.552713678800501e-15,1799
+vernon,weekday,177,1.7763568394002505e-15,1108
+vernon,sunday,177,1.7763568394002505e-15,1015
