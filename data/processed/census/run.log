@@ -1,0 +1,36 @@
+Selected Census Profile by schema: data/raw/Census/profile/98-401-X2021006_English_CSV_data_BritishColumbia.csv
+  Profile rows scanned: 3,000,000
+  Profile rows scanned: 6,000,000
+  Profile rows scanned: 9,000,000
+  Profile rows scanned: 12,000,000
+  Profile rows scanned: 15,000,000
+  Profile rows scanned: 18,000,000
+  Profile rows scanned: 21,000,000
+Repairing 6 invalid BC geometries with st_make_valid.
+Boundaries: 57936 national; 7848 BC; 7848 Census joins; 0 unmatched BC polygons.
+# A tibble: 3 × 10
+  city    total_nodes matched_nodes unmatched_nodes percent_matched within_nodes
+  <chr>         <int>         <int>           <int>           <dbl>        <int>
+1 kamloo…         533           533               0             100          533
+2 kelowna         854           854               0             100          854
+3 vernon          363           363               0             100          363
+# ℹ 4 more variables: boundary_nodes <int>, nearest_fallback_nodes <int>,
+#   multiple_candidate_nodes <int>, missing_coordinates <int>
+# A tibble: 3 × 23
+  city   da_count duplicated_city_dauids missing_census_joins missing_population
+  <chr>     <int>                  <int>                <int>              <int>
+1 kamlo…      153                      0                    0                  0
+2 kelow…      270                      0                    0                  0
+3 vernon      177                      0                    0                  0
+# ℹ 18 more variables: missing_population_density <int>,
+#   missing_median_household_income <int>, weekday_da_coverage <int>,
+#   sunday_da_coverage <int>, weekday_zero_accessibility <int>,
+#   sunday_zero_accessibility <int>, sunday_gt_weekday <int>,
+#   zero_weekday_denominators <int>, inf_values <int>, nan_values <int>,
+#   sunday_nodes <int>, weekday_nodes <int>, sunday_zero_frequency_nodes <int>,
+#   weekday_zero_frequency_nodes <int>, sunday_zero_reachability_nodes <int>, …
+Warning message:
+Study DAs have missing/suppressed income values. NA is retained; see missing_study_census_values.csv. 
+Warning message:
+Some DAs have higher Sunday accessibility. Values retained; see sunday_increase_das.csv. 
+Finished. Outputs: data/processed/census; figures: figures/accessibility. No upstream networks rebuilt; no Git operations performed.

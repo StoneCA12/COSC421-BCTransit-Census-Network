@@ -1,0 +1,4 @@
+city,total_nodes,matched_nodes,unmatched_nodes,percent_matched,within_nodes,boundary_nodes,nearest_fallback_nodes,multiple_candidate_nodes,missing_coordinates
+kamloops,533,533,0,100,533,0,0,0,0
+kelowna,854,854,0,100,854,0,0,0,0
+vernon,363,363,0,100,363,0,0,0,0

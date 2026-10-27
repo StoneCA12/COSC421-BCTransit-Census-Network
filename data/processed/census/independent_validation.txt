@@ -1,0 +1,14 @@
+kelowna/weekday: independent Python BFS and weighted strengths passed for 854 nodes
+kelowna/sunday: independent Python BFS and weighted strengths passed for 719 nodes
+kamloops/weekday: independent Python BFS and weighted strengths passed for 533 nodes
+kamloops/sunday: independent Python BFS and weighted strengths passed for 510 nodes
+vernon/weekday: independent Python BFS and weighted strengths passed for 363 nodes
+vernon/sunday: independent Python BFS and weighted strengths passed for 294 nodes
+600 exported city/DA records: unique keys, raw losses and zero-denominator handling passed
+Raw Census spot-check 59350022: {'population': 1266.0, 'population_density_km2': 90.4, 'median_household_income_2020': 123000.0}
+Raw Census spot-check 59330042: {'population': 580.0, 'population_density_km2': 2710.3, 'median_household_income_2020': 75000.0}
+Raw Census spot-check 59350031: {'population': 823.0, 'population_density_km2': 136.1, 'median_household_income_2020': 78500.0}
+Raw Census spot-check 59331668: {'population': 0.0, 'population_density_km2': 0.0, 'median_household_income_2020': 'NA'}
+kelowna: DAs=270, Sunday increases=0
+kamloops: DAs=153, Sunday increases=0
+vernon: DAs=177, Sunday increases=7

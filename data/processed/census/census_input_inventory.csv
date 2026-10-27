@@ -1,0 +1,5 @@
+path,bytes,is_csv,profile_schema,decision
+data/raw/Census/profile/98-401-X2021006_English_CSV_data_BritishColumbia.csv,3635865253,TRUE,TRUE,profile candidate
+data/raw/Census/profile/98-401-X2021006_English_meta.txt,240272,FALSE,FALSE,metadata/index; not analysis input
+data/raw/Census/profile/98-401-X2021006_Geo_starting_row_BritishColumbia.CSV,352573,TRUE,FALSE,metadata/index; not analysis input
+data/raw/Census/profile/README_meta.txt,1421,FALSE,FALSE,metadata/index; not analysis input

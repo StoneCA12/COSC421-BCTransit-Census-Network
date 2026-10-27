@@ -1,0 +1,16 @@
+scope,metric,value
+BC,profile_rows_scanned,22705530
+BC,da_rows_processed,7848
+BC,duplicated_dauids,0
+BC,duplicate_characteristics,0
+BC,parsing_failures,0
+BC,non_da_rows_retained,0
+BC,missing_population,28
+BC,missing_population_density,28
+BC,missing_median_household_income,719
+BC,national_boundary_polygons,57936
+BC,bc_boundary_polygons,7848
+BC,census_boundary_matches,7848
+BC,missing_census_joins,0
+BC,attributes_without_polygons,0
+BC,invalid_geometries_repaired,6

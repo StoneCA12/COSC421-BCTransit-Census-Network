@@ -48,3 +48,8 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Local spatial-analysis dependencies and downloaded Census source files
+.R-library/
+data/raw/Census/
+.DS_Store

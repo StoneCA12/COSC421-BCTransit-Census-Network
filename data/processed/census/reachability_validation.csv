@@ -1,0 +1,7 @@
+city,day_type,nodes_checked,maximum_reachability_error
+kelowna,weekday,854,0
+kelowna,sunday,719,0
+kamloops,weekday,533,0
+kamloops,sunday,510,0
+vernon,weekday,363,0
+vernon,sunday,294,0
