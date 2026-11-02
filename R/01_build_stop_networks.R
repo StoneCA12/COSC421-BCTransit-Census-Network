@@ -11,7 +11,7 @@
 #   <city>_<daytype>_edges.csv, <city>_<daytype>_nodes.csv,
 #   <city>_<daytype>_shapes.csv, network_summary.csv
 #
-# Run order: 01 -> 01b -> 02 -> 03
+# Baseline run order: 01 -> 01b -> 02 -> 04
 
 library(igraph)
 
@@ -23,6 +23,7 @@ if (!dir.exists("data")) {
   stop("Can't find the data/ folder from '", getwd(),
        "'. Open the project with the .Rproj file in the project folder.")
 }
+source("R/lib/gtfs_helpers.R")
 
 # ---- settings -------------------------------------------------------------
 base_dir <- "data/raw"               # folder that contains the city folders
@@ -58,33 +59,6 @@ read_gtfs_file <- function(dir, name) {
            check.names = FALSE, fileEncoding = "UTF-8-BOM")
 }
 
-# GTFS times can be "25:10:00" (after midnight), so parse by hand
-to_sec <- function(x) {
-  parts <- strsplit(x, ":", fixed = TRUE)
-  vapply(parts, function(v) {
-    if (length(v) == 3) sum(as.numeric(v) * c(3600, 60, 1)) else NA_real_
-  }, numeric(1))
-}
-
-# Works with calendar.txt, calendar_dates.txt, or both
-# (one of your feeds only has calendar_dates.txt)
-active_services <- function(cal, cal_dates, day) {
-  d   <- format(day, "%Y%m%d")
-  svc <- character(0)
-  if (!is.null(cal)) {
-    col <- c("sunday", "monday", "tuesday", "wednesday",
-             "thursday", "friday", "saturday")[as.POSIXlt(day)$wday + 1]
-    ok  <- cal[[col]] == "1" & cal$start_date <= d & cal$end_date >= d
-    svc <- cal$service_id[ok]
-  }
-  if (!is.null(cal_dates)) {
-    ex  <- cal_dates[cal_dates$date == d, ]
-    svc <- union(svc, ex$service_id[ex$exception_type == "1"])
-    svc <- setdiff(svc, ex$service_id[ex$exception_type == "2"])
-  }
-  svc
-}
-
 build_network <- function(city, day_type) {
   dir <- find_folder(city_folders[[city]])
   day <- typical[[day_type]]
@@ -102,6 +76,12 @@ build_network <- function(city, day_type) {
   if (is.null(cal) && is.null(cal_dates)) {
     stop("Neither calendar.txt nor calendar_dates.txt found in '", dir, "'")
   }
+  if (anyDuplicated(stops$stop_id) || anyDuplicated(trips$trip_id)) {
+    stop("Duplicate stop_id or trip_id in ", dir)
+  }
+  if (file.exists(file.path(dir, "frequencies.txt"))) {
+    stop("Frequency-based GTFS requires trip expansion before construction: ", dir)
+  }
 
   svc <- active_services(cal, cal_dates, day)
   if (length(svc) == 0) {
@@ -111,6 +91,10 @@ build_network <- function(city, day_type) {
 
   trips <- trips[trips$service_id %in% svc, ]
   st    <- stop_times[stop_times$trip_id %in% trips$trip_id, ]
+  if (!nrow(trips) || nrow(st) < 2 || !all(trips$trip_id %in% st$trip_id)) {
+    stop("Active trips have insufficient or missing stop times: ", city, " / ", day_type)
+  }
+  if (!all(st$stop_id %in% stops$stop_id)) stop("Unknown stop_id in active stop times: ", dir)
 
   # Save the real paths the buses drive (shapes.txt) for this day, used only for drawing maps
   shapes <- read_gtfs_file(dir, "shapes")
@@ -123,7 +107,11 @@ build_network <- function(city, day_type) {
               file.path(out_dir, paste0(city, "_", day_type, "_shapes.csv")), row.names = FALSE)
   }
 
-  st$seq <- as.integer(st$stop_sequence)
+  st$seq <- suppressWarnings(as.numeric(st$stop_sequence))
+  if (any(!is.finite(st$seq) | st$seq < 0 | st$seq != floor(st$seq)) ||
+      anyDuplicated(st[c("trip_id", "seq")])) {
+    stop("Invalid or duplicate stop_sequence within a trip: ", dir)
+  }
   st$arr <- to_sec(st$arrival_time)
   st$dep <- to_sec(st$departure_time)
   st$arr[is.na(st$arr)] <- st$dep[is.na(st$arr)]   # blanks at non-timepoints
@@ -142,9 +130,11 @@ build_network <- function(city, day_type) {
   )
   raw$route_id <- trips$route_id[match(raw$trip_id, trips$trip_id)]
   raw <- raw[raw$from != raw$to, ]
+  if (!nrow(raw)) stop("No non-self consecutive-stop links: ", city, " / ", day_type)
 
   # operating span of the day, used to turn trip counts into trips per hour
   span_hours <- (max(st$dep, na.rm = TRUE) - min(st$dep, na.rm = TRUE)) / 3600
+  if (!is.finite(span_hours) || span_hours <= 0) stop("Invalid operating span: ", dir)
 
   # merge duplicate edges (several trips/routes use the same stop pair)
   idx   <- split(seq_len(nrow(raw)), paste(raw$from, raw$to, sep = " -> "))
@@ -172,6 +162,10 @@ build_network <- function(city, day_type) {
     lon       = as.numeric(stops$stop_lon[m]),
     stringsAsFactors = FALSE
   )
+  if (any(!is.finite(nodes$lat) | abs(nodes$lat) > 90) ||
+      any(!is.finite(nodes$lon) | abs(nodes$lon) > 180)) {
+    stop("Missing/invalid stop coordinates: ", dir)
+  }
 
   prefix <- file.path(out_dir, paste0(city, "_", day_type))
   write.csv(edges, paste0(prefix, "_edges.csv"), row.names = FALSE)
@@ -200,14 +194,7 @@ build_network <- function(city, day_type) {
 results <- list()
 for (city in names(city_folders)) {
   for (day_type in names(typical)) {
-    res <- tryCatch(
-      build_network(city, day_type),
-      error = function(e) {
-        message("SKIPPED ", city, " / ", day_type, ": ", conditionMessage(e))
-        NULL
-      }
-    )
-    if (!is.null(res)) results[[length(results) + 1]] <- res
+    results[[length(results) + 1]] <- build_network(city, day_type)
   }
 }
 

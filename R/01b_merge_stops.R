@@ -5,7 +5,7 @@
 #       `merge_distance_m` metres of each other.
 #       (Chains count: if A-B are close and B-C are close, all three merge.)
 #
-# Run order: 01 -> 01b -> 02 -> 03
+# Baseline run order: 01 -> 01b -> 02 -> 04
 #
 # Input  (from script 01):  data/processed/clean/<city>_<daytype>_edges.csv / _nodes.csv
 # Output (in data/processed/merged/):
@@ -150,11 +150,7 @@ distances <- sort(unique(c(0, merge_distance_m, sensitivity_m)))
 all_stats <- list()
 
 for (city in cities) {
-  nets <- tryCatch(
-    setNames(lapply(day_types, function(d) read_network(city, d)), day_types),
-    error = function(e) { message("SKIPPED ", city, ": ", conditionMessage(e)); NULL }
-  )
-  if (is.null(nets)) next
+  nets <- setNames(lapply(day_types, function(d) read_network(city, d)), day_types)
 
   all_stops <- unique(do.call(rbind, lapply(nets, function(n) n$nodes[, c("stop_id", "stop_name", "lat", "lon")])))
   all_stops <- all_stops[!duplicated(all_stops$stop_id), ]
