@@ -128,7 +128,7 @@ for (city in cities) {
     dev.off()
   }, error = function(e) {
     if (dev.cur() > 1) dev.off()
-    message("SKIPPED ", city, ": ", conditionMessage(e))
+    stop(city, ": ", conditionMessage(e), call. = FALSE)
   })
 }
 

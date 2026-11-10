@@ -1,0 +1,4 @@
+"city","shared_nodes","weekday_only_nodes","sunday_only_nodes","weekday_nodes_retained_share","shared_edges","weekday_only_edges","sunday_only_edges","weekday_edges_retained_share"
+"kelowna",719,135,0,0.84192037470726,880,205,2,0.811059907834101
+"kamloops",510,23,0,0.956848030018762,607,74,1,0.891336270190896
+"vernon",294,69,0,0.809917355371901,322,93,0,0.775903614457831

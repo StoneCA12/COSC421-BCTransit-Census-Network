@@ -1,0 +1,7 @@
+"city","day_type","date","validation_passed","raw_nodes","raw_edges","final_nodes","final_edges","merge_distance_m","merged_stop_groups","merge_loops_dropped","clean_edges_with_imputed_cost","clean_imputed_cost_share","clean_negative_time_edges","clean_missing_time_edges","invalid_final_costs","operating_span_hours"
+"kelowna","weekday","2026-11-17",TRUE,987,1085,854,1085,40,133,0,86,0.0792626728110599,0,0,0,20.4166666666667
+"kelowna","sunday","2026-11-15",TRUE,819,882,719,882,40,100,0,137,0.155328798185941,0,0,0,18.2833333333333
+"kamloops","weekday","2026-11-17",TRUE,589,683,533,681,40,56,0,45,0.0658857979502196,0,0,0,19.9
+"kamloops","sunday","2026-11-15",TRUE,564,608,510,608,40,54,0,117,0.192434210526316,0,0,0,17.3166666666667
+"vernon","weekday","2026-11-17",TRUE,391,424,363,415,40,23,1,45,0.106132075471698,0,0,0,16
+"vernon","sunday","2026-11-15",TRUE,311,328,294,322,40,12,1,61,0.185975609756098,0,0,0,11.2333333333333

@@ -20,19 +20,42 @@ data/
   processed/
     clean/             networks built straight from GTFS + route shapes
     merged/            networks after merging duplicate stops (use these)
-R/                     analysis scripts, run in numbered order
+    baseline/          graph/stop metrics, weekday/Sunday changes and QC
+R/                     network, baseline and Census analysis scripts
 figures/               saved plots
-report/                final write-up
+report/                generated baseline report and final write-up
 ```
 
 ## How to run
-Open the project with the `.Rproj` file (so all paths start from the project folder), then:
-```r
-source("R/01_build_stop_networks.R")   # build weekday + Sunday networks from GTFS
-source("R/01b_merge_stops.R")          # merge duplicate stops
-source("R/02_plot_networks.R")         # draw the networks to figures/
+
+For the **Oct. 26-Nov. 4 network and baseline metrics milestone**, run from the
+project root with R and `igraph` installed:
+
+```sh
+Rscript R/00_run_network_baseline.R
+Rscript tests/test_baseline_metrics.R
+Rscript tests/validate_baseline_outputs.R
 ```
-Requires R with the `igraph` package.
+
+The runner builds weekday/Sunday networks, merges stops, draws the maps and
+calculates baseline metrics. Census data is not needed. To run the stages
+individually in R:
+
+```r
+source("R/01_build_stop_networks.R")
+source("R/01b_merge_stops.R")
+source("R/02_plot_networks.R")
+source("R/04_baseline_metrics.R")
+```
+
+Results are in `data/processed/baseline/`: network and stop metrics, component
+sizes, top stops, weekday/Sunday changes, stop/edge retention and quality checks.
+See [the baseline report](report/baseline_metrics.md) for results and definitions.
+The comparison chart is `figures/baseline/weekday_sunday_baseline.png`.
+
+Path metrics use travel-time cost; strength uses service frequency. Reachability
+uses each day's active stops, so a higher Sunday share alone does not establish
+improved accessibility. Existing Census analysis runs separately as described below.
 
 ## Census and accessibility (Mridul)
 
