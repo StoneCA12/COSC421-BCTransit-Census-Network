@@ -1,0 +1,13 @@
+"city","day_type","attribute","das_used","links_used","assortativity","null_mean","p_value","border_assortativity"
+"kelowna","weekday","median_household_income_2020",209,451,0.5749,-0.0059,5e-04,0.5892
+"kelowna","weekday","population_density_km2",212,466,0.445,-0.0067,5e-04,0.5505
+"kelowna","sunday","median_household_income_2020",192,388,0.5452,-0.0068,5e-04,0.5815
+"kelowna","sunday","population_density_km2",195,399,0.4119,-0.0066,5e-04,0.5414
+"kamloops","weekday","median_household_income_2020",122,255,0.6067,-0.0125,5e-04,0.5223
+"kamloops","weekday","population_density_km2",125,272,0.4017,-0.0085,5e-04,0.4108
+"kamloops","sunday","median_household_income_2020",120,226,0.6069,-0.0082,5e-04,0.5106
+"kamloops","sunday","population_density_km2",123,242,0.4395,-0.0088,5e-04,0.4193
+"vernon","weekday","median_household_income_2020",84,151,0.4158,-0.0137,5e-04,0.4525
+"vernon","weekday","population_density_km2",84,151,0.4767,-0.0158,5e-04,0.4714
+"vernon","sunday","median_household_income_2020",63,113,0.4973,-0.0224,5e-04,0.4732
+"vernon","sunday","population_density_km2",63,113,0.4162,-0.0231,5e-04,0.4188

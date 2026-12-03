@@ -133,6 +133,34 @@ reachable share.
 - **Edge attributes:** `trips_per_hour` (service frequency) and `cost` (average travel time in seconds, used as distance for path-based metrics). Missing or non-positive travel times are set to 60 s.
 - **Stop merging:** stops with the **same name within 40 m** are treated as one stop, e.g. both sides of a street. `merge_sensitivity.csv` compares results at 0–150 m.
 
+## Network assumptions (confirmed by the network owner)
+
+These rules apply to every analysis from 05 onward. The files in
+`data/processed/merged/` are not changed; the rules are applied on top of them by
+`R/lib/network_resilience.R`.
+
+- **Exchange transfers.** The 40 m same-name merge keeps the bays of an exchange
+  ("Queensway Exchange Bay A", "Bay B", ...) as separate nodes, so on their own
+  they cannot be transferred between. Bays of one exchange are joined by
+  **two-way walking links**: same exchange name, at least one stop is a lettered or
+  numbered bay, within **200 m** (the widest exchange is 159 m). A walking link
+  costs distance / **1.2 m/s** and carries no trips. Transfers are otherwise free:
+  no waiting time or timed connections are modelled. This joins 10 exchanges in
+  Kelowna and 4 in Kamloops (Vernon's Downtown Exchange is already one stop) and
+  makes Kelowna one connected network on both days.
+- **Vernon scope.** BC Transit's Vernon feed also carries the **Shuswap Regional
+  (Salmon Arm)** routes. Their only link to Vernon, route 41 to Enderby, does not
+  run on either study day, so they form a separate network and are **left out**.
+  Vernon is the 268-stop weekday / 231-stop Sunday system, including its regional
+  routes 60 (Enderby), 61 (Lumby) and 90 (UBCO). Route 90 ends at UBCO Exchange,
+  which is also in Kelowna's study area; the two systems are analysed separately.
+- **Days, frequency and Census year** are as above: Tue 2026-11-17 and Sun
+  2026-11-15, `trips_per_hour` over each day's operating span, 2021 Census DAs.
+
+The accessibility values published by `R/03_census_accessibility.R` predate these
+rules (no exchange links, Vernon including Salmon Arm). Use the `exchange_fixed`
+results in `data/processed/sunday/` for the corrected values.
+
 ## Using the networks
 Load the files in `data/processed/merged/`:
 - `<city>_<day>_edges.csv`: `from`, `to`, `n_trips`, `n_routes`, `avg_travel_sec`, `trips_per_hour`, `cost`
@@ -176,3 +204,85 @@ the R, platform and package versions to
 the same platform reproduces the CSVs exactly. Other versions or platforms can
 differ in the last few digits, which can reorder near-tied ranks and shift some
 rank correlations slightly.
+
+## DA-to-DA neighbourhood graphs (Bao)
+
+Turns the stop networks into networks of neighbourhoods. Each node is a 2021
+Census Dissemination Area (DA), with its population, density and median
+household income. Two graphs are built:
+
+- **Transit DA graph** (directed, one per city and day): DA A -> DA B when a bus
+  goes from a stop in A straight to the next stop in B, weighted by the summed
+  `trips_per_hour`. Exchange walking links count as links (0 trips per hour).
+  Stop links inside one DA become that DA's `internal_trips_per_hour`.
+- **Border DA graph** (undirected, one per city): DA A -- DA B when the two DA
+  polygons share part of a border (a touching corner does not count). It is pure
+  geography and is used to find neighbouring DAs that the bus does not link.
+
+The graphs follow the network assumptions above. Stops are placed in DAs with
+03's `stop_to_da.csv`, and a system's DAs are 03's study DAs within 1,200 m of
+its stops, so Vernon has 144 DAs (the Salmon Arm DAs are left out). A DA is
+"served" on a day if it contains at least one stop active that day; components
+and reachability are measured among served DAs.
+
+**Run** from the project root after 03 and 05 (needs `igraph`, `sf`, `ggplot2`;
+only 03's outputs are read, not the raw Census files; runs in a few seconds):
+
+```sh
+Rscript R/12_da_networks.R
+Rscript tests/validate_da_networks.R
+```
+
+Outputs in `data/processed/da_networks/`:
+
+- `da_nodes.csv`: one row per city/day/DA with Census values, stop count,
+  internal service, degree, strength (trips per hour), hop betweenness and reach.
+- `da_edges.csv`: one row per city/day/directed DA link (`trips_per_hour`,
+  `n_bus_links`, `n_walk_links`).
+- `da_border_links.csv`: every pair of bordering DAs and whether a bus links them
+  on each day.
+- `da_network_summary.csv`, `da_border_summary.csv`: one row per city/day.
+- `da_assortativity.csv`: assortativity by median household income and by
+  population density, per city/day, with a permutation p-value (2,000 shuffles)
+  and the same measure on the border graph for comparison.
+
+Maps are in `figures/da_networks/<city>_da_network.png`.
+
+| City | Day | DAs (served / system) | Population in served DAs | DA links | Bordering pairs linked by bus (both served) |
+|---|---|---:|---:|---:|---:|
+| Kelowna | Weekday | 212 / 270 | 83.8% | 466 | 58.5% |
+| Kelowna | Sunday | 195 / 270 | 77.9% | 399 | 57.1% |
+| Kamloops | Weekday | 125 / 153 | 85.5% | 272 | 52.3% |
+| Kamloops | Sunday | 123 / 153 | 84.5% | 242 | 50.0% |
+| Vernon | Weekday | 84 / 144 | 61.3% | 151 | 57.7% |
+| Vernon | Sunday | 63 / 144 | 48.6% | 113 | 58.1% |
+
+With exchange links, every served DA can reach every other served DA in all
+three systems on both days. The main Sunday effect at DA level is coverage:
+Vernon loses 21 served DAs, and the population living in a DA with a stop falls
+from 61% to 49%. "Served" means a stop lies inside the DA, not that residents are
+within walking distance; 03's accessibility index measures walking distance.
+
+**Assortativity by income.** Assortativity asks whether DAs that are alike are
+linked to each other: +1 means buses link rich DAs with rich and poor with poor,
+0 means no pattern, -1 means buses mostly join unlike DAs. It is the correlation
+between a value at the start and at the end of each DA link (served DAs with a
+known value only). Because neighbouring DAs tend to have similar incomes, the
+border graph gives the level expected from geography alone.
+
+| City | Day | Income, transit graph | Income, border graph (geography) | Density, transit graph |
+|---|---|---:|---:|---:|
+| Kelowna | Weekday | 0.57 | 0.59 | 0.45 |
+| Kelowna | Sunday | 0.55 | 0.58 | 0.41 |
+| Kamloops | Weekday | 0.61 | 0.52 | 0.40 |
+| Kamloops | Sunday | 0.61 | 0.51 | 0.44 |
+| Vernon | Weekday | 0.42 | 0.45 | 0.48 |
+| Vernon | Sunday | 0.50 | 0.47 | 0.42 |
+
+All values are far from 0 (permutation p < 0.001): the bus mostly links
+neighbourhoods of similar income. But they are close to the geography level, so
+the network largely follows how income is already laid out across each city
+rather than separating or mixing income groups by itself. Kamloops is the one
+system clearly above geography (about +0.09). On Sunday the pattern barely
+changes in Kelowna and Kamloops and rises in Vernon (0.42 to 0.50), where
+Sunday links are slightly more income-sorted than geography (0.47).
