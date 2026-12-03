@@ -61,7 +61,37 @@ Path metrics use travel-time cost; strength uses service frequency. Reachability
 uses each day's active stops, so a higher Sunday share alone does not establish
 improved accessibility. Existing Census analysis runs separately as described below.
 
-## Census and accessibility (Mridul)
+## Final accessibility handoff (Mridul)
+
+The primary dataset for the remaining analyses is
+`data/processed/accessibility/da_accessibility.csv` (and the `da_accessibility`
+layer in the GeoPackage alongside it). Model version **`exchange_fixed_v1`**
+uses the confirmed system scope, exchange transfers and a fixed weekday
+destination base. It contains 567 city/DA records: Kelowna 270, Kamloops 153 and
+Vernon 144. The 33 out-of-scope Vernon/Shuswap DAs are retained separately for
+audit, with `NA` primary scores. Missing Census values and zero-weekday
+percentage denominators remain `NA`.
+
+```sh
+# After the existing 03, 05 and 07b outputs are available:
+Rscript R/07c_finalize_accessibility.R
+Rscript tests/test_final_accessibility.R
+Rscript tests/validate_final_accessibility.R
+```
+
+The resilience and equity runners also run `07c` at the appropriate point.
+Emmanuel's models and scenarios validate their graph reconstruction against the
+handoff and consume its primary baseline scores. The cross-city summary uses
+the same primary city statistics. Bao's DA-network keys must match this study
+footprint exactly. Original `03` scores and all four `07b` variants remain
+available as sensitivity results; they are not overwritten.
+
+See [the exact formula, schema and sample rules](report/accessibility_handoff.md)
+and [the branch audit and merge order](report/branch_integration_review.md).
+From R, use `source("R/lib/final_accessibility.R")` followed by
+`read_final_accessibility()` to load and validate the primary handoff.
+
+## Original Census processing and accessibility sensitivity (Mridul)
 
 Run `R/03_census_accessibility.R` from the repository root after the merged
 networks are available. It consumes the existing networks without rebuilding
@@ -162,8 +192,9 @@ These rules apply to every analysis from 05 onward. The files in
   2026-11-15, `trips_per_hour` over each day's operating span, 2021 Census DAs.
 
 The accessibility values published by `R/03_census_accessibility.R` predate these
-rules (no exchange links, Vernon including Salmon Arm). Use the `exchange_fixed`
-results in `data/processed/sunday/` for the corrected values.
+rules (no exchange links, Vernon including Salmon Arm). The finalized primary
+handoff is `data/processed/accessibility/da_accessibility.csv`, generated from
+and independently checked against the `exchange_fixed` definition in `07b`.
 
 ## Using the networks
 Load the files in `data/processed/merged/`:
@@ -196,7 +227,7 @@ definitions are in [the resilience report](report/network_resilience.md).
 **Run** from the project root:
 
 ```sh
-Rscript R/00_run_resilience_analysis.R    # runs 05, 06, 07, 07b, 08 and 08b; about 30 minutes, mostly 06
+Rscript R/00_run_resilience_analysis.R    # runs 05, 06, 07, 07b, 07c, 08 and 08b; mostly 06
 Rscript tests/test_network_resilience.R   # known-answer tests of R/lib/network_resilience.R
 Rscript tests/validate_resilience_outputs.R
 ```
@@ -314,6 +345,9 @@ Rscript R/09_income_accessibility.R
 Rscript R/10_sunday_improvements.R
 Rscript R/11_integrate_findings.R
 ```
+
+When running those stages individually, run `Rscript R/07c_finalize_accessibility.R`
+first. The combined equity runner includes that handoff step automatically.
 
 RQ2 fits income/accessibility associations adjusted for population density;
 RQ3 fits income/Sunday percentage-loss associations on DAs with positive

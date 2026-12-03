@@ -30,6 +30,7 @@ retention <- read_output("data/processed/sunday/sunday_retention.csv")
 stability <- read_output("data/processed/sunday/hub_stability.csv")
 null_model <- read_output("data/processed/sunday/sunday_null_model.csv")
 access <- read_output("data/processed/sunday/accessibility_retention.csv")
+primary_access <- read_output("data/processed/accessibility/city_summary.csv")
 
 # ---- redundancy and connectivity of each network ----------------------------
 structure_rows <- list()
@@ -128,9 +129,9 @@ indicators <- list(
   list("Sunday outcome", "Accessibility kept (03 as published)", "more retained",
        pick(access, "population_weighted_retention", variant = "published")),
   list("Sunday outcome", "Accessibility kept (system, fixed denominator, exchange-linked)", "more retained",
-       pick(access, "population_weighted_retention", variant = "exchange_fixed")),
+       pick(primary_access, "ratio_of_population_weighted_access")),
   list("Sunday outcome", "Residents with weekday access losing all access (exchange-linked)", "more degraded",
-       pick(access, "population_share_losing_all", variant = "exchange_fixed")),
+       pick(primary_access, "share_weekday_served_population_losing_all")),
   list("Sunday structure", "Betweenness centralization on Sunday", "more hub-dependent",
        pick(stability, "sunday_betweenness_centralization", variant = "exchange")),
   list("Sunday structure", "Top-10 hubs unchanged on Sunday (of 10)", "more stable",

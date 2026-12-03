@@ -10,7 +10,7 @@
 if (basename(getwd()) == "R") setwd("..")
 if (dir.exists(".R-library")) .libPaths(c(".R-library", .libPaths()))
 for (script in c("R/05_centrality_metrics.R", "R/06_structural_vulnerability.R",
-                 "R/07_sunday_resilience.R", "R/07b_sunday_accessibility.R",
+                 "R/07_sunday_resilience.R", "R/07b_sunday_accessibility.R", "R/07c_finalize_accessibility.R",
                  "R/08_cross_city_comparison.R", "R/08b_resilience_figures.R")) {
   cat("\nRunning", script, "\n")
   source(script, local = new.env())
