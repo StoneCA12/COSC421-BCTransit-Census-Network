@@ -61,6 +61,17 @@ stopifnot(all(is.na(x$out_closeness[3:4])))
 equal(x$out_reachable, c(2, 1, 0, 0))
 stopifnot(identical(x$articulation_point, c(FALSE, TRUE, FALSE, FALSE)))
 equal(sum(x$pagerank), 1)
+d <- degree_summary(x)
+equal(c(d$n_bus_links, d$mean_in_degree, d$mean_total_degree, d$median_total_degree, d$max_total_degree),
+      c(2, 0.5, 1, 1, 2))
+equal(c(d$share_one_in_one_out, d$share_degree_4_plus, d$share_terminal), c(0.25, 0, 0.75))
+# Top-k by degree keeps every stop tied at the cut-off and ranks ties as "min".
+tied <- data.frame(stop_id = c("a", "b", "c", "d", "e"), total_degree = c(4, 6, 4, 4, 2),
+                   total_strength = c(1, 1, 3, 2, 9))
+td <- top_degree_stops(tied, k = 2)
+stopifnot(identical(td$stop_id, c("b", "c", "d", "a")))
+equal(td$degree_rank, c(1, 2, 2, 2))
+stopifnot(nrow(top_degree_stops(tied, k = 1)) == 1, nrow(top_degree_stops(tied, k = 5)) == 5)
 equal(gini(c(1, 1, 1, 1)), 0)
 equal(gini(c(0, 0, 0, 4)), 0.75)
 stopifnot(is.na(gini(c(0, 0))))

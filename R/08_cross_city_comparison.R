@@ -129,7 +129,7 @@ indicators <- list(
        pick(access, "population_weighted_retention", variant = "published")),
   list("Sunday outcome", "Accessibility kept (system, fixed denominator, exchange-linked)", "more retained",
        pick(access, "population_weighted_retention", variant = "exchange_fixed")),
-  list("Sunday outcome", "Residents losing all access (exchange-linked)", "more degraded",
+  list("Sunday outcome", "Residents with weekday access losing all access (exchange-linked)", "more degraded",
        pick(access, "population_share_losing_all", variant = "exchange_fixed")),
   list("Sunday structure", "Betweenness centralization on Sunday", "more hub-dependent",
        pick(stability, "sunday_betweenness_centralization", variant = "exchange")),

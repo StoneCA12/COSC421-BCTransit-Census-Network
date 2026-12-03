@@ -18,6 +18,8 @@
 #   network_centralization.csv  one row per city/day/variant
 #   centrality_correlations.csv Spearman correlation for each pair of measures
 #   top_stops.csv               ten highest-betweenness stops per city/day/variant
+#   degree_summary.csv          mean/median/max degree and degree shape per city/day
+#   top_degree_stops.csv        top-5 stops by total degree per city/day, ties kept
 #   exchange_links.csv          walking links added between exchange bays
 #   system_scope.csv            stops and links kept from each GTFS feed
 #   centrality_validation.csv   largest difference from the baseline metrics
@@ -40,6 +42,7 @@ baseline_fields <- c(in_degree = "in_degree", out_degree = "out_degree", total_d
 measures <- c("total_degree", "total_strength", "betweenness", "out_harmonic", "in_harmonic", "pagerank")
 
 stop_rows <- network_rows <- correlation_rows <- top_rows <- link_rows <- check_rows <- scope_rows <- list()
+degree_rows <- top_degree_rows <- list()
 for (city in cfg$cities) {
   keep <- system_stop_ids(city)
   for (day in cfg$days) {
@@ -87,6 +90,12 @@ for (city in cfg$cities) {
       top_rows[[key]] <- cbind(rank = seq_along(top), stop_rows[[key]][top, ])
 
       if (variant == "service") {
+        # Degree uses bus links only, so the service row stands for both variants.
+        degree_rows[[key]] <- cbind(data.frame(city, day_type = day), degree_summary(cent))
+        top_degree_rows[[key]] <- top_degree_stops(stop_rows[[key]][c("city", "day_type", "stop_id",
+          "stop_name", "in_degree", "out_degree", "total_degree", "total_strength", "strength_rank",
+          "betweenness_rank")])
+
         # The service network must reproduce the baseline stop metrics exactly.
         # The excluded Shuswap stops cannot be reached from Vernon, so only the
         # stop-count normalisation differs: rescale those baseline columns.
@@ -118,6 +127,8 @@ save_table(stop_tbl, out_dir, "stop_centrality.csv")
 save_table(network_tbl, out_dir, "network_centralization.csv")
 save_table(do.call(rbind, correlation_rows), out_dir, "centrality_correlations.csv")
 save_table(do.call(rbind, top_rows), out_dir, "top_stops.csv")
+save_table(do.call(rbind, degree_rows), out_dir, "degree_summary.csv")
+save_table(do.call(rbind, top_degree_rows), out_dir, "top_degree_stops.csv")
 save_table(do.call(rbind, link_rows), out_dir, "exchange_links.csv")
 save_table(do.call(rbind, scope_rows), out_dir, "system_scope.csv")
 save_table(do.call(rbind, check_rows), out_dir, "centrality_validation.csv")

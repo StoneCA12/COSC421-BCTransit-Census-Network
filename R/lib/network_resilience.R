@@ -206,6 +206,45 @@ centralization_summary <- function(g, cent) {
   )
 }
 
+# Degree profile of a network, from stop_centrality() output. Degree counts bus
+# links only (in + out), so it is the same in both variants. A stop in the middle
+# of a one-way line has in = out = 1 (total 2); a total of 4 or more marks a branch
+# point or a stop where routes cross.
+degree_summary <- function(cent) {
+  deg <- cent$total_degree
+  data.frame(
+    n_stops = nrow(cent),
+    n_bus_links = sum(cent$out_degree),
+    mean_in_degree = mean(cent$in_degree),
+    mean_out_degree = mean(cent$out_degree),
+    mean_total_degree = mean(deg),
+    median_total_degree = stats::median(deg),
+    max_total_degree = max(deg),
+    share_one_in_one_out = mean(cent$in_degree == 1 & cent$out_degree == 1),
+    share_degree_4_plus = mean(deg >= 4),
+    share_terminal = mean(cent$in_degree == 0 | cent$out_degree == 0)
+  )
+}
+
+# Stops in the top k by total degree, keeping every stop tied at the cut-off
+# (degree_rank = 1 + the number of stops with a strictly higher degree).
+top_degree_stops <- function(stops, k = 5) {
+  degree_rank <- rank(-stops$total_degree, ties.method = "min")
+  keep <- which(degree_rank <= k)
+  keep <- keep[order(degree_rank[keep], -stops$total_strength[keep], stops$stop_id[keep])]
+  cbind(degree_rank = degree_rank[keep], stops[keep, , drop = FALSE], row.names = NULL)
+}
+
+# R, platform and package versions, so a rerun can be compared like for like.
+write_session_info <- function(path, packages = c("igraph", "sf")) {
+  versions <- vapply(packages, function(p) tryCatch(as.character(utils::packageVersion(p)),
+                                                    error = function(e) "not installed"), character(1))
+  for (p in packages) if (versions[[p]] != "not installed") loadNamespace(p)
+  dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
+  writeLines(c(paste(R.version.string, "|", paste(packages, versions, collapse = " | ")),
+               "", utils::capture.output(utils::sessionInfo())), path)
+}
+
 # Redundancy of the undirected footprint (two-way walking links included in the
 # exchange variant) and of the scheduled service (route overlap, two-way links).
 redundancy_summary <- function(g) {

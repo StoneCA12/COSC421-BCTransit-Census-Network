@@ -69,6 +69,22 @@ for (city in cfg$cities) {
   }
   cat(city, ": exchange links, reachability, single-stop removal, curves and Sunday retention verified.\n")
 }
+# Degree tables agree with the stop-level table, and ties at the cut-off are kept.
+deg <- read_out("data/processed/centrality/degree_summary.csv")
+top_deg <- read_out("data/processed/centrality/top_degree_stops.csv", colClasses = c(stop_id = "character"))
+for (city in cfg$cities) for (day in cfg$days) {
+  c_s <- cent[cent$city == city & cent$day_type == day & cent$variant == "service", ]
+  c_e <- cent[cent$city == city & cent$day_type == day & cent$variant == "exchange", ]
+  stopifnot(identical(c_s$total_degree, c_e$total_degree))
+  row <- deg[deg$city == city & deg$day_type == day, ]
+  same(row$mean_total_degree, mean(c_s$total_degree))
+  same(row$mean_in_degree, sum(c_s$in_degree) / nrow(c_s))
+  same(row$max_total_degree, max(c_s$total_degree))
+  t <- top_deg[top_deg$city == city & top_deg$day_type == day, ]
+  cutoff <- min(t$total_degree)
+  stopifnot(setequal(t$stop_id, c_s$stop_id[c_s$total_degree >= cutoff]),
+            sum(c_s$total_degree > cutoff) < 5, nrow(t) >= 5)
+}
 # Cross-city values are copied faithfully from their source tables.
 x <- read_out("data/processed/cross_city/cross_city_indicators.csv")
 cen <- read_out("data/processed/centrality/network_centralization.csv")

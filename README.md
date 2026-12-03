@@ -144,3 +144,35 @@ edges <- read.csv("data/processed/merged/kelowna_weekday_edges.csv", colClasses 
 nodes <- read.csv("data/processed/merged/kelowna_weekday_nodes.csv", colClasses = c(stop_id = "character"))
 g <- graph_from_data_frame(edges, directed = TRUE, vertices = nodes)
 ```
+
+## Centrality, vulnerability and Sunday resilience (Kaedyn)
+
+Stop centrality and degree, structural vulnerability (RQ1), the network side of
+Sunday resilience (RQ3) and the cross-city comparison (RQ4). Results and
+definitions are in [the resilience report](report/network_resilience.md).
+
+**Prerequisites**
+
+- R with `igraph`, plus `sf` for `R/07b_sunday_accessibility.R`. The published
+  outputs used R 4.5.1, igraph 2.3.3 and sf 1.1.3. A repository-local
+  `.R-library`, set up as in the Census section above, is used when present.
+- The merged networks and baseline outputs, from `Rscript R/00_run_network_baseline.R`.
+- The Census accessibility outputs, from `Rscript R/03_census_accessibility.R`
+  (which needs the Census downloads described above). Only 03's outputs in
+  `data/processed/census/` are read, not the raw Census files.
+
+**Run** from the project root:
+
+```sh
+Rscript R/00_run_resilience_analysis.R    # runs 05, 06, 07, 07b, 08 and 08b; about 30 minutes, mostly 06
+Rscript tests/test_network_resilience.R   # known-answer tests of R/lib/network_resilience.R
+Rscript tests/validate_resilience_outputs.R
+```
+
+Outputs go to `data/processed/centrality/`, `vulnerability/`, `sunday/` and
+`cross_city/`, and the figures to `figures/resilience/`. The runner also writes
+the R, platform and package versions to
+`data/processed/resilience_session_info.txt`. A rerun with the same versions on
+the same platform reproduces the CSVs exactly. Other versions or platforms can
+differ in the last few digits, which can reorder near-tied ranks and shift some
+rank correlations slightly.

@@ -18,8 +18,9 @@ scripts listed in [Reproducing the results](#8-reproducing-the-results).
   betweenness are only weakly related (Spearman 0.19–0.51), so the busiest stops are usually not the structural
   bottlenecks.
 - **Structural vulnerability (RQ1).** The critical stops are Kelowna's Highway 97 bridge corridor (Queensway Exchange,
-  Westside Rd and Westlake-Hudson stations, Boucherie Mountain Exchange; closing any one disconnects 21% of stop pairs),
-  Vernon's Downtown Exchange (69%) and two Kamloops cut stops that are the only way into areas of 76–79 stops (26–28%).
+  Westside Rd and Westlake-Hudson stations, Boucherie Mountain Exchange; closing any one breaks the directed path for
+  21% of ordered stop pairs, mainly trips out of West Kelowna, although the network stays weakly connected), Vernon's
+  Downtown Exchange (69%) and two Kamloops cut stops that are the only way into areas of 76–79 stops (26–28%).
   The top 5% of stops by betweenness disconnect 2.3–2.9 times as many pairs as typical (middle-50%) stops and cost
   2.6–3.3 times as much travel-time efficiency. Removing the 2% of stops with the highest (recomputed) betweenness
   leaves only 9–15% of stop pairs connected, against 71–78% when the same number of random stops is lost.
@@ -29,8 +30,8 @@ scripts listed in [Reproducing the results](#8-reproducing-the-results).
   less damaging than losing as many random stops (96–100% of pairs kept, against 9–48%). The costs show up as longer
   paths (a quarter of Kamloops stop pairs are at least 25% slower) and, in Kamloops, much greater dependence on one
   downtown hub (centralization 0.28 → 0.44), which makes its Sunday network the most fragile of the three.
-- **Neighbourhood accessibility.** Population-weighted Sunday accessibility is 45% of the weekday level in Kelowna, 53%
-  in Kamloops and 59% in Vernon (exchange-linked, weekday base). As published in 03 these are 33%, 55% and 72%; the
+- **Neighbourhood accessibility.** Population-weighted retention, Σ(population × Sunday access) / Σ(population ×
+  weekday access) over DAs, is 45% in Kelowna, 53% in Kamloops and 59% in Vernon (exchange-linked, weekday base). As published in 03 these are 33%, 55% and 72%; the
   exchange-bay artifact depresses Kelowna's published figure. Sunday leaves 10% of Kelowna and 16% of Vernon residents
   (in areas with weekday access) with no access at all, and none in Kamloops. Descriptively, losses are *not*
   concentrated in lower-income neighbourhoods.
@@ -52,10 +53,14 @@ scheduled trip; edge cost = mean scheduled travel time; edge weight = trips per 
 | System | Stops, weekday / Sunday | Exchanges with bays | Bay pairs linked | Reachable pairs, weekday: service → exchange-linked | Sunday: service → exchange-linked |
 |---|---:|---:|---:|---:|---:|
 | Kelowna | 854 / 719 | 10 | 130 | 81.8% → 100.0% | 40.5% → 100.0% |
-| Kamloops | 533 / 510 | 4 | 59 | 99.3% → 99.3% | 100.0% → 100.0% |
+| Kamloops | 533 / 510 | 4 | 59 | 99.25% → 99.25% | 100.0% → 100.0% |
 | Vernon | 268 / 231 | 0 | 0 | 100.0% → 100.0% | 100.0% → 100.0% |
 
-Every analysis is therefore run on two versions of each network:
+Kamloops is the one system that is not fully connected after the bay fix: on the weekday, 99.25% of ordered stop pairs
+are reachable in both versions, because four stops can either not be reached from the rest of the network or not reach
+it (see [Limitations](#7-limitations)). Its Sunday network is fully connected.
+
+Because of the bay artifact, every analysis is run on two versions of each network:
 
 - **Service network**: the merged network unchanged (what the baseline and the accessibility index use).
 - **Exchange-linked network**: the same, plus two-way walking links between stops that share an exchange name when at
@@ -81,6 +86,9 @@ of all ordered stop pairs whose shortest path passes through it). Damage from a 
 that *remain*, so losing a removed stop's own trips is not counted:
 
 - **Connected pairs kept**: the share of previously connected ordered stop pairs that still have a directed path.
+  Pairs are ordered (A → B and B → A count separately), so a "disconnected" pair has lost its directed path in that
+  direction. It is not necessarily physically cut off: the reverse trip may still exist, and the surviving graph can
+  remain weakly connected.
 - **Efficiency kept**: the share of the sum of 1 / travel time kept, which also registers detours.
 
 Service-network centralities reproduce the baseline's `node_metrics.csv` exactly (largest relative difference 4.5e-15,
@@ -99,6 +107,58 @@ after rescaling Vernon's stop-count normalisation).
 
 Exchange-linked values; the service network's centralization is in brackets. Centralization is Freeman's, scaled so a
 star scores 1. Cut stops are articulation points of the undirected footprint.
+
+### Degree
+
+Degree counts bus links only (walking links excluded), so it is the same in both versions of a network.
+
+| System | Day | Mean in- (= out-) degree | Mean total degree | Median / max total degree | Stops with one link in and one out | Stops with total degree ≥ 4 |
+|---|---|---:|---:|---:|---:|---:|
+| Kelowna | weekday | 1.27 | 2.54 | 2 / 10 | 73% | 21% |
+| Kelowna | Sunday | 1.23 | 2.45 | 2 / 10 | 76% | 18% |
+| Kamloops | weekday | 1.28 | 2.56 | 2 / 9 | 70% | 17% |
+| Kamloops | Sunday | 1.19 | 2.38 | 2 / 9 | 81% | 14% |
+| Vernon | weekday | 1.16 | 2.32 | 2 / 15 | 85% | 9% |
+| Vernon | Sunday | 1.11 | 2.23 | 2 / 14 | 90% | 6% |
+
+Every directed link adds one to a stop's out-degree and one to another stop's in-degree, so mean in-degree = mean
+out-degree = links / stops, and mean total degree is twice that. A stop in the middle of a one-way line has exactly one
+link in and one out (total degree 2), so **an average just above 2 means these are mostly chains of single-route
+stops**: each stop has on average only 1.1–1.3 scheduled next stops. Only 9–21% of stops are branch points or route
+crossings (total degree 4 or more), and under 1% are terminals with no link in or no link out. Vernon has the
+lowest average degree (2.32) and the highest share of simple line stops (85%), consistent with its hub-and-spoke design.
+Kelowna and Kamloops have more junctions (2.54–2.56). Sunday lowers the average degree in every system as branches stop
+running, and most of all in Kamloops (2.56 → 2.38), where routes are consolidated. The median is 2 in every network, and
+the average says little about the hubs, which are better described by the maximum and the stops below.
+
+Highest-degree stops on the weekday (top 5 by total degree; every stop tied at the cut-off is kept, so a list can be
+longer than five):
+
+| System | Rank | Stop | In / out | Total degree | Frequency rank | Betweenness rank (exchange-linked) |
+|---|---:|---|---:|---:|---:|---:|
+| Kelowna | 1 | Acland Rd at Old Vernon Rd | 5 / 5 | 10 | 1 | 6 |
+| Kelowna | 1 | Springfield Rd at Barlee Rd | 5 / 5 | 10 | 2 | 2 |
+| Kelowna | 3 | Innovation Dr at Airport Way | 3 / 4 | 7 | 16 | 269 |
+| Kelowna | 3 | Lequime Rd at Gordon Dr | 4 / 3 | 7 | 73 | 79 |
+| Kelowna | 3 | Ross Rd at Daimler Dr | 3 / 4 | 7 | 184 | 288 |
+| Kamloops | 1 | Campus Dr at WolfPack Rd | 3 / 6 | 9 | 1 | 40 |
+| Kamloops | 1 | 6th Ave at Victoria St | 2 / 7 | 9 | 2 | 4 |
+| Kamloops | 1 | Columbia St at 3rd Ave | 4 / 5 | 9 | 11 | 6 |
+| Kamloops | 4 | Columbia St W at Greenstone Dr | 3 / 5 | 8 | 8 | 11 |
+| Kamloops | 5 | Summit Dr at Notre Dame Dr | 4 / 3 | 7 | 7 | 36 |
+| Vernon | 1 | Downtown Exchange | 8 / 7 | 15 | 1 | 1 |
+| Vernon | 2 | 30 Ave & 35 St | 3 / 4 | 7 | 2 | 2 |
+| Vernon | 3 | 34 St & 24 Ave | 3 / 3 | 6 | 3 | 12 |
+| Vernon | 3 | 48th & 29th | 3 / 3 | 6 | 5 | 4 |
+| Vernon | 3 | 29th St & 39th Ave | 3 / 3 | 6 | 5 | 3 |
+
+The service network is used here, the betweenness rank comes from the exchange-linked network, and rank ties share the
+lowest rank. Kelowna and Kamloops have no high-degree exchange because their exchanges are split into bays, each served
+by only a few routes. Their highest-degree stops are instead street junctions where several routes diverge. Some of
+these junctions are also structural bottlenecks (Springfield Rd at Barlee Rd, 6th Ave at Victoria St), but others are
+not (Innovation Dr at Airport Way and Ross Rd at Daimler Dr rank below 250th by betweenness). Vernon's Downtown Exchange
+is a single node and has twice the degree of any other stop. Sunday lists, including the ties, are in
+`data/processed/centrality/top_degree_stops.csv`: on Sunday, Vernon has 11 stops tied at fourth place with degree 4.
 
 Highest-betweenness stops on the weekday (exchange-linked), with their frequency rank among all stops:
 
@@ -166,8 +226,13 @@ Closing a whole exchange (all of its bays):
 | Vernon | Downtown Exchange | 1 | 69.0% | 50.4% |
 
 - **Kelowna.** The five most damaging stops are all on the bridge corridor: Queensway Exchange Bay B, the two Westside
-  Rd stations, Westlake-Hudson station and Boucherie Mountain Exchange Bay A. Closing any one disconnects about 21% of
-  pairs, because it severs the 249 West Kelowna stops from the rest of the system.
+  Rd stations, Westlake-Hudson station and Boucherie Mountain Exchange Bay A. Closing any one breaks the directed path
+  for about 21% of ordered pairs, but it does not physically isolate West Kelowna: the surviving network stays weakly
+  connected, and every lost pair loses only one direction of travel. About 250 stops, mostly in West Kelowna, fall out
+  of the largest strongly connected component. The rest of the system can still reach almost all of them (98–99%), but
+  only 1–2% of them can still reach the rest. In effect, the corridor is the only scheduled way out of West Kelowna in
+  one direction. Closing all of Queensway or Westbank Exchange, by contrast, does split the network into separate
+  pieces (two and three weak components).
 - **Vernon** has a single point of failure in Downtown Exchange. Its run of 27 Ave stops lies on a one-way segment with no
   alternative path, so closing any of them disconnects 18–24% of pairs.
 - **Kamloops.** Falcon Rd at Oriole Rd and Flamingo Rd at Highland Rd are cut stops: each is the only way into an area of
@@ -302,7 +367,14 @@ disconnect 72% of stop pairs.
 ### 4.4 Neighbourhood accessibility on Sunday
 
 The accessibility index from 03 (A = Σ frequency × reachability × distance decay over stops within 800 m) was recomputed
-exactly as published (largest difference 1.1e-10) and then changed one step at a time:
+exactly as published (largest difference 1.1e-10) and then changed one step at a time. For each system, **population-
+weighted retention** is
+
+  retention = Σ (population<sub>i</sub> × Sunday access<sub>i</sub>) / Σ (population<sub>i</sub> × weekday access<sub>i</sub>)
+
+summed over the system's DAs *i* with a known population and weekday access above zero. A DA with no weekday access
+adds nothing to the denominator, and it has no Sunday access either, so it does not change the ratio. This is not the
+mean of DA-level ratios: DAs with more residents and more weekday access count for more.
 
 | System | As published (03) | Own system only | Weekday reachability base | Exchange-linked | Residents losing at least half | Residents losing all access |
 |---|---:|---:|---:|---:|---:|---:|
@@ -310,8 +382,9 @@ exactly as published (largest difference 1.1e-10) and then changed one step at a
 | Kamloops | 55% | 55% | 53% | **53%** | 45% | 0% |
 | Vernon | 72% | 68% | 59% | **59%** | 42% | 16.2% |
 
-The first four columns are population-weighted Sunday accessibility as a share of weekday. The last two columns use the
-exchange-linked version, among residents of areas with weekday access.
+The first four columns are population-weighted retention, as defined above. The last two columns use the exchange-linked
+version and are shares of residents of DAs with weekday access, not of all residents (Vernon's study area has many rural
+DAs with no weekday access; see [Limitations](#7-limitations)).
 
 - **Own system only**: removes Shuswap stops and the 33 Salmon Arm-area DAs from Vernon (177 → 144 DAs). This also
   removes 03's seven Vernon DAs with *higher* Sunday than weekday access. They arose because 03 divides reachable stops by
@@ -324,7 +397,7 @@ exchange-linked version, among residents of areas with weekday access.
 
 Descriptive split by within-city income tercile (exchange-linked; not adjusted for density):
 
-| System | Accessibility kept: lower / middle / upper income | Residents losing all access: lower / middle / upper |
+| System | Accessibility kept: lower / middle / upper income | Residents with weekday access losing all access: lower / middle / upper |
 |---|---:|---:|
 | Kelowna | 45% / 45% / 41% | 7.6% / 0% / 27.6% |
 | Kamloops | 55% / 54% / 48% | 0% / 0% / 0% |
@@ -346,14 +419,14 @@ Weekday structure (exchange-linked) against Sunday outcomes:
 | Redundancy | Independent cycles per 100 stops | 35.6 | 34.1 | 14.2 |
 | Redundancy | Stops in the largest biconnected block | 81% | 74% | 48% |
 | Redundancy | Links served by two or more routes | 13% | 35% | 12% |
-| Connectivity | Reachable pairs: service / exchange-linked | 82% / 100% | 99% / 99% | 100% / 100% |
+| Connectivity | Reachable pairs: service / exchange-linked | 82% / 100% | 99.25% / 99.25% | 100% / 100% |
 | Connectivity | Mean travel time between connected stops | 39 min | 32 min | 36 min |
 | Sunday outcome | Hourly frequency kept | 50% | 53% | 66% |
 | Sunday outcome | Stops kept | 84% | 96% | 86% |
 | Sunday outcome | Weekday stop pairs still connected | 71% | 92% | 74% |
 | Sunday outcome | Travel-time efficiency kept | 74% | 79% | 77% |
-| Sunday outcome | Neighbourhood accessibility kept | 45% | 53% | 59% |
-| Sunday outcome | Residents losing all access | 10% | 0% | 16% |
+| Sunday outcome | Neighbourhood accessibility kept (population-weighted retention) | 45% | 53% | 59% |
+| Sunday outcome | Residents with weekday access losing all access | 10% | 0% | 16% |
 | Sunday structure | Betweenness centralization on Sunday | 0.19 | 0.44 | 0.68 |
 | Sunday structure | Targeted robustness R10 on Sunday | 0.06 | 0.05 | 0.05 |
 
@@ -362,18 +435,21 @@ All indicators, with ranks, are in `data/processed/cross_city/cross_city_compari
 **Do hub dependence, redundancy and connectivity explain Sunday retention?** Partly. Each explains a different kind of
 loss:
 
-- **Connectivity does not separate the systems once the bay artifact is removed.** All three are fully connected on both
-  days. In the service network Kelowna would look like the system that falls apart on Sunday; that is a construction
+- **Connectivity does not separate the systems once the bay artifact is removed.** Kelowna and Vernon are fully
+  connected on both days, and Kamloops is fully connected on Sunday and nearly so on the weekday (99.25% of ordered
+  pairs reachable, with four stops outside its largest strongly connected component). In the service network Kelowna would look like the system that falls apart on Sunday; that is a construction
   artifact, not a finding.
 - **Route-overlap redundancy goes with coverage.** Kamloops has by far the most links served by several routes. On
-  Sunday it halves its routes yet keeps 96% of its stops and 92% of its connected pairs, and no resident loses all access.
+  Sunday it halves its routes yet keeps 96% of its stops and 92% of its connected pairs, and no resident with weekday
+  access loses all of it.
   It pays for this with redundancy: alternatives disappear, paths lengthen and the network concentrates on downtown,
   becoming the most fragile Sunday network.
 - **Hub dependence goes with all-or-nothing losses.** Vernon is the most hub-dependent and least redundant system. Only
   48% of its stops are in its largest biconnected block; the rest sit in route loops attached to the network through
   five cut stops, Downtown Exchange chief among them. Sunday keeps the hub and most of the
   frequency (66%, the most of the three), so average accessibility holds up best. But when a spoke is not served, its
-  neighbourhoods have no alternative: 16% of residents lose all Sunday access, the most of the three.
+  neighbourhoods have no alternative: 16% of residents with weekday access lose all Sunday access, the most of the
+  three.
 - **Low hub dependence did not protect Kelowna.** Kelowna is the least centralized and among the most cyclic systems,
   and its Sunday backbone is unchanged, yet it keeps the least: 42% of trips, 50% of hourly frequency, 84% of stops and
   45% of accessibility. Its losses come from service levels, not structure.
@@ -395,7 +471,7 @@ loss:
 - **Equity and improvement scenarios (Emmanuel).** Candidate targets from the structural results:
   - Kelowna's bridge corridor: the only link to West Kelowna; any one station disconnects 21% of pairs.
   - Vernon's Downtown Exchange: a single point of failure.
-  - Vernon's Sunday spokes: 16% of residents lose all Sunday access.
+  - Vernon's Sunday spokes: 16% of residents with weekday access lose all Sunday access.
   - Kamloops' Sunday route consolidation: longer paths and a 0.44-centralized network. A cross-town Sunday link that
     bypasses Seymour St at 4th Ave would directly reduce that hub dependence.
 
@@ -431,13 +507,13 @@ Rscript tests/test_network_resilience.R   # known-answer tests of the library
 Rscript tests/validate_resilience_outputs.R
 ```
 
-Dependencies: `igraph`; `07b` also needs `sf` (install it into `.R-library` as described in the README). `07b` reads
+Dependencies: R and `igraph`; `07b` also needs `sf` (install it into `.R-library` as described in the README). `07b` reads
 03's outputs (`da_accessibility.gpkg`, `da_accessibility.csv`, `node_service_metrics.csv`), not the raw Census files.
 
 | Script | Purpose | Outputs |
 |---|---|---|
 | `R/lib/network_resilience.R` | shared functions: exchange links, system scope, centrality, removal damage, redundancy | |
-| `R/05_centrality_metrics.R` | stop centrality and concentration, checked against the baseline | `data/processed/centrality/` |
+| `R/05_centrality_metrics.R` | stop centrality, degree profile and highest-degree stops, concentration, checked against the baseline | `data/processed/centrality/` |
 | `R/06_structural_vulnerability.R` | single-stop and exchange closures, attack curves | `data/processed/vulnerability/` |
 | `R/07_sunday_resilience.R` | Sunday retention, decomposition, null model, hub stability, stop changes | `data/processed/sunday/` |
 | `R/07b_sunday_accessibility.R` | accessibility index variants and income split | `data/processed/sunday/` |
@@ -450,4 +526,15 @@ Checks that run with the analysis:
 - full-feed trip and route counts match `baseline/network_metrics.csv`;
 - the accessibility index reproduces 03's published values (largest difference 1.1e-10);
 - `validate_resilience_outputs.R` re-derives the exported reachability, single-stop removals and Sunday retention by
-  breadth-first search, independently of the travel-time code used in the analysis.
+  breadth-first search, independently of the travel-time code used in the analysis, and checks the degree tables
+  against the stop-level table.
+
+**Versions and reproducibility.** The published outputs were produced with R 4.5.1 (x86_64-w64-mingw32, Windows),
+igraph 2.3.3 and sf 1.1.3. The runner records the versions of each run in `data/processed/resilience_session_info.txt`.
+Rerunning with those versions on the same platform reproduces the CSV outputs byte for byte. That guarantee does not
+extend to other R, igraph or BLAS versions or to other platforms. Floating-point sums in shortest-path, betweenness and
+efficiency calculations can then differ in the last few digits. Values agree to numerical precision, but stops whose
+betweenness or damage is tied, or nearly tied, can swap places, which changes a few ranks, top-10 lists and Spearman
+correlations slightly. An independent rerun reproduced the main results within numerical precision, but it showed
+differences of this kind in some near-tied ranks and correlations. Random removals use fixed seeds and R's default random number generator, so they repeat across
+platforms.
