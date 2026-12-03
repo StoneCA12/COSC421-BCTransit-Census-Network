@@ -1,0 +1,100 @@
+"dimension","indicator","higher_means","city","value","resilience_rank"
+"hub dependence","Betweenness centralization (Freeman)","more hub-dependent","kelowna",0.203314832386535,1
+"hub dependence","Betweenness centralization (Freeman)","more hub-dependent","kamloops",0.284894091484818,2
+"hub dependence","Betweenness centralization (Freeman)","more hub-dependent","vernon",0.684655764732709,3
+"hub dependence","Share of shortest paths through the top stop","more hub-dependent","kelowna",0.236291134851312,1
+"hub dependence","Share of shortest paths through the top stop","more hub-dependent","kamloops",0.340430879458533,2
+"hub dependence","Share of shortest paths through the top stop","more hub-dependent","vernon",0.769451719185605,3
+"hub dependence","Top-5 stops' share of all betweenness","more hub-dependent","kelowna",0.0382446036744057,1
+"hub dependence","Top-5 stops' share of all betweenness","more hub-dependent","kamloops",0.0504385135000281,2
+"hub dependence","Top-5 stops' share of all betweenness","more hub-dependent","vernon",0.0853242136070534,3
+"hub dependence","Largest single-stop disconnection (share of pairs)","more hub-dependent","kelowna",0.212918778792332,1
+"hub dependence","Largest single-stop disconnection (share of pairs)","more hub-dependent","kamloops",0.276872429744874,2
+"hub dependence","Largest single-stop disconnection (share of pairs)","more hub-dependent","vernon",0.690321308890203,3
+"hub dependence","Largest exchange-closure disconnection (share of pairs)","more hub-dependent","kelowna",0.449860293580251,2
+"hub dependence","Largest exchange-closure disconnection (share of pairs)","more hub-dependent","kamloops",0.407453989625628,1
+"hub dependence","Largest exchange-closure disconnection (share of pairs)","more hub-dependent","vernon",0.690321308890203,3
+"hub dependence","Pairs lost after targeted removal of 2% of stops","more hub-dependent","kelowna",0.877681741009415,2
+"hub dependence","Pairs lost after targeted removal of 2% of stops","more hub-dependent","kamloops",0.84982640497108,1
+"hub dependence","Pairs lost after targeted removal of 2% of stops","more hub-dependent","vernon",0.911749339680144,3
+"hub dependence","Pairs lost after random removal of 2% of stops","more fragile","kelowna",0.215285966627223,1
+"hub dependence","Pairs lost after random removal of 2% of stops","more fragile","kamloops",0.292440270007975,3
+"hub dependence","Pairs lost after random removal of 2% of stops","more fragile","vernon",0.29242141468087,2
+"redundancy","Independent cycles per 100 stops","more redundant","kelowna",35.5971896955503,1
+"redundancy","Independent cycles per 100 stops","more redundant","kamloops",34.1463414634146,2
+"redundancy","Independent cycles per 100 stops","more redundant","vernon",14.1791044776119,3
+"redundancy","Meshedness (alpha index)","more redundant","kelowna",0.178508514386377,1
+"redundancy","Meshedness (alpha index)","more redundant","kamloops",0.171536286522149,2
+"redundancy","Meshedness (alpha index)","more redundant","vernon",0.0715630885122411,3
+"redundancy","Stops in the largest biconnected block","more redundant","kelowna",0.812646370023419,1
+"redundancy","Stops in the largest biconnected block","more redundant","kamloops",0.74484052532833,2
+"redundancy","Stops in the largest biconnected block","more redundant","vernon",0.477611940298507,3
+"redundancy","Articulation (cut) stops","less redundant","kelowna",0.0281030444964871,2
+"redundancy","Articulation (cut) stops","less redundant","kamloops",0.0393996247654784,3
+"redundancy","Articulation (cut) stops","less redundant","vernon",0.0186567164179104,1
+"redundancy","Stops whose removal disconnects any pair","less redundant","kelowna",0.844262295081967,1
+"redundancy","Stops whose removal disconnects any pair","less redundant","kamloops",0.868667917448405,2
+"redundancy","Stops whose removal disconnects any pair","less redundant","vernon",0.958955223880597,3
+"redundancy","Links served by two or more routes","more redundant","kelowna",0.134562211981567,2
+"redundancy","Links served by two or more routes","more redundant","kamloops",0.348017621145374,1
+"redundancy","Links served by two or more routes","more redundant","vernon",0.122186495176849,3
+"redundancy","Two-way (reciprocated) links","more redundant","kelowna",0.106912442396313,1
+"redundancy","Two-way (reciprocated) links","more redundant","kamloops",0.0763582966226138,2
+"redundancy","Two-way (reciprocated) links","more redundant","vernon",0.0385852090032154,3
+"connectivity","Reachable stop pairs, service network","more connected","kelowna",0.818094835420379,3
+"connectivity","Reachable stop pairs, service network","more connected","kamloops",0.992505889489201,2
+"connectivity","Reachable stop pairs, service network","more connected","vernon",1,1
+"connectivity","Reachable stop pairs, exchange-linked","more connected","kelowna",1,1
+"connectivity","Reachable stop pairs, exchange-linked","more connected","kamloops",0.992505889489201,3
+"connectivity","Reachable stop pairs, exchange-linked","more connected","vernon",1,1
+"connectivity","Mean travel time between connected stops (min)","less efficient","kelowna",39.1253036907363,3
+"connectivity","Mean travel time between connected stops (min)","less efficient","kamloops",31.7705094114836,1
+"connectivity","Mean travel time between connected stops (min)","less efficient","vernon",36.2689340061018,2
+"connectivity","Global efficiency (1/h)","more efficient","kelowna",2.44401364388087,3
+"connectivity","Global efficiency (1/h)","more efficient","kamloops",3.17671501788455,1
+"connectivity","Global efficiency (1/h)","more efficient","vernon",3.01448589644238,2
+"Sunday outcome","Scheduled trips kept","more retained","kelowna",0.421286031042129,3
+"Sunday outcome","Scheduled trips kept","more retained","kamloops",0.43857634902411,2
+"Sunday outcome","Scheduled trips kept","more retained","vernon",0.464516129032258,1
+"Sunday outcome","Average hourly frequency kept","more retained","kelowna",0.501999594595278,3
+"Sunday outcome","Average hourly frequency kept","more retained","kamloops",0.534107918746889,2
+"Sunday outcome","Average hourly frequency kept","more retained","vernon",0.660135766838747,1
+"Sunday outcome","Stops kept","more retained","kelowna",0.84192037470726,3
+"Sunday outcome","Stops kept","more retained","kamloops",0.956848030018762,1
+"Sunday outcome","Stops kept","more retained","vernon",0.861940298507463,2
+"Sunday outcome","Weekday stop pairs still connected","more retained","kelowna",0.70867389101971,3
+"Sunday outcome","Weekday stop pairs still connected","more retained","kamloops",0.922393055491399,1
+"Sunday outcome","Weekday stop pairs still connected","more retained","vernon",0.742495388227402,2
+"Sunday outcome","Pairs among Sunday stops still connected","more retained","kelowna",1,1
+"Sunday outcome","Pairs among Sunday stops still connected","more retained","kamloops",1,1
+"Sunday outcome","Pairs among Sunday stops still connected","more retained","vernon",1,1
+"Sunday outcome","Travel-time efficiency kept","more retained","kelowna",0.742864723468689,3
+"Sunday outcome","Travel-time efficiency kept","more retained","kamloops",0.793888210469185,1
+"Sunday outcome","Travel-time efficiency kept","more retained","vernon",0.771477553027959,2
+"Sunday outcome","Pairs among Sunday stops at least 25% slower","more degraded","kelowna",0.0460733531948195,1
+"Sunday outcome","Pairs among Sunday stops at least 25% slower","more degraded","kamloops",0.253334103779036,3
+"Sunday outcome","Pairs among Sunday stops at least 25% slower","more degraded","vernon",0.0890457368718238,2
+"Sunday outcome","Accessibility kept (03 as published)","more retained","kelowna",0.333169115581567,3
+"Sunday outcome","Accessibility kept (03 as published)","more retained","kamloops",0.552491187126965,2
+"Sunday outcome","Accessibility kept (03 as published)","more retained","vernon",0.719943000556021,1
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kelowna",0.447085449569266,3
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kamloops",0.528605289939145,2
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","vernon",0.588594677186529,1
+"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","kelowna",0.103337021182931,2
+"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","kamloops",0,1
+"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","vernon",0.161634821774165,3
+"Sunday structure","Betweenness centralization on Sunday","more hub-dependent","kelowna",0.193238947560601,1
+"Sunday structure","Betweenness centralization on Sunday","more hub-dependent","kamloops",0.440967463220316,2
+"Sunday structure","Betweenness centralization on Sunday","more hub-dependent","vernon",0.679062579968797,3
+"Sunday structure","Top-10 hubs unchanged on Sunday (of 10)","more stable","kelowna",10,1
+"Sunday structure","Top-10 hubs unchanged on Sunday (of 10)","more stable","kamloops",3,3
+"Sunday structure","Top-10 hubs unchanged on Sunday (of 10)","more stable","vernon",4,2
+"Sunday structure","Robustness R10 to targeted removal, weekday","more robust","kelowna",0.0794210823231808,2
+"Sunday structure","Robustness R10 to targeted removal, weekday","more robust","kamloops",0.0965029524087289,1
+"Sunday structure","Robustness R10 to targeted removal, weekday","more robust","vernon",0.0432676458127072,3
+"Sunday structure","Robustness R10 to targeted removal, Sunday","more robust","kelowna",0.0560595717404816,1
+"Sunday structure","Robustness R10 to targeted removal, Sunday","more robust","kamloops",0.046122465213074,3
+"Sunday structure","Robustness R10 to targeted removal, Sunday","more robust","vernon",0.0469108405682338,2
+"Sunday structure","Sunday stop loss vs random loss of as many stops (pairs kept)","more benign","kelowna",0.873485222047024,2
+"Sunday structure","Sunday stop loss vs random loss of as many stops (pairs kept)","more benign","kamloops",0.521374318706177,3
+"Sunday structure","Sunday stop loss vs random loss of as many stops (pairs kept)","more benign","vernon",0.874132015810277,1

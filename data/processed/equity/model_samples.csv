@@ -1,0 +1,13 @@
+"city","variant","rq","footprint_das","missing_income","missing_density","zero_weekday_access","zero_weekday_with_observed_census","missing_census_or_invalid_income","undefined_loss_after_census_exclusion","included","sunday_increases_included"
+"kelowna","exchange_fixed","RQ2",270,15,0,54,47,15,0,255,0
+"kelowna","exchange_fixed","RQ3",270,15,0,54,47,15,47,208,0
+"kelowna","published","RQ2",270,15,0,54,47,15,0,255,0
+"kelowna","published","RQ3",270,15,0,54,47,15,47,208,0
+"kamloops","exchange_fixed","RQ2",153,6,0,19,19,6,0,147,0
+"kamloops","exchange_fixed","RQ3",153,6,0,19,19,6,19,128,0
+"kamloops","published","RQ2",153,6,0,19,19,6,0,147,0
+"kamloops","published","RQ3",153,6,0,19,19,6,19,128,0
+"vernon","exchange_fixed","RQ2",144,2,0,56,54,2,0,142,0
+"vernon","exchange_fixed","RQ3",144,2,0,56,54,2,54,88,0
+"vernon","published","RQ2",177,5,0,67,64,5,0,172,7
+"vernon","published","RQ3",177,5,0,67,64,5,64,108,7

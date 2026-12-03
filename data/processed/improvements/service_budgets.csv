@@ -1,0 +1,10 @@
+"city","strategy","date","selected_route_id","selected_route_name","template_day","baseline_revenue_hours","budget_fraction","allowed_added_revenue_hours","actual_added_revenue_hours","expected_added_trips","sunday_operating_span_hours","income_lower_cutoff","income_upper_cutoff"
+"kelowna","baseline","2026-11-15",NA,NA,"sunday",259.35,0.1,0,0,0,18.2833333333333,80000,104000
+"kelowna","untargeted","2026-11-15",NA,NA,"sunday",259.35,0.1,25.935,25.935,57,18.2833333333333,80000,104000
+"kelowna","targeted","2026-11-15","10-KEL","North Rutland / Downtown","sunday",259.35,0.1,25.935,25.935,57.8195476575121,18.2833333333333,80000,104000
+"kamloops","baseline","2026-11-15",NA,NA,"sunday",154.566666666667,0.1,0,0,0,17.3166666666667,80000,101333.333333333
+"kamloops","untargeted","2026-11-15",NA,NA,"sunday",154.566666666667,0.1,15.4566666666667,15.4566666666667,38.2,17.3166666666667,80000,101333.333333333
+"kamloops","targeted","2026-11-15","2-KAM","Parkcrest","sunday",154.566666666667,0.1,15.4566666666667,15.4566666666667,41.3279857397505,17.3166666666667,80000,101333.333333333
+"vernon","baseline","2026-11-15",NA,NA,"sunday",51.5833333333333,0.1,0,0,0,11.2333333333333,75500,94000
+"vernon","untargeted","2026-11-15",NA,NA,"sunday",51.5833333333333,0.1,5.15833333333333,5.15833333333333,14.4,11.2333333333333,75500,94000
+"vernon","targeted","2026-11-15","5-VER","South Vernon","sunday",51.5833333333333,0.1,5.15833333333333,5.15833333333333,11.6244131455399,11.2333333333333,75500,94000
