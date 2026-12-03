@@ -1,0 +1,7 @@
+"city","day_type","feed_stops","system_stops","feed_links","system_links","excluded_stops","excluded_trips_per_hour"
+"kelowna","weekday",854,854,1085,1085,0,0
+"kelowna","sunday",719,719,882,882,0,0
+"kamloops","weekday",533,533,681,681,0,0
+"kamloops","sunday",510,510,608,608,0,0
+"vernon","weekday",363,268,415,311,95,95.5625
+"vernon","sunday",294,231,322,257,63,56.8842729970327

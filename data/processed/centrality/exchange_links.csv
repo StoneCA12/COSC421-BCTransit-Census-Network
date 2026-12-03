@@ -1,0 +1,354 @@
+"city","day_type","exchange","from","from_name","to","to_name","distance_m","walk_sec"
+"kelowna","weekday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140008","Boucherie Mountain Exchange Bay B",28.043345986303,23.3694549885859
+"kelowna","weekday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140009","Boucherie Mountain Exchange Bay C",16.9006407837743,14.0838673198119
+"kelowna","weekday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140010","Boucherie Mountain Exchange Bay D",59.0900331863907,49.2416943219922
+"kelowna","weekday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140011","Boucherie Mountain Exchange Bay E",75.7347651677485,63.1123043064571
+"kelowna","weekday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140165","Boucherie Mountain Exchange Bay F",101.727917070705,84.7732642255876
+"kelowna","weekday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140009","Boucherie Mountain Exchange Bay C",18.8448111023889,15.7040092519908
+"kelowna","weekday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140010","Boucherie Mountain Exchange Bay D",65.5723580583872,54.6436317153227
+"kelowna","weekday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140011","Boucherie Mountain Exchange Bay E",81.3513633838749,67.7928028198957
+"kelowna","weekday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140165","Boucherie Mountain Exchange Bay F",73.8252825240832,61.5210687700693
+"kelowna","weekday","boucherie mountain exchange","140009","Boucherie Mountain Exchange Bay C","140010","Boucherie Mountain Exchange Bay D",49.8052547523848,41.5043789603207
+"kelowna","weekday","boucherie mountain exchange","140009","Boucherie Mountain Exchange Bay C","140011","Boucherie Mountain Exchange Bay E",66.2634879096628,55.2195732580524
+"kelowna","weekday","boucherie mountain exchange","140009","Boucherie Mountain Exchange Bay C","140165","Boucherie Mountain Exchange Bay F",90.7450470623829,75.6208725519858
+"kelowna","weekday","boucherie mountain exchange","140010","Boucherie Mountain Exchange Bay D","140011","Boucherie Mountain Exchange Bay E",16.6792389964474,13.8993658303728
+"kelowna","weekday","boucherie mountain exchange","140010","Boucherie Mountain Exchange Bay D","140165","Boucherie Mountain Exchange Bay F",122.241780469535,101.868150391279
+"kelowna","weekday","boucherie mountain exchange","140011","Boucherie Mountain Exchange Bay E","140165","Boucherie Mountain Exchange Bay F",133.205098020714,111.004248350595
+"kelowna","weekday","kelowna general hospital","102928","Kelowna General Hospital Bay A","102930","Kelowna General Hospital Bay C",43.7821308012816,36.485109001068
+"kelowna","weekday","mission rec exchange","103022","Mission Rec Exchange Bay B","103023","Mission Rec Exchange Bay C",36.6943257932904,30.578604827742
+"kelowna","weekday","okanagan college exchange","103028","Okanagan College Exchange Bay A","103030","Okanagan College Exchange Bay B",47.0080623303752,39.1733852753127
+"kelowna","weekday","okanagan college exchange","103028","Okanagan College Exchange Bay A","103457","Okanagan College Exchange Bay C",139.378750941787,116.148959118155
+"kelowna","weekday","okanagan college exchange","103030","Okanagan College Exchange Bay B","103457","Okanagan College Exchange Bay C",95.2702615585747,79.3918846321456
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103070","Orchard Park Exchange Bay B",17.8056111252695,14.838009271058
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103071","Orchard Park Exchange Bay C",34.4778735082557,28.7315612568798
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103072","Orchard Park Exchange Bay D",45.4428800610418,37.8690667175348
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103073","Orchard Park Exchange Bay E",29.3178311933863,24.4315259944886
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103075","Orchard Park Exchange Bay F",16.2730472310697,13.560872692558
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103077","Orchard Park Exchange Bay H",71.3634257853024,59.469521487752
+"kelowna","weekday","orchard park exchange","103069","Orchard Park Exchange Bay A","103079","Orchard Park Exchange Bay G",22.1079597558092,18.4232997965077
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103071","Orchard Park Exchange Bay C",16.6792389972375,13.8993658310313
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103072","Orchard Park Exchange Bay D",28.5098480384648,23.7582066987207
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103073","Orchard Park Exchange Bay E",14.1696266026653,11.8080221688877
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103075","Orchard Park Exchange Bay F",10.9731746946493,9.14431224554112
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103077","Orchard Park Exchange Bay H",89.0052397841304,74.171033153442
+"kelowna","weekday","orchard park exchange","103070","Orchard Park Exchange Bay B","103079","Orchard Park Exchange Bay G",38.663275863944,32.2193965532867
+"kelowna","weekday","orchard park exchange","103071","Orchard Park Exchange Bay C","103072","Orchard Park Exchange Bay D",14.1696045392114,11.8080037826762
+"kelowna","weekday","orchard park exchange","103071","Orchard Park Exchange Bay C","103073","Orchard Park Exchange Bay E",12.0473483693898,10.0394569744915
+"kelowna","weekday","orchard park exchange","103071","Orchard Park Exchange Bay C","103075","Orchard Park Exchange Bay F",23.3875822673513,19.4896518894594
+"kelowna","weekday","orchard park exchange","103071","Orchard Park Exchange Bay C","103077","Orchard Park Exchange Bay H",105.501047199676,87.9175393330635
+"kelowna","weekday","orchard park exchange","103071","Orchard Park Exchange Bay C","103079","Orchard Park Exchange Bay G",54.745888544765,45.6215737873042
+"kelowna","weekday","orchard park exchange","103072","Orchard Park Exchange Bay D","103073","Orchard Park Exchange Bay E",16.6792389972375,13.8993658310313
+"kelowna","weekday","orchard park exchange","103072","Orchard Park Exchange Bay D","103075","Orchard Park Exchange Bay F",31.1345794608779,25.9454828840649
+"kelowna","weekday","orchard park exchange","103072","Orchard Park Exchange Bay D","103077","Orchard Park Exchange Bay H",114.611435389951,95.5095294916261
+"kelowna","weekday","orchard park exchange","103072","Orchard Park Exchange Bay D","103079","Orchard Park Exchange Bay G",63.4175491322382,52.8479576101985
+"kelowna","weekday","orchard park exchange","103073","Orchard Park Exchange Bay E","103075","Orchard Park Exchange Bay F",14.4553404636404,12.0461170530337
+"kelowna","weekday","orchard park exchange","103073","Orchard Park Exchange Bay E","103077","Orchard Park Exchange Bay H",97.9459334230756,81.6216111858963
+"kelowna","weekday","orchard park exchange","103073","Orchard Park Exchange Bay E","103079","Orchard Park Exchange Bay G",46.7513129556319,38.9594274630266
+"kelowna","weekday","orchard park exchange","103075","Orchard Park Exchange Bay F","103077","Orchard Park Exchange Bay H",83.5069354740105,69.5891128950088
+"kelowna","weekday","orchard park exchange","103075","Orchard Park Exchange Bay F","103079","Orchard Park Exchange Bay G",32.3180956209021,26.9317463507517
+"kelowna","weekday","orchard park exchange","103077","Orchard Park Exchange Bay H","103079","Orchard Park Exchange Bay G",51.1948153578505,42.6623461315421
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102854","Queensway Exchange Bay J",83.2236387480794,69.3530322900662
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102855","Queensway Exchange Bay I",101.1130685793,84.2608904827497
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102856","Queensway Exchange Bay H",122.553186318632,102.127655265527
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102857","Queensway Exchange Bay G",141.292338717696,117.74361559808
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102858","Queensway Exchange Bay F",133.879084801745,111.565904001454
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102859","Queensway Exchange Bay E",114.584096519614,95.4867470996786
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102860","Queensway Exchange Bay D",94.8187611601184,79.0156343000986
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102861","Queensway Exchange Bay C",78.6945017025998,65.5787514188332
+"kelowna","weekday","queensway exchange","102853","Queensway Exchange Bay B","102862","Queensway Exchange Bay A",17.9104882494811,14.9254068745676
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102855","Queensway Exchange Bay I",17.9105030916959,14.9254192430799
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102856","Queensway Exchange Bay H",39.4187891132513,32.8489909277095
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102857","Queensway Exchange Bay G",58.0726398899467,48.3938665749556
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102858","Queensway Exchange Bay F",51.5032407185323,42.9193672654436
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102859","Queensway Exchange Bay E",32.9155751492654,27.4296459577212
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102860","Queensway Exchange Bay D",16.6926590535775,13.9105492113146
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102861","Queensway Exchange Bay C",14.8195841133171,12.3496534277643
+"kelowna","weekday","queensway exchange","102854","Queensway Exchange Bay J","102862","Queensway Exchange Bay A",101.1130685793,84.2608904827497
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102856","Queensway Exchange Bay H",21.5213463732588,17.934455311049
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102857","Queensway Exchange Bay G",40.181125324583,33.4842711038192
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102858","Queensway Exchange Bay F",34.6789076029334,28.8990896691112
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102859","Queensway Exchange Bay E",18.0659336809806,15.0549447341505
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102860","Queensway Exchange Bay D",15.4967879279327,12.9139899399439
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102861","Queensway Exchange Bay C",27.7736128925004,23.144677410417
+"kelowna","weekday","queensway exchange","102855","Queensway Exchange Bay I","102862","Queensway Exchange Bay A",119.008835549266,99.174029624388
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102857","Queensway Exchange Bay G",18.9232719396792,15.769393283066
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102858","Queensway Exchange Bay F",18.5186200133197,15.4321833444331
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102859","Queensway Exchange Bay E",17.1958609186865,14.3298840989054
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102860","Queensway Exchange Bay D",32.7375195337234,27.2812662781028
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102861","Queensway Exchange Bay C",48.0756235680042,40.0630196400035
+"kelowna","weekday","queensway exchange","102856","Queensway Exchange Bay H","102862","Queensway Exchange Bay A",140.457889969662,117.048241641385
+"kelowna","weekday","queensway exchange","102857","Queensway Exchange Bay G","102858","Queensway Exchange Bay F",14.9505024551508,12.458752045959
+"kelowna","weekday","queensway exchange","102857","Queensway Exchange Bay G","102859","Queensway Exchange Bay E",30.0717556096722,25.0597963413935
+"kelowna","weekday","queensway exchange","102857","Queensway Exchange Bay G","102860","Queensway Exchange Bay D",49.2713307638907,41.0594423032422
+"kelowna","weekday","queensway exchange","102857","Queensway Exchange Bay G","102861","Queensway Exchange Bay C",65.429682128198,54.5247351068317
+"kelowna","weekday","queensway exchange","102857","Queensway Exchange Bay G","102862","Queensway Exchange Bay A",159.185106526923,132.654255439103
+"kelowna","weekday","queensway exchange","102858","Queensway Exchange Bay F","102859","Queensway Exchange Bay E",19.3753271103408,16.146105925284
+"kelowna","weekday","queensway exchange","102858","Queensway Exchange Bay F","102860","Queensway Exchange Bay D",39.418895193727,32.8490793281059
+"kelowna","weekday","queensway exchange","102858","Queensway Exchange Bay F","102861","Queensway Exchange Bay C",55.8919763531226,46.5766469609355
+"kelowna","weekday","queensway exchange","102858","Queensway Exchange Bay F","102862","Queensway Exchange Bay A",151.631261647937,126.359384706614
+"kelowna","weekday","queensway exchange","102859","Queensway Exchange Bay E","102860","Queensway Exchange Bay D",20.0598133332128,16.7165111110107
+"kelowna","weekday","queensway exchange","102859","Queensway Exchange Bay E","102861","Queensway Exchange Bay C",36.5375171414976,30.447930951248
+"kelowna","weekday","queensway exchange","102859","Queensway Exchange Bay E","102862","Queensway Exchange Bay A",132.306632929809,110.255527441507
+"kelowna","weekday","queensway exchange","102860","Queensway Exchange Bay D","102861","Queensway Exchange Bay C",16.4777038083371,13.7314198402809
+"kelowna","weekday","queensway exchange","102860","Queensway Exchange Bay D","102862","Queensway Exchange Bay A",112.461394745573,93.7178289546443
+"kelowna","weekday","queensway exchange","102861","Queensway Exchange Bay C","102862","Queensway Exchange Bay A",96.2265295935311,80.1887746612759
+"kelowna","weekday","rutland exchange","103193","Rutland Exchange Bay A","140148","Rutland Exchange Bay B",39.4161289010803,32.8467740842336
+"kelowna","weekday","rutland exchange","103193","Rutland Exchange Bay A","140149","Rutland Exchange Bay C",115.341197703068,96.1176647525568
+"kelowna","weekday","rutland exchange","103193","Rutland Exchange Bay A","140150","Rutland Exchange Bay D",10.4097048770605,8.67475406421712
+"kelowna","weekday","rutland exchange","103193","Rutland Exchange Bay A","140151","Rutland Exchange Bay E",40.3921932577194,33.6601610480995
+"kelowna","weekday","rutland exchange","103193","Rutland Exchange Bay A","140316","Rutland Exchange Bay F",156.422315069912,130.351929224927
+"kelowna","weekday","rutland exchange","140148","Rutland Exchange Bay B","140149","Rutland Exchange Bay C",75.9353883790283,63.2794903158569
+"kelowna","weekday","rutland exchange","140148","Rutland Exchange Bay B","140150","Rutland Exchange Bay D",38.1896390170259,31.8246991808549
+"kelowna","weekday","rutland exchange","140148","Rutland Exchange Bay B","140151","Rutland Exchange Bay E",10.0075433980265,8.33961949835539
+"kelowna","weekday","rutland exchange","140148","Rutland Exchange Bay B","140316","Rutland Exchange Bay F",117.196736468262,97.6639470568854
+"kelowna","weekday","rutland exchange","140149","Rutland Exchange Bay C","140150","Rutland Exchange Bay D",113.018788566389,94.1823238053245
+"kelowna","weekday","rutland exchange","140149","Rutland Exchange Bay C","140151","Rutland Exchange Bay E",76.5920680338179,63.8267233615149
+"kelowna","weekday","rutland exchange","140149","Rutland Exchange Bay C","140316","Rutland Exchange Bay F",42.0416777431644,35.034731452637
+"kelowna","weekday","rutland exchange","140150","Rutland Exchange Bay D","140151","Rutland Exchange Bay E",36.551940186437,30.4599501553642
+"kelowna","weekday","rutland exchange","140150","Rutland Exchange Bay D","140316","Rutland Exchange Bay F",153.307854251867,127.756545209889
+"kelowna","weekday","rutland exchange","140151","Rutland Exchange Bay E","140316","Rutland Exchange Bay F",116.768786667611,97.3073222230093
+"kelowna","weekday","south pandosy exchange","103016","South Pandosy Exchange Bay A","103025","South Pandosy Exchange Bay B",18.1432715732372,15.1193929776977
+"kelowna","weekday","ubco exchange","140098","UBCO Exchange","140099","UBCO Exchange Bay A",73.5974489541886,61.3312074618238
+"kelowna","weekday","ubco exchange","140098","UBCO Exchange","140101","UBCO Exchange Bay B",61.4700921360719,51.2250767800599
+"kelowna","weekday","ubco exchange","140098","UBCO Exchange","140102","UBCO Exchange Bay C",74.5010031878569,62.0841693232141
+"kelowna","weekday","ubco exchange","140098","UBCO Exchange","140103","UBCO Exchange Bay D",84.446103671333,70.3717530594442
+"kelowna","weekday","ubco exchange","140098","UBCO Exchange","140104","UBCO Exchange Bay E",16.2485116681479,13.5404263901233
+"kelowna","weekday","ubco exchange","140099","UBCO Exchange Bay A","140101","UBCO Exchange Bay B",66.0810837220539,55.0675697683783
+"kelowna","weekday","ubco exchange","140099","UBCO Exchange Bay A","140102","UBCO Exchange Bay C",77.9268403093911,64.9390335911592
+"kelowna","weekday","ubco exchange","140099","UBCO Exchange Bay A","140103","UBCO Exchange Bay D",88.014361066305,73.3453008885875
+"kelowna","weekday","ubco exchange","140099","UBCO Exchange Bay A","140104","UBCO Exchange Bay E",87.222452071047,72.6853767258725
+"kelowna","weekday","ubco exchange","140101","UBCO Exchange Bay B","140102","UBCO Exchange Bay C",14.6900371515955,12.2416976263296
+"kelowna","weekday","ubco exchange","140101","UBCO Exchange Bay B","140103","UBCO Exchange Bay D",25.9071071972762,21.5892559977301
+"kelowna","weekday","ubco exchange","140101","UBCO Exchange Bay B","140104","UBCO Exchange Bay E",62.4582695045197,52.0485579204331
+"kelowna","weekday","ubco exchange","140102","UBCO Exchange Bay C","140103","UBCO Exchange Bay D",11.2410847039478,9.36757058662317
+"kelowna","weekday","ubco exchange","140102","UBCO Exchange Bay C","140104","UBCO Exchange Bay E",73.4983366661271,61.2486138884392
+"kelowna","weekday","ubco exchange","140103","UBCO Exchange Bay D","140104","UBCO Exchange Bay E",82.1594391723974,68.4661993103311
+"kelowna","weekday","westbank exchange","140004","Westbank Exchange Bay A","140005","Westbank Exchange Bay B",76.7278522146526,63.9398768455438
+"kelowna","weekday","westbank exchange","140004","Westbank Exchange Bay A","140006","Westbank Exchange Bay C",15.8256536533149,13.1880447110957
+"kelowna","weekday","westbank exchange","140004","Westbank Exchange Bay A","140214","Westbank Exchange Bay E",115.864333705087,96.553611420906
+"kelowna","weekday","westbank exchange","140005","Westbank Exchange Bay B","140006","Westbank Exchange Bay C",65.3843759557044,54.486979963087
+"kelowna","weekday","westbank exchange","140005","Westbank Exchange Bay B","140214","Westbank Exchange Bay E",53.1180163078542,44.2650135898785
+"kelowna","weekday","westbank exchange","140006","Westbank Exchange Bay C","140214","Westbank Exchange Bay E",100.928184096795,84.1068200806626
+"kelowna","sunday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140008","Boucherie Mountain Exchange Bay B",28.043345986303,23.3694549885859
+"kelowna","sunday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140009","Boucherie Mountain Exchange Bay C",16.9006407837743,14.0838673198119
+"kelowna","sunday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140010","Boucherie Mountain Exchange Bay D",59.0900331863907,49.2416943219922
+"kelowna","sunday","boucherie mountain exchange","140007","Boucherie Mountain Exchange Bay A","140011","Boucherie Mountain Exchange Bay E",75.7347651677485,63.1123043064571
+"kelowna","sunday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140009","Boucherie Mountain Exchange Bay C",18.8448111023889,15.7040092519908
+"kelowna","sunday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140010","Boucherie Mountain Exchange Bay D",65.5723580583872,54.6436317153227
+"kelowna","sunday","boucherie mountain exchange","140008","Boucherie Mountain Exchange Bay B","140011","Boucherie Mountain Exchange Bay E",81.3513633838749,67.7928028198957
+"kelowna","sunday","boucherie mountain exchange","140009","Boucherie Mountain Exchange Bay C","140010","Boucherie Mountain Exchange Bay D",49.8052547523848,41.5043789603207
+"kelowna","sunday","boucherie mountain exchange","140009","Boucherie Mountain Exchange Bay C","140011","Boucherie Mountain Exchange Bay E",66.2634879096628,55.2195732580524
+"kelowna","sunday","boucherie mountain exchange","140010","Boucherie Mountain Exchange Bay D","140011","Boucherie Mountain Exchange Bay E",16.6792389964474,13.8993658303728
+"kelowna","sunday","kelowna general hospital","102928","Kelowna General Hospital Bay A","102930","Kelowna General Hospital Bay C",43.7821308012816,36.485109001068
+"kelowna","sunday","mission rec exchange","103022","Mission Rec Exchange Bay B","103023","Mission Rec Exchange Bay C",36.6943257932904,30.578604827742
+"kelowna","sunday","okanagan college exchange","103028","Okanagan College Exchange Bay A","103030","Okanagan College Exchange Bay B",47.0080623303752,39.1733852753127
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103070","Orchard Park Exchange Bay B",17.8056111252695,14.838009271058
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103071","Orchard Park Exchange Bay C",34.4778735082557,28.7315612568798
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103072","Orchard Park Exchange Bay D",45.4428800610418,37.8690667175348
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103073","Orchard Park Exchange Bay E",29.3178311933863,24.4315259944886
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103075","Orchard Park Exchange Bay F",16.2730472310697,13.560872692558
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103077","Orchard Park Exchange Bay H",71.3634257853024,59.469521487752
+"kelowna","sunday","orchard park exchange","103069","Orchard Park Exchange Bay A","103079","Orchard Park Exchange Bay G",22.1079597558092,18.4232997965077
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103071","Orchard Park Exchange Bay C",16.6792389972375,13.8993658310313
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103072","Orchard Park Exchange Bay D",28.5098480384648,23.7582066987207
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103073","Orchard Park Exchange Bay E",14.1696266026653,11.8080221688877
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103075","Orchard Park Exchange Bay F",10.9731746946493,9.14431224554112
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103077","Orchard Park Exchange Bay H",89.0052397841304,74.171033153442
+"kelowna","sunday","orchard park exchange","103070","Orchard Park Exchange Bay B","103079","Orchard Park Exchange Bay G",38.663275863944,32.2193965532867
+"kelowna","sunday","orchard park exchange","103071","Orchard Park Exchange Bay C","103072","Orchard Park Exchange Bay D",14.1696045392114,11.8080037826762
+"kelowna","sunday","orchard park exchange","103071","Orchard Park Exchange Bay C","103073","Orchard Park Exchange Bay E",12.0473483693898,10.0394569744915
+"kelowna","sunday","orchard park exchange","103071","Orchard Park Exchange Bay C","103075","Orchard Park Exchange Bay F",23.3875822673513,19.4896518894594
+"kelowna","sunday","orchard park exchange","103071","Orchard Park Exchange Bay C","103077","Orchard Park Exchange Bay H",105.501047199676,87.9175393330635
+"kelowna","sunday","orchard park exchange","103071","Orchard Park Exchange Bay C","103079","Orchard Park Exchange Bay G",54.745888544765,45.6215737873042
+"kelowna","sunday","orchard park exchange","103072","Orchard Park Exchange Bay D","103073","Orchard Park Exchange Bay E",16.6792389972375,13.8993658310313
+"kelowna","sunday","orchard park exchange","103072","Orchard Park Exchange Bay D","103075","Orchard Park Exchange Bay F",31.1345794608779,25.9454828840649
+"kelowna","sunday","orchard park exchange","103072","Orchard Park Exchange Bay D","103077","Orchard Park Exchange Bay H",114.611435389951,95.5095294916261
+"kelowna","sunday","orchard park exchange","103072","Orchard Park Exchange Bay D","103079","Orchard Park Exchange Bay G",63.4175491322382,52.8479576101985
+"kelowna","sunday","orchard park exchange","103073","Orchard Park Exchange Bay E","103075","Orchard Park Exchange Bay F",14.4553404636404,12.0461170530337
+"kelowna","sunday","orchard park exchange","103073","Orchard Park Exchange Bay E","103077","Orchard Park Exchange Bay H",97.9459334230756,81.6216111858963
+"kelowna","sunday","orchard park exchange","103073","Orchard Park Exchange Bay E","103079","Orchard Park Exchange Bay G",46.7513129556319,38.9594274630266
+"kelowna","sunday","orchard park exchange","103075","Orchard Park Exchange Bay F","103077","Orchard Park Exchange Bay H",83.5069354740105,69.5891128950088
+"kelowna","sunday","orchard park exchange","103075","Orchard Park Exchange Bay F","103079","Orchard Park Exchange Bay G",32.3180956209021,26.9317463507517
+"kelowna","sunday","orchard park exchange","103077","Orchard Park Exchange Bay H","103079","Orchard Park Exchange Bay G",51.1948153578505,42.6623461315421
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102854","Queensway Exchange Bay J",83.2236387480794,69.3530322900662
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102855","Queensway Exchange Bay I",101.1130685793,84.2608904827497
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102856","Queensway Exchange Bay H",122.553186318632,102.127655265527
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102857","Queensway Exchange Bay G",141.292338717696,117.74361559808
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102858","Queensway Exchange Bay F",133.879084801745,111.565904001454
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102859","Queensway Exchange Bay E",114.584096519614,95.4867470996786
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102860","Queensway Exchange Bay D",94.8187611601184,79.0156343000986
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102861","Queensway Exchange Bay C",78.6945017025998,65.5787514188332
+"kelowna","sunday","queensway exchange","102853","Queensway Exchange Bay B","102862","Queensway Exchange Bay A",17.9104882494811,14.9254068745676
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102855","Queensway Exchange Bay I",17.9105030916959,14.9254192430799
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102856","Queensway Exchange Bay H",39.4187891132513,32.8489909277095
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102857","Queensway Exchange Bay G",58.0726398899467,48.3938665749556
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102858","Queensway Exchange Bay F",51.5032407185323,42.9193672654436
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102859","Queensway Exchange Bay E",32.9155751492654,27.4296459577212
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102860","Queensway Exchange Bay D",16.6926590535775,13.9105492113146
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102861","Queensway Exchange Bay C",14.8195841133171,12.3496534277643
+"kelowna","sunday","queensway exchange","102854","Queensway Exchange Bay J","102862","Queensway Exchange Bay A",101.1130685793,84.2608904827497
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102856","Queensway Exchange Bay H",21.5213463732588,17.934455311049
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102857","Queensway Exchange Bay G",40.181125324583,33.4842711038192
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102858","Queensway Exchange Bay F",34.6789076029334,28.8990896691112
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102859","Queensway Exchange Bay E",18.0659336809806,15.0549447341505
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102860","Queensway Exchange Bay D",15.4967879279327,12.9139899399439
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102861","Queensway Exchange Bay C",27.7736128925004,23.144677410417
+"kelowna","sunday","queensway exchange","102855","Queensway Exchange Bay I","102862","Queensway Exchange Bay A",119.008835549266,99.174029624388
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102857","Queensway Exchange Bay G",18.9232719396792,15.769393283066
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102858","Queensway Exchange Bay F",18.5186200133197,15.4321833444331
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102859","Queensway Exchange Bay E",17.1958609186865,14.3298840989054
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102860","Queensway Exchange Bay D",32.7375195337234,27.2812662781028
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102861","Queensway Exchange Bay C",48.0756235680042,40.0630196400035
+"kelowna","sunday","queensway exchange","102856","Queensway Exchange Bay H","102862","Queensway Exchange Bay A",140.457889969662,117.048241641385
+"kelowna","sunday","queensway exchange","102857","Queensway Exchange Bay G","102858","Queensway Exchange Bay F",14.9505024551508,12.458752045959
+"kelowna","sunday","queensway exchange","102857","Queensway Exchange Bay G","102859","Queensway Exchange Bay E",30.0717556096722,25.0597963413935
+"kelowna","sunday","queensway exchange","102857","Queensway Exchange Bay G","102860","Queensway Exchange Bay D",49.2713307638907,41.0594423032422
+"kelowna","sunday","queensway exchange","102857","Queensway Exchange Bay G","102861","Queensway Exchange Bay C",65.429682128198,54.5247351068317
+"kelowna","sunday","queensway exchange","102857","Queensway Exchange Bay G","102862","Queensway Exchange Bay A",159.185106526923,132.654255439103
+"kelowna","sunday","queensway exchange","102858","Queensway Exchange Bay F","102859","Queensway Exchange Bay E",19.3753271103408,16.146105925284
+"kelowna","sunday","queensway exchange","102858","Queensway Exchange Bay F","102860","Queensway Exchange Bay D",39.418895193727,32.8490793281059
+"kelowna","sunday","queensway exchange","102858","Queensway Exchange Bay F","102861","Queensway Exchange Bay C",55.8919763531226,46.5766469609355
+"kelowna","sunday","queensway exchange","102858","Queensway Exchange Bay F","102862","Queensway Exchange Bay A",151.631261647937,126.359384706614
+"kelowna","sunday","queensway exchange","102859","Queensway Exchange Bay E","102860","Queensway Exchange Bay D",20.0598133332128,16.7165111110107
+"kelowna","sunday","queensway exchange","102859","Queensway Exchange Bay E","102861","Queensway Exchange Bay C",36.5375171414976,30.447930951248
+"kelowna","sunday","queensway exchange","102859","Queensway Exchange Bay E","102862","Queensway Exchange Bay A",132.306632929809,110.255527441507
+"kelowna","sunday","queensway exchange","102860","Queensway Exchange Bay D","102861","Queensway Exchange Bay C",16.4777038083371,13.7314198402809
+"kelowna","sunday","queensway exchange","102860","Queensway Exchange Bay D","102862","Queensway Exchange Bay A",112.461394745573,93.7178289546443
+"kelowna","sunday","queensway exchange","102861","Queensway Exchange Bay C","102862","Queensway Exchange Bay A",96.2265295935311,80.1887746612759
+"kelowna","sunday","rutland exchange","103193","Rutland Exchange Bay A","140148","Rutland Exchange Bay B",39.4161289010803,32.8467740842336
+"kelowna","sunday","rutland exchange","103193","Rutland Exchange Bay A","140149","Rutland Exchange Bay C",115.341197703068,96.1176647525568
+"kelowna","sunday","rutland exchange","103193","Rutland Exchange Bay A","140150","Rutland Exchange Bay D",10.4097048770605,8.67475406421712
+"kelowna","sunday","rutland exchange","103193","Rutland Exchange Bay A","140151","Rutland Exchange Bay E",40.3921932577194,33.6601610480995
+"kelowna","sunday","rutland exchange","103193","Rutland Exchange Bay A","140316","Rutland Exchange Bay F",156.422315069912,130.351929224927
+"kelowna","sunday","rutland exchange","140148","Rutland Exchange Bay B","140149","Rutland Exchange Bay C",75.9353883790283,63.2794903158569
+"kelowna","sunday","rutland exchange","140148","Rutland Exchange Bay B","140150","Rutland Exchange Bay D",38.1896390170259,31.8246991808549
+"kelowna","sunday","rutland exchange","140148","Rutland Exchange Bay B","140151","Rutland Exchange Bay E",10.0075433980265,8.33961949835539
+"kelowna","sunday","rutland exchange","140148","Rutland Exchange Bay B","140316","Rutland Exchange Bay F",117.196736468262,97.6639470568854
+"kelowna","sunday","rutland exchange","140149","Rutland Exchange Bay C","140150","Rutland Exchange Bay D",113.018788566389,94.1823238053245
+"kelowna","sunday","rutland exchange","140149","Rutland Exchange Bay C","140151","Rutland Exchange Bay E",76.5920680338179,63.8267233615149
+"kelowna","sunday","rutland exchange","140149","Rutland Exchange Bay C","140316","Rutland Exchange Bay F",42.0416777431644,35.034731452637
+"kelowna","sunday","rutland exchange","140150","Rutland Exchange Bay D","140151","Rutland Exchange Bay E",36.551940186437,30.4599501553642
+"kelowna","sunday","rutland exchange","140150","Rutland Exchange Bay D","140316","Rutland Exchange Bay F",153.307854251867,127.756545209889
+"kelowna","sunday","rutland exchange","140151","Rutland Exchange Bay E","140316","Rutland Exchange Bay F",116.768786667611,97.3073222230093
+"kelowna","sunday","south pandosy exchange","103016","South Pandosy Exchange Bay A","103025","South Pandosy Exchange Bay B",18.1432715732372,15.1193929776977
+"kelowna","sunday","ubco exchange","140098","UBCO Exchange","140099","UBCO Exchange Bay A",73.5974489541886,61.3312074618238
+"kelowna","sunday","ubco exchange","140098","UBCO Exchange","140101","UBCO Exchange Bay B",61.4700921360719,51.2250767800599
+"kelowna","sunday","ubco exchange","140098","UBCO Exchange","140102","UBCO Exchange Bay C",74.5010031878569,62.0841693232141
+"kelowna","sunday","ubco exchange","140098","UBCO Exchange","140103","UBCO Exchange Bay D",84.446103671333,70.3717530594442
+"kelowna","sunday","ubco exchange","140099","UBCO Exchange Bay A","140101","UBCO Exchange Bay B",66.0810837220539,55.0675697683783
+"kelowna","sunday","ubco exchange","140099","UBCO Exchange Bay A","140102","UBCO Exchange Bay C",77.9268403093911,64.9390335911592
+"kelowna","sunday","ubco exchange","140099","UBCO Exchange Bay A","140103","UBCO Exchange Bay D",88.014361066305,73.3453008885875
+"kelowna","sunday","ubco exchange","140101","UBCO Exchange Bay B","140102","UBCO Exchange Bay C",14.6900371515955,12.2416976263296
+"kelowna","sunday","ubco exchange","140101","UBCO Exchange Bay B","140103","UBCO Exchange Bay D",25.9071071972762,21.5892559977301
+"kelowna","sunday","ubco exchange","140102","UBCO Exchange Bay C","140103","UBCO Exchange Bay D",11.2410847039478,9.36757058662317
+"kelowna","sunday","westbank exchange","140004","Westbank Exchange Bay A","140005","Westbank Exchange Bay B",76.7278522146526,63.9398768455438
+"kelowna","sunday","westbank exchange","140004","Westbank Exchange Bay A","140006","Westbank Exchange Bay C",15.8256536533149,13.1880447110957
+"kelowna","sunday","westbank exchange","140005","Westbank Exchange Bay B","140006","Westbank Exchange Bay C",65.3843759557044,54.486979963087
+"kamloops","weekday","aberdeen mall","104409","Aberdeen Mall Bay B","104432","Aberdeen Mall Bay A",43.0183035919023,35.8485863265853
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104265","Lansdowne Exch Bay H",21.1390907488448,17.6159089573707
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104318","Lansdowne Exch Bay G",40.1642724230338,33.4702270191949
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104389","Lansdowne Exch Bay F",59.1894540970894,49.3245450809079
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104479","Lansdowne Exch Bay D",90.4780308790478,75.3983590658731
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104504","Lansdowne Exch Bay C",69.7756895056824,58.146407921402
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104577","Lansdowne Exch Bay B",46.193742054222,38.494785045185
+"kamloops","weekday","lansdowne exch","104200","Lansdowne Exch Bay I","104654","Lansdowne Exch Bay E",78.9192721294574,65.7660601078812
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104318","Lansdowne Exch Bay G",19.0251816742632,15.854318061886
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104389","Lansdowne Exch Bay F",38.0503633484632,31.7086361237193
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104479","Lansdowne Exch Bay D",69.6399259894944,58.033271657912
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104504","Lansdowne Exch Bay C",48.9491557455195,40.7909631212663
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104577","Lansdowne Exch Bay B",25.9637854650733,21.6364878875611
+"kamloops","weekday","lansdowne exch","104265","Lansdowne Exch Bay H","104654","Lansdowne Exch Bay E",57.780181381055,48.1501511508792
+"kamloops","weekday","lansdowne exch","104318","Lansdowne Exch Bay G","104389","Lansdowne Exch Bay F",19.0251816742632,15.854318061886
+"kamloops","weekday","lansdowne exch","104318","Lansdowne Exch Bay G","104479","Lansdowne Exch Bay D",51.0974619306301,42.5812182755251
+"kamloops","weekday","lansdowne exch","104318","Lansdowne Exch Bay G","104504","Lansdowne Exch Bay C",30.5742810956626,25.4785675797188
+"kamloops","weekday","lansdowne exch","104318","Lansdowne Exch Bay G","104577","Lansdowne Exch Bay B",11.1570599031104,9.2975499192587
+"kamloops","weekday","lansdowne exch","104318","Lansdowne Exch Bay G","104654","Lansdowne Exch Bay E",38.7549997069873,32.2958330891561
+"kamloops","weekday","lansdowne exch","104389","Lansdowne Exch Bay F","104479","Lansdowne Exch Bay D",33.1073279542115,27.5894399618429
+"kamloops","weekday","lansdowne exch","104389","Lansdowne Exch Bay F","104504","Lansdowne Exch Bay C",14.0523011694158,11.7102509745131
+"kamloops","weekday","lansdowne exch","104389","Lansdowne Exch Bay F","104577","Lansdowne Exch Bay B",17.2845452071933,14.4037876726611
+"kamloops","weekday","lansdowne exch","104389","Lansdowne Exch Bay F","104654","Lansdowne Exch Bay E",19.7298180327909,16.4415150273258
+"kamloops","weekday","lansdowne exch","104479","Lansdowne Exch Bay D","104504","Lansdowne Exch Bay C",20.7049013147623,17.2540844289686
+"kamloops","weekday","lansdowne exch","104479","Lansdowne Exch Bay D","104577","Lansdowne Exch Bay B",44.5171513993478,37.0976261661231
+"kamloops","weekday","lansdowne exch","104479","Lansdowne Exch Bay D","104654","Lansdowne Exch Bay E",17.0223703524801,14.1853086270667
+"kamloops","weekday","lansdowne exch","104504","Lansdowne Exch Bay C","104577","Lansdowne Exch Bay B",23.9575902429428,19.9646585357857
+"kamloops","weekday","lansdowne exch","104504","Lansdowne Exch Bay C","104654","Lansdowne Exch Bay E",14.0523011694158,11.7102509745131
+"kamloops","weekday","lansdowne exch","104577","Lansdowne Exch Bay B","104654","Lansdowne Exch Bay E",35.2719902332186,29.3933251943488
+"kamloops","weekday","north shore exch","104210","North Shore Exch Bay C","104251","North Shore Exch Bay E",35.2159617245572,29.3466347704643
+"kamloops","weekday","north shore exch","104210","North Shore Exch Bay C","104326","North Shore Exch Bay D",11.329011370024,9.4408428083533
+"kamloops","weekday","north shore exch","104210","North Shore Exch Bay C","104381","North Shore Exch Bay B",19.1376976578211,15.9480813815176
+"kamloops","weekday","north shore exch","104210","North Shore Exch Bay C","104614","North Shore Exch Bay F",61.2858681720584,51.0715568100487
+"kamloops","weekday","north shore exch","104210","North Shore Exch Bay C","104618","North Shore Exch Bay A",45.0613280776172,37.5511067313477
+"kamloops","weekday","north shore exch","104251","North Shore Exch Bay E","104326","North Shore Exch Bay D",26.9002683623136,22.416890301928
+"kamloops","weekday","north shore exch","104251","North Shore Exch Bay E","104381","North Shore Exch Bay B",17.7945177034389,14.8287647528657
+"kamloops","weekday","north shore exch","104251","North Shore Exch Bay E","104614","North Shore Exch Bay F",26.0835266131297,21.7362721776081
+"kamloops","weekday","north shore exch","104251","North Shore Exch Bay E","104618","North Shore Exch Bay A",13.9669865582287,11.6391554651906
+"kamloops","weekday","north shore exch","104326","North Shore Exch Bay D","104381","North Shore Exch Bay B",15.2788493531538,12.7323744609615
+"kamloops","weekday","north shore exch","104326","North Shore Exch Bay D","104614","North Shore Exch Bay F",52.6976030741501,43.9146692284584
+"kamloops","weekday","north shore exch","104326","North Shore Exch Bay D","104618","North Shore Exch Bay A",38.8275786393368,32.3563155327807
+"kamloops","weekday","north shore exch","104381","North Shore Exch Bay B","104614","North Shore Exch Bay F",43.193116332182,35.9942636101517
+"kamloops","weekday","north shore exch","104381","North Shore Exch Bay B","104618","North Shore Exch Bay A",25.9579242697105,21.6316035580921
+"kamloops","weekday","north shore exch","104614","North Shore Exch Bay F","104618","North Shore Exch Bay A",20.2532131304986,16.8776776087488
+"kamloops","weekday","tru exch","104405","TRU Exch Bay G","104437","TRU Exch Bay D",53.426128702271,44.5217739185591
+"kamloops","weekday","tru exch","104405","TRU Exch Bay G","104453","TRU Exch Bay H",16.8687302210699,14.0572751842249
+"kamloops","weekday","tru exch","104405","TRU Exch Bay G","104512","TRU Exch Bay F",19.4087774427874,16.1739812023229
+"kamloops","weekday","tru exch","104405","TRU Exch Bay G","104578","TRU Exch Bay E",37.5426991306264,31.2855826088553
+"kamloops","weekday","tru exch","104405","TRU Exch Bay G","104610","TRU Exch Bay C",38.0593347505338,31.7161122921115
+"kamloops","weekday","tru exch","104437","TRU Exch Bay D","104453","TRU Exch Bay H",69.8495672938708,58.2079727448923
+"kamloops","weekday","tru exch","104437","TRU Exch Bay D","104512","TRU Exch Bay F",34.7812018108681,28.9843348423901
+"kamloops","weekday","tru exch","104437","TRU Exch Bay D","104578","TRU Exch Bay E",19.0209959608058,15.8508299673382
+"kamloops","weekday","tru exch","104437","TRU Exch Bay D","104610","TRU Exch Bay C",15.8360493924909,13.1967078270758
+"kamloops","weekday","tru exch","104453","TRU Exch Bay H","104512","TRU Exch Bay F",36.2708857271556,30.225738105963
+"kamloops","weekday","tru exch","104453","TRU Exch Bay H","104578","TRU Exch Bay E",54.4062938440867,45.3385782034056
+"kamloops","weekday","tru exch","104453","TRU Exch Bay H","104610","TRU Exch Bay C",54.2197037313099,45.1830864427583
+"kamloops","weekday","tru exch","104512","TRU Exch Bay F","104578","TRU Exch Bay E",18.1354081171205,15.1128400976004
+"kamloops","weekday","tru exch","104512","TRU Exch Bay F","104610","TRU Exch Bay C",20.4568446977518,17.0473705814598
+"kamloops","weekday","tru exch","104578","TRU Exch Bay E","104610","TRU Exch Bay C",12.0214784064137,10.0178986720115
+"kamloops","sunday","aberdeen mall","104409","Aberdeen Mall Bay B","104432","Aberdeen Mall Bay A",43.0183035919023,35.8485863265853
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104265","Lansdowne Exch Bay H",21.1390907488448,17.6159089573707
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104318","Lansdowne Exch Bay G",40.1642724230338,33.4702270191949
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104389","Lansdowne Exch Bay F",59.1894540970894,49.3245450809079
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104479","Lansdowne Exch Bay D",90.4780308790478,75.3983590658731
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104504","Lansdowne Exch Bay C",69.7756895056824,58.146407921402
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104577","Lansdowne Exch Bay B",46.193742054222,38.494785045185
+"kamloops","sunday","lansdowne exch","104200","Lansdowne Exch Bay I","104654","Lansdowne Exch Bay E",78.9192721294574,65.7660601078812
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104318","Lansdowne Exch Bay G",19.0251816742632,15.854318061886
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104389","Lansdowne Exch Bay F",38.0503633484632,31.7086361237193
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104479","Lansdowne Exch Bay D",69.6399259894944,58.033271657912
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104504","Lansdowne Exch Bay C",48.9491557455195,40.7909631212663
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104577","Lansdowne Exch Bay B",25.9637854650733,21.6364878875611
+"kamloops","sunday","lansdowne exch","104265","Lansdowne Exch Bay H","104654","Lansdowne Exch Bay E",57.780181381055,48.1501511508792
+"kamloops","sunday","lansdowne exch","104318","Lansdowne Exch Bay G","104389","Lansdowne Exch Bay F",19.0251816742632,15.854318061886
+"kamloops","sunday","lansdowne exch","104318","Lansdowne Exch Bay G","104479","Lansdowne Exch Bay D",51.0974619306301,42.5812182755251
+"kamloops","sunday","lansdowne exch","104318","Lansdowne Exch Bay G","104504","Lansdowne Exch Bay C",30.5742810956626,25.4785675797188
+"kamloops","sunday","lansdowne exch","104318","Lansdowne Exch Bay G","104577","Lansdowne Exch Bay B",11.1570599031104,9.2975499192587
+"kamloops","sunday","lansdowne exch","104318","Lansdowne Exch Bay G","104654","Lansdowne Exch Bay E",38.7549997069873,32.2958330891561
+"kamloops","sunday","lansdowne exch","104389","Lansdowne Exch Bay F","104479","Lansdowne Exch Bay D",33.1073279542115,27.5894399618429
+"kamloops","sunday","lansdowne exch","104389","Lansdowne Exch Bay F","104504","Lansdowne Exch Bay C",14.0523011694158,11.7102509745131
+"kamloops","sunday","lansdowne exch","104389","Lansdowne Exch Bay F","104577","Lansdowne Exch Bay B",17.2845452071933,14.4037876726611
+"kamloops","sunday","lansdowne exch","104389","Lansdowne Exch Bay F","104654","Lansdowne Exch Bay E",19.7298180327909,16.4415150273258
+"kamloops","sunday","lansdowne exch","104479","Lansdowne Exch Bay D","104504","Lansdowne Exch Bay C",20.7049013147623,17.2540844289686
+"kamloops","sunday","lansdowne exch","104479","Lansdowne Exch Bay D","104577","Lansdowne Exch Bay B",44.5171513993478,37.0976261661231
+"kamloops","sunday","lansdowne exch","104479","Lansdowne Exch Bay D","104654","Lansdowne Exch Bay E",17.0223703524801,14.1853086270667
+"kamloops","sunday","lansdowne exch","104504","Lansdowne Exch Bay C","104577","Lansdowne Exch Bay B",23.9575902429428,19.9646585357857
+"kamloops","sunday","lansdowne exch","104504","Lansdowne Exch Bay C","104654","Lansdowne Exch Bay E",14.0523011694158,11.7102509745131
+"kamloops","sunday","lansdowne exch","104577","Lansdowne Exch Bay B","104654","Lansdowne Exch Bay E",35.2719902332186,29.3933251943488
+"kamloops","sunday","north shore exch","104210","North Shore Exch Bay C","104251","North Shore Exch Bay E",35.2159617245572,29.3466347704643
+"kamloops","sunday","north shore exch","104210","North Shore Exch Bay C","104326","North Shore Exch Bay D",11.329011370024,9.4408428083533
+"kamloops","sunday","north shore exch","104210","North Shore Exch Bay C","104381","North Shore Exch Bay B",19.1376976578211,15.9480813815176
+"kamloops","sunday","north shore exch","104210","North Shore Exch Bay C","104618","North Shore Exch Bay A",45.0613280776172,37.5511067313477
+"kamloops","sunday","north shore exch","104251","North Shore Exch Bay E","104326","North Shore Exch Bay D",26.9002683623136,22.416890301928
+"kamloops","sunday","north shore exch","104251","North Shore Exch Bay E","104381","North Shore Exch Bay B",17.7945177034389,14.8287647528657
+"kamloops","sunday","north shore exch","104251","North Shore Exch Bay E","104618","North Shore Exch Bay A",13.9669865582287,11.6391554651906
+"kamloops","sunday","north shore exch","104326","North Shore Exch Bay D","104381","North Shore Exch Bay B",15.2788493531538,12.7323744609615
+"kamloops","sunday","north shore exch","104326","North Shore Exch Bay D","104618","North Shore Exch Bay A",38.8275786393368,32.3563155327807
+"kamloops","sunday","north shore exch","104381","North Shore Exch Bay B","104618","North Shore Exch Bay A",25.9579242697105,21.6316035580921
+"kamloops","sunday","tru exch","104405","TRU Exch Bay G","104437","TRU Exch Bay D",53.426128702271,44.5217739185591
+"kamloops","sunday","tru exch","104405","TRU Exch Bay G","104453","TRU Exch Bay H",16.8687302210699,14.0572751842249
+"kamloops","sunday","tru exch","104405","TRU Exch Bay G","104512","TRU Exch Bay F",19.4087774427874,16.1739812023229
+"kamloops","sunday","tru exch","104405","TRU Exch Bay G","104578","TRU Exch Bay E",37.5426991306264,31.2855826088553
+"kamloops","sunday","tru exch","104437","TRU Exch Bay D","104453","TRU Exch Bay H",69.8495672938708,58.2079727448923
+"kamloops","sunday","tru exch","104437","TRU Exch Bay D","104512","TRU Exch Bay F",34.7812018108681,28.9843348423901
+"kamloops","sunday","tru exch","104437","TRU Exch Bay D","104578","TRU Exch Bay E",19.0209959608058,15.8508299673382
+"kamloops","sunday","tru exch","104453","TRU Exch Bay H","104512","TRU Exch Bay F",36.2708857271556,30.225738105963
+"kamloops","sunday","tru exch","104453","TRU Exch Bay H","104578","TRU Exch Bay E",54.4062938440867,45.3385782034056
+"kamloops","sunday","tru exch","104512","TRU Exch Bay F","104578","TRU Exch Bay E",18.1354081171205,15.1128400976004
