@@ -1,0 +1,211 @@
+"city","variant","rq","specification","outcome","term","estimate","std_error_hc3","conf_low","conf_high","p_value","p_holm_primary_family"
+"kelowna","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","(Intercept)",4.03061754673681,0.212744352966954,3.61164205081995,4.44959304265367,1.95114345670306e-50,NA
+"kelowna","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.259027315926241,0.0209018440030247,-0.300191089885987,-0.217863541966494,7.03043514312797e-28,NA
+"kelowna","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",-0.683734095484436,0.601352567420194,-1.86805129123219,0.500583100263322,0.256620891844309,NA
+"kelowna","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.157297716053014,0.0211196425812035,-0.198891212500978,-0.11570421960505,1.50743916248811e-12,4.52231748746432e-12
+"kelowna","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","log_density",0.532489024111046,0.0634129070826244,0.407602226649632,0.657375821572459,3.34691089334525e-15,NA
+"kelowna","exchange_fixed","RQ2","density_spline","log1p_weekday_access","(Intercept)",2.0007260791314,0.581948576075422,0.854579293497131,3.14687286476567,0.000686369379966454,NA
+"kelowna","exchange_fixed","RQ2","density_spline","log1p_weekday_access","income_10k",-0.136326581424276,0.0223886423369314,-0.180420976537743,-0.0922321863108085,4.25336301413875e-09,NA
+"kelowna","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",2.27540437314097,0.310268344611974,1.66433136689825,2.88647737938369,3.11136825845568e-12,NA
+"kelowna","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",0.765765333849721,1.17942580987746,-1.55711190386339,3.08864257156283,0.516760167092086,NA
+"kelowna","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.80071879794443,0.368648929992373,2.07466532258802,3.52677227330083,6.0552464973149e-13,NA
+"kelowna","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","(Intercept)",-0.742454153643596,0.517684352748978,-1.76199329614759,0.277084988860402,0.152759729433515,NA
+"kelowna","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.158512277148564,0.0205220314002481,-0.198928824770961,-0.118095729526167,2.6636038296637e-13,NA
+"kelowna","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","log_density",0.533894721828144,0.0543426323692104,0.426871126247344,0.640918317408943,1.7005586889165e-19,NA
+"kelowna","exchange_fixed","RQ2","log_income","log1p_weekday_access","(Intercept)",0.92007625024105,0.820185531613099,-0.69521547946761,2.53536797994971,0.263019336110908,NA
+"kelowna","exchange_fixed","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.38302759698287,0.200491287139908,-1.77787962193728,-0.988175572028468,4.23284838557129e-11,NA
+"kelowna","exchange_fixed","RQ2","log_income","log1p_weekday_access","log_density",0.526917362712866,0.0648046253816105,0.39928968410714,0.654545041318592,1.93750499944848e-14,NA
+"kelowna","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",47.0159309733884,3.86162823647679,39.4025506851269,54.6293112616498,4.8102360449683e-26,NA
+"kelowna","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",1.28201922882817,0.476677032989282,0.342228212037117,2.22181024561922,0.00774250516989212,NA
+"kelowna","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",71.4217953610675,15.1542516774337,41.5436197251042,101.299970997031,4.50178578205605e-06,NA
+"kelowna","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",0.878361584341924,0.55580474811586,-0.217465001951135,1.97418817063498,0.115570250619398,0.231140501238797
+"kelowna","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-2.7983552667645,1.57899018663431,-5.91149784403703,0.314787310508034,0.0778394322996356,NA
+"kelowna","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",65.9712791695446,23.8056635035111,19.0332037394934,112.909354599596,0.00610313760197715,NA
+"kelowna","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","income_10k",1.06554357161159,0.579253375278804,-0.0765812264617023,2.20766836968488,0.0673003070656164,NA
+"kelowna","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",-15.1711539917404,11.8360140468626,-38.5084459786175,8.16613799513667,0.201382219875466,NA
+"kelowna","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",-30.3949716640554,49.4129789363446,-127.823473591574,67.0335302634626,0.539163605196148,NA
+"kelowna","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-8.28316457536232,10.4460271860949,-28.8797932697473,12.3134641190226,0.428733436257059,NA
+"kelowna","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",95.3588887017135,29.9690689786093,36.2717674337879,154.446009969639,0.00169049044103047,NA
+"kelowna","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",0.222104995014555,0.861807916907134,-1.47703850965341,1.92124849968252,0.796881659330137,NA
+"kelowna","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","log_density",-5.03359523170356,3.06519717638634,-11.0769487106026,1.00975824719545,0.102086485928182,NA
+"kelowna","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",66.884445587697,19.0154594693844,29.3934991577362,104.375392017658,0.000536641771464804,NA
+"kelowna","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",6.18290522430998,4.50524665432835,-2.69965484441351,15.0654652930335,0.171445217632982,NA
+"kelowna","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log_density",-2.9195322863413,1.59072086962355,-6.05580311924417,0.216738546561574,0.067902419413061,NA
+"kelowna","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-3.76032119141623,2.80034286292916,-9.28148697910775,1.76084459627529,0.180819234753348,NA
+"kelowna","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.844667466493907,0.112515945588511,-1.06650429853927,-0.622830634448544,1.81854368463487e-12,NA
+"kelowna","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",2.27943695245156,0.295593443870404,1.69664388415703,2.8622300207461,5.30350324341488e-13,NA
+"kelowna","published","RQ2","unadjusted","log1p_weekday_access","(Intercept)",3.86494909021865,0.21499385953854,3.44154345024271,4.28835473019459,4.0640907398165e-47,NA
+"kelowna","published","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.255548829047511,0.0209526623990751,-0.296812683984214,-0.214284974110808,3.21064478037445e-27,NA
+"kelowna","published","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",-0.684230064806524,0.60421339771234,-1.87418144371515,0.505721314102102,0.258529571245336,NA
+"kelowna","published","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.15738343742766,0.0211594149682355,-0.199055262504169,-0.115711612351152,1.6034617680587e-12,NA
+"kelowna","published","RQ2","density_adjusted","log1p_weekday_access","log_density",0.513832686359458,0.0638678123701692,0.38804998825063,0.639615384468285,3.38449849597765e-14,NA
+"kelowna","published","RQ2","density_spline","log1p_weekday_access","(Intercept)",1.98968138420841,0.615415489813416,0.777621565734397,3.20174120268243,0.00138945540309413,NA
+"kelowna","published","RQ2","density_spline","log1p_weekday_access","income_10k",-0.130824080367437,0.0223240632901409,-0.174791287152002,-0.0868568735828726,1.45248895496489e-08,NA
+"kelowna","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",2.0624656630404,0.328171804978374,1.41613182036937,2.70879950571142,1.45093790722979e-09,NA
+"kelowna","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",0.589941713039997,1.26236845676223,-1.89629093445876,3.07617436053875,0.640671393972843,NA
+"kelowna","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.88505616979595,0.398127512573874,2.10094467340495,3.66916766618696,5.30245622396954e-12,NA
+"kelowna","published","RQ2","population_weighted","log1p_weekday_access","(Intercept)",-0.73164557504433,0.514450059658033,-1.74481502839887,0.281523878310211,0.156207736578088,NA
+"kelowna","published","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.156552112825067,0.0200362723557589,-0.196011995721068,-0.117092229929065,1.5071668623003e-13,NA
+"kelowna","published","RQ2","population_weighted","log1p_weekday_access","log_density",0.512992345415994,0.0541262856898937,0.406394827824113,0.619589863007875,2.01027626978489e-18,NA
+"kelowna","published","RQ2","log_income","log1p_weekday_access","(Intercept)",1.00156195838593,0.81977628236155,-0.612923786693721,2.61604770346558,0.222943702070328,NA
+"kelowna","published","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.41235735253769,0.19935208620194,-1.80496580968621,-1.01974889538916,1.38985137287917e-11,NA
+"kelowna","published","RQ2","log_income","log1p_weekday_access","log_density",0.505636642195273,0.0649914507473517,0.377641025535838,0.633632258854708,1.86501374808163e-13,NA
+"kelowna","published","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",49.2155844017834,3.80146229339961,41.7208240782098,56.710344725357,1.92771308250588e-28,NA
+"kelowna","published","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",2.49022938244855,0.42372892715138,1.65482802737565,3.32563073752145,1.66177280181424e-08,NA
+"kelowna","published","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",79.2925817468569,17.8568225553979,44.0860079108889,114.499155582825,1.46645217352637e-05,NA
+"kelowna","published","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",1.99277476626784,0.551177611846561,0.906071058034907,3.07947847450078,0.000377341754492423,NA
+"kelowna","published","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-3.44860245849511,1.83458797052914,-7.06568252089894,0.16847760390872,0.0615580102539478,NA
+"kelowna","published","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",61.7889243810883,21.3785492206669,19.6364359298958,103.941412832281,0.00426814762161973,NA
+"kelowna","published","RQ3","density_spline","sunday_loss_percentage_points","income_10k",2.27121530580207,0.576169184002556,1.13517166580042,3.40725894580371,0.000111211173722688,NA
+"kelowna","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",-17.8407985035921,11.3171489048448,-40.155034310142,4.47343730295789,0.116481679083898,NA
+"kelowna","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",-9.59794084559798,43.4891286748681,-95.3462755570877,76.1503938658917,0.825549807989987,NA
+"kelowna","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-1.34031137813435,10.4042750742103,-21.8546166465534,19.1739938902846,0.897625136615657,NA
+"kelowna","published","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",94.0708379401347,24.6882179719435,45.3954609960458,142.746214884223,0.000183420633022798,NA
+"kelowna","published","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",1.5445344702782,0.702964084023503,0.158568022360191,2.93050091819621,0.0291284292676362,NA
+"kelowna","published","RQ3","population_weighted","sunday_loss_percentage_points","log_density",-4.69669462379023,2.54957729840449,-9.72345014696987,0.330060899389414,0.066898167135609,NA
+"kelowna","published","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",68.0667604767293,22.6755174324674,23.3596309592432,112.773889994215,0.00301754841377865,NA
+"kelowna","published","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",14.332548398198,4.94338857036165,4.58614619464877,24.0789506017472,0.00414683503017522,NA
+"kelowna","published","RQ3","log_income","sunday_loss_percentage_points","log_density",-3.6864176772407,1.86130120337802,-7.35616564300606,-0.016669711475346,0.0489779654937388,NA
+"kelowna","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-4.05666009371535,2.93896102492353,-9.8511259346566,1.7378057472259,0.168996305958682,NA
+"kelowna","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.889736962276727,0.120437869642544,-1.12719268750793,-0.652281237045525,3.70993221185497e-12,NA
+"kelowna","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",2.41720329777015,0.307318637985027,1.81129279572967,3.02311379981063,2.07040290938918e-13,NA
+"kamloops","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","(Intercept)",3.71042703217011,0.267993270712893,3.18074916954834,4.24010489479188,2.60364544359417e-28,NA
+"kamloops","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.181294726327924,0.0284844006242204,-0.237592992327531,-0.124996460328317,2.41853386671948e-09,NA
+"kamloops","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",-0.217774852998399,0.384285476304989,-0.977343943623614,0.541794237626815,0.571799776670067,NA
+"kamloops","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.121056505025184,0.0223360566707826,-0.165205397709629,-0.0769076123407398,2.45035951116832e-07,2.45035951116832e-07
+"kamloops","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","log_density",0.481318942254945,0.0376158709900764,0.406968349576466,0.555669534933425,1.62366173646375e-25,NA
+"kamloops","exchange_fixed","RQ2","density_spline","log1p_weekday_access","(Intercept)",0.893823091225638,0.208838838104998,0.480988180162166,1.30665800228911,3.41911585871353e-05,NA
+"kamloops","exchange_fixed","RQ2","density_spline","log1p_weekday_access","income_10k",-0.093766525021172,0.0252369142775778,-0.143655134610458,-0.0438779154318863,0.000290889055264304,NA
+"kamloops","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",2.99105363572073,0.123023158025934,2.74786010446363,3.23424716697783,1.80367849131774e-52,NA
+"kamloops","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",2.51944616037126,0.331544966296931,1.86404442611186,3.17484789463067,3.67992588631531e-12,NA
+"kamloops","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.91526510744219,0.298237488859228,2.32570596075182,3.50482425413257,1.41989899985984e-17,NA
+"kamloops","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","(Intercept)",-0.415671881465154,0.409492156402815,-1.2250638674641,0.393720104533788,0.311764881800735,NA
+"kamloops","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.126421433187063,0.0238626716281563,-0.173587794931376,-0.0792550714427495,4.29949262769501e-07,NA
+"kamloops","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","log_density",0.514067635888495,0.040860377176365,0.433304033181265,0.594831238595725,5.91674271232884e-25,NA
+"kamloops","exchange_fixed","RQ2","log_income","log1p_weekday_access","(Intercept)",0.99312525428356,0.53885898685857,-0.0719699831397412,2.05822049170686,0.0673829259280537,NA
+"kamloops","exchange_fixed","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.05631508252779,0.177658657297948,-1.40747075477183,-0.705159410283753,1.98847436099103e-08,NA
+"kamloops","exchange_fixed","RQ2","log_income","log1p_weekday_access","log_density",0.477267230638842,0.0379220463919578,0.402311459295233,0.552223001982451,5.761719960539e-25,NA
+"kamloops","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",42.4550366831211,4.08897599856789,34.36307338971,50.5469999765322,1.26170092636448e-18,NA
+"kamloops","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",0.539665061137168,0.492537083396402,-0.435051347294512,1.51438146956885,0.275306915293558,NA
+"kamloops","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",47.7013323344012,21.5707380311289,5.01016463892947,90.3925000298729,0.0288268027982822,NA
+"kamloops","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",0.486383907326093,0.583341260798097,-0.668120845941087,1.64088866059327,0.405990007737374,0.405990007737374
+"kamloops","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-0.626187930181083,2.38408959730743,-5.34459713123866,4.0922212708765,0.793250557192592,NA
+"kamloops","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",42.0870116480057,12.3115686555795,17.7170163769698,66.4570069190417,0.000854551753131617,NA
+"kamloops","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","income_10k",0.432634066928347,0.618498325623382,-0.791645445476,1.65691357933269,0.485565916645857,NA
+"kamloops","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",0.472930254540957,7.28484196127056,-13.9469677383888,14.8928282474708,0.948343274731831,NA
+"kamloops","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",0.859513537191053,23.1841100468869,-45.0320107690768,46.7510378434589,0.970486591692523,NA
+"kamloops","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-5.17509533003467,7.94988854852028,-20.9114122651558,10.5612216050865,0.516283654312983,NA
+"kamloops","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",24.5845378784789,28.6488235031985,-32.115039423328,81.2841151802859,0.392460760873523,NA
+"kamloops","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",1.05536500513797,0.582234054052313,-0.0969484485645169,2.20767845884045,0.0722914327148247,NA
+"kamloops","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","log_density",1.78048732756431,3.43146286417483,-5.01080355751649,8.5717782126451,0.60476794267575,NA
+"kamloops","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",44.6682675416467,24.148281154111,-3.12417789159823,92.4607129748917,0.0667114626565706,NA
+"kamloops","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",3.63240082357538,4.31424171424258,-4.9060189669639,12.1708206141147,0.40142065667176,NA
+"kamloops","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log_density",-0.678585079442584,2.34464890660605,-5.31893625864072,3.96176609975555,0.772740523037733,NA
+"kamloops","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-9.20500077583055,4.47125249416967,-18.054164386363,-0.355837165298144,0.0415997203245192,NA
+"kamloops","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.739699602344845,0.183460854150877,-1.10279140193033,-0.376607802759364,9.5559730804494e-05,NA
+"kamloops","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",2.91485730311323,0.480865567745034,1.96316466459728,3.86654994162918,1.47430862427792e-08,NA
+"kamloops","published","RQ2","unadjusted","log1p_weekday_access","(Intercept)",3.71042703217011,0.267993270712893,3.18074916954834,4.24010489479188,2.60364544359417e-28,NA
+"kamloops","published","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.181294726327924,0.0284844006242204,-0.237592992327531,-0.124996460328317,2.41853386671948e-09,NA
+"kamloops","published","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",-0.217774852998399,0.384285476304989,-0.977343943623614,0.541794237626815,0.571799776670067,NA
+"kamloops","published","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.121056505025184,0.0223360566707826,-0.165205397709629,-0.0769076123407398,2.45035951116832e-07,NA
+"kamloops","published","RQ2","density_adjusted","log1p_weekday_access","log_density",0.481318942254945,0.0376158709900764,0.406968349576466,0.555669534933425,1.62366173646375e-25,NA
+"kamloops","published","RQ2","density_spline","log1p_weekday_access","(Intercept)",0.893823091225638,0.208838838104998,0.480988180162166,1.30665800228911,3.41911585871353e-05,NA
+"kamloops","published","RQ2","density_spline","log1p_weekday_access","income_10k",-0.093766525021172,0.0252369142775778,-0.143655134610458,-0.0438779154318863,0.000290889055264304,NA
+"kamloops","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",2.99105363572073,0.123023158025934,2.74786010446363,3.23424716697783,1.80367849131774e-52,NA
+"kamloops","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",2.51944616037126,0.331544966296931,1.86404442611186,3.17484789463067,3.67992588631531e-12,NA
+"kamloops","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.91526510744219,0.298237488859228,2.32570596075182,3.50482425413257,1.41989899985984e-17,NA
+"kamloops","published","RQ2","population_weighted","log1p_weekday_access","(Intercept)",-0.415671881465154,0.409492156402815,-1.2250638674641,0.393720104533788,0.311764881800735,NA
+"kamloops","published","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.126421433187063,0.0238626716281563,-0.173587794931376,-0.0792550714427495,4.29949262769501e-07,NA
+"kamloops","published","RQ2","population_weighted","log1p_weekday_access","log_density",0.514067635888495,0.040860377176365,0.433304033181265,0.594831238595725,5.91674271232884e-25,NA
+"kamloops","published","RQ2","log_income","log1p_weekday_access","(Intercept)",0.99312525428356,0.53885898685857,-0.0719699831397412,2.05822049170686,0.0673829259280537,NA
+"kamloops","published","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.05631508252779,0.177658657297948,-1.40747075477183,-0.705159410283753,1.98847436099103e-08,NA
+"kamloops","published","RQ2","log_income","log1p_weekday_access","log_density",0.477267230638842,0.0379220463919578,0.402311459295233,0.552223001982451,5.761719960539e-25,NA
+"kamloops","published","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",39.8547731147749,4.2737430869118,31.3971611853158,48.312385044234,4.79215702533317e-16,NA
+"kamloops","published","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",0.56405071222981,0.514793179502722,-0.454709856111354,1.58281128057097,0.275306915293557,NA
+"kamloops","published","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",45.3381312414566,22.5454472152479,0.717893100018301,89.958369382895,0.0464803204983721,NA
+"kamloops","published","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",0.508361962077567,0.609700492621989,-0.698310982398169,1.7150349065533,0.405990007737382,NA
+"kamloops","published","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-0.654483259049777,2.49181859679296,-5.58610152027326,4.27713500217371,0.793250557192602,NA
+"kamloops","published","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",39.4701182647132,12.8678870820599,13.9989247790718,64.9413117503547,0.00265655931882739,NA
+"kamloops","published","RQ3","density_spline","sunday_loss_percentage_points","income_10k",0.452183346966367,0.646446187095567,-0.827417243601651,1.73178393753439,0.485565916645863,NA
+"kamloops","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",0.494300383921003,7.61401949586634,-14.5771843552513,15.5657851230933,0.948343274731831,NA
+"kamloops","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",0.898352066376498,24.2317220922282,-47.0668560494096,48.8635601821626,0.970486591692524,NA
+"kamloops","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-5.40894050211874,8.30911730415102,-21.8563287329333,11.0384477286958,0.516283654312992,NA
+"kamloops","published","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",21.1767665056007,29.9433675907681,-38.0848742106272,80.4384072218287,0.480741659656646,NA
+"kamloops","published","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",1.10305340419135,0.608543254923034,-0.101329223254047,2.30743603163675,0.0722914327148187,NA
+"kamloops","published","RQ3","population_weighted","sunday_loss_percentage_points","log_density",1.86094156829904,3.58651914290952,-5.23722493634311,8.95910807294118,0.604767942675736,NA
+"kamloops","published","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",42.1680124403852,25.2394608526256,-7.78401304190383,92.1200379226742,0.097279460239036,NA
+"kamloops","published","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",3.79653681363871,4.50918780349104,-5.12770548217008,12.7207791094475,0.401420656671737,NA
+"kamloops","published","RQ3","log_income","sunday_loss_percentage_points","log_density",-0.709248059456689,2.45059571378073,-5.55928111905071,4.14078500013733,0.772740523037728,NA
+"kamloops","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-8.81716388262237,4.2292083434863,-17.1872920789923,-0.447035686252404,0.0391204044403804,NA
+"kamloops","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.693165840664173,0.173764666123193,-1.03706768075456,-0.349264000573787,0.000112203251674216,NA
+"kamloops","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",2.76643442452745,0.455119313476264,1.86569681856217,3.66717203049272,1.35995922390409e-08,NA
+"vernon","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","(Intercept)",2.96515506777074,0.359920353644493,2.2535731938176,3.67673694172388,1.1181465738185e-13,NA
+"vernon","exchange_fixed","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.247715166141641,0.0380892150949939,-0.323019590524018,-0.172410741759265,1.28905711102715e-09,NA
+"vernon","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",0.243594460311835,0.355715371908998,-0.459718049285428,0.946906969909097,0.494609421993253,NA
+"vernon","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.172671242466216,0.030322172178716,-0.232623565856133,-0.112718919076298,7.07543714291036e-08,1.41508742858207e-07
+"vernon","exchange_fixed","RQ2","density_adjusted","log1p_weekday_access","log_density",0.338988237721475,0.031234395156229,0.277232287380651,0.4007441880623,2.94676970519477e-20,NA
+"vernon","exchange_fixed","RQ2","density_spline","log1p_weekday_access","(Intercept)",1.36374114786668,0.370769215030558,0.630570529502252,2.0969117662311,0.000336567581760014,NA
+"vernon","exchange_fixed","RQ2","density_spline","log1p_weekday_access","income_10k",-0.141689965877958,0.0310580096743608,-0.203105043600208,-0.0802748881557081,1.11356804498668e-05,NA
+"vernon","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",0.649164449654348,0.177474971182375,0.298219902234828,1.00010899707387,0.000361853409267134,NA
+"vernon","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",1.8921956024755,0.557012099423493,0.790742491442182,2.99364871350881,0.000891915768598806,NA
+"vernon","exchange_fixed","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.88324588160504,0.238094491459161,2.41243040271505,3.35406136049502,2.10631730884804e-23,NA
+"vernon","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","(Intercept)",0.136996962878119,0.466397279680674,-0.785153349269394,1.05914727502563,0.769398936780278,NA
+"vernon","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.166546051220898,0.0351919689705801,-0.236126828350484,-0.0969652740913122,5.39504705566925e-06,NA
+"vernon","exchange_fixed","RQ2","population_weighted","log1p_weekday_access","log_density",0.338472237155989,0.0382559013691039,0.262833521138698,0.414110953173281,3.65361522028107e-15,NA
+"vernon","exchange_fixed","RQ2","log_income","log1p_weekday_access","(Intercept)",1.7589134770603,0.597647419211248,0.577258312696689,2.94056864142391,0.00380953861583653,NA
+"vernon","exchange_fixed","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.39159267085153,0.239914083969402,-1.86594545346733,-0.917239888235723,4.26859718348565e-08,NA
+"vernon","exchange_fixed","RQ2","log_income","log1p_weekday_access","log_density",0.329521265714838,0.0314921305153696,0.267255726763108,0.391786804666569,2.94924144661748e-19,NA
+"vernon","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",64.8783483213398,8.5167279598732,47.9476534846756,81.809043158004,3.11690547728349e-11,NA
+"vernon","exchange_fixed","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",-1.8709863504988,0.971995105236566,-3.80324866849547,0.061275967497864,0.0575485641237441,NA
+"vernon","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",136.960818967809,29.3776359044224,78.5502083014955,195.371429634123,1.15095202734619e-05,NA
+"vernon","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",-2.5889241472566,0.974286489774111,-4.5260667075631,-0.651781586950096,0.00940908115821687,0.0282272434746506
+"vernon","exchange_fixed","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-9.27130841513024,3.45020309641044,-16.1312365060017,-2.41138032425882,0.00866709668008736,NA
+"vernon","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",55.8052375173838,20.9143892059368,14.207358559846,97.4031164749216,0.00916712221157165,NA
+"vernon","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","income_10k",-2.59773551512822,0.93193063871007,-4.4513080734355,-0.744162956820944,0.00658331820823886,NA
+"vernon","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",-14.2418136782551,12.910585117889,-39.9204482162644,11.4368208597542,0.273166924653205,NA
+"vernon","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",43.0380667745644,42.94534291946,-42.3784930380717,128.4546265872,0.319179519044226,NA
+"vernon","exchange_fixed","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-33.1608957978032,11.7848336647403,-56.600455973026,-9.72133562258038,0.00611022525136564,NA
+"vernon","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",125.907049962038,23.0075110927329,80.1619540254309,171.652145898645,4.40461214790028e-07,NA
+"vernon","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",-1.85581495189876,0.911008003029129,-3.66714292777649,-0.0444869760210338,0.0447511355806768,NA
+"vernon","exchange_fixed","RQ3","population_weighted","sunday_loss_percentage_points","log_density",-8.46384854641306,2.4879025383097,-13.4104653202654,-3.51723177256076,0.0010217912747763,NA
+"vernon","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",155.949367531082,34.5544327527552,87.2458978276995,224.652837234465,2.03749817788154e-05,NA
+"vernon","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",-19.0544353993617,7.58087574784583,-34.1272473593759,-3.98162343934743,0.0138408080363971,NA
+"vernon","exchange_fixed","RQ3","log_income","sunday_loss_percentage_points","log_density",-9.39910672347138,3.48466266181795,-16.3275496623482,-2.47066378459459,0.00842892370453526,NA
+"vernon","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-0.450779884901088,2.29765179379839,-5.01912720906791,4.11756743926573,0.844928530877041,NA
+"vernon","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.701436656728971,0.152898545039395,-1.00543992693076,-0.397433386527181,1.53333967930057e-05,NA
+"vernon","exchange_fixed","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",1.16265307314818,0.275274025335113,0.615334562812306,1.70997158348406,6.00791913580877e-05,NA
+"vernon","published","RQ2","unadjusted","log1p_weekday_access","(Intercept)",2.31999462051842,0.284626719418452,1.7581367209482,2.88185252008863,7.54276704962763e-14,NA
+"vernon","published","RQ2","unadjusted","log1p_weekday_access","income_10k",-0.193559542756534,0.0302333076181601,-0.253240597121729,-0.13387848839134,1.43944654181988e-09,NA
+"vernon","published","RQ2","density_adjusted","log1p_weekday_access","(Intercept)",0.0709509077676955,0.263371693269238,-0.448971269747333,0.590873085282724,0.787954684411011,NA
+"vernon","published","RQ2","density_adjusted","log1p_weekday_access","income_10k",-0.136846436319443,0.024378542816196,-0.18497212859983,-0.0887207440390551,7.987064748948e-08,NA
+"vernon","published","RQ2","density_adjusted","log1p_weekday_access","log_density",0.28868295484933,0.0249012009277882,0.239525482957012,0.337840426741649,3.06932951836229e-23,NA
+"vernon","published","RQ2","density_spline","log1p_weekday_access","(Intercept)",1.10216397148704,0.298488094733867,0.512867595035325,1.69146034793875,0.00030046099474821,NA
+"vernon","published","RQ2","density_spline","log1p_weekday_access","income_10k",-0.111390536936498,0.024939609318211,-0.160628083293068,-0.0621529905799282,1.4603297090905e-05,NA
+"vernon","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)1",0.520765503209749,0.128344462130275,0.26737875913056,0.774152247288939,7.59967255371318e-05,NA
+"vernon","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)2",1.46896160977076,0.452299798564014,0.575999253596191,2.36192396594533,0.00140607370073516,NA
+"vernon","published","RQ2","density_spline","log1p_weekday_access","splines::ns(log_density, df = 3)3",2.46931430726637,0.206296251811605,2.06202960877097,2.87659900576177,3.0956806918657e-24,NA
+"vernon","published","RQ2","population_weighted","log1p_weekday_access","(Intercept)",0.00325598522166958,0.326922475033404,-0.642121819006553,0.648633789449892,0.99206534510673,NA
+"vernon","published","RQ2","population_weighted","log1p_weekday_access","income_10k",-0.133645440271702,0.0269946208163662,-0.186935533302656,-0.0803553472407481,1.77773604473258e-06,NA
+"vernon","published","RQ2","population_weighted","log1p_weekday_access","log_density",0.288101670516648,0.0293587766936315,0.230144496310664,0.346058844722633,2.84458536471895e-18,NA
+"vernon","published","RQ2","log_income","log1p_weekday_access","(Intercept)",1.23768152522317,0.472454455071558,0.305008974090771,2.17035407635557,0.00960212194574356,NA
+"vernon","published","RQ2","log_income","log1p_weekday_access","log(income_10k)",-1.08408913298161,0.200613333315682,-1.4801200040343,-0.688058261928924,2.18974201933175e-07,NA
+"vernon","published","RQ2","log_income","log1p_weekday_access","log_density",0.280377629476618,0.0249213329128844,0.231180415023514,0.329574843929722,2.84006901352647e-22,NA
+"vernon","published","RQ3","unadjusted","sunday_loss_percentage_points","(Intercept)",57.7627604923245,8.74189757148416,40.4310983044655,75.0944226801835,1.61099030665694e-09,NA
+"vernon","published","RQ3","unadjusted","sunday_loss_percentage_points","income_10k",-2.2634734302084,1.01411355417344,-4.27405218583194,-0.252894674584863,0.0277206049941311,NA
+"vernon","published","RQ3","density_adjusted","sunday_loss_percentage_points","(Intercept)",167.852689785287,33.8686512466513,100.697410790589,235.007968779985,2.77267342696088e-06,NA
+"vernon","published","RQ3","density_adjusted","sunday_loss_percentage_points","income_10k",-3.32906529422799,0.973440975655295,-5.25921892889527,-1.39891165956072,0.000893234650306764,NA
+"vernon","published","RQ3","density_adjusted","sunday_loss_percentage_points","log_density",-14.2481756042133,4.1317799063412,-22.4407319104661,-6.05561929796049,0.000812631466028845,NA
+"vernon","published","RQ3","density_spline","sunday_loss_percentage_points","(Intercept)",61.78225457255,21.3702315728387,19.3994405286333,104.165068616467,0.00468382264224166,NA
+"vernon","published","RQ3","density_spline","sunday_loss_percentage_points","income_10k",-3.22362352999452,0.975126847540325,-5.15755764332722,-1.28968941666182,0.00130390379009812,NA
+"vernon","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)1",-33.3953611897277,13.7278614512533,-60.6213365904162,-6.16938578903927,0.0167118276103349,NA
+"vernon","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)2",27.7621238565133,42.3061876434176,-56.1422211987346,111.666468911761,0.513146554109282,NA
+"vernon","published","RQ3","density_spline","sunday_loss_percentage_points","splines::ns(log_density, df = 3)3",-45.1757654124095,13.0646743953004,-71.0864657037486,-19.2650651210704,0.00079284023063236,NA
+"vernon","published","RQ3","population_weighted","sunday_loss_percentage_points","(Intercept)",155.620669838424,28.225715014322,99.6542909942399,211.587048682608,2.53770435144139e-07,NA
+"vernon","published","RQ3","population_weighted","sunday_loss_percentage_points","income_10k",-2.6602847552356,0.954573053483824,-4.5530267856365,-0.767542724834695,0.00631720861788926,NA
+"vernon","published","RQ3","population_weighted","sunday_loss_percentage_points","log_density",-13.2059460690734,3.30904498191734,-19.7671710008939,-6.6447211372528,0.000122151244761261,NA
+"vernon","published","RQ3","log_income","sunday_loss_percentage_points","(Intercept)",191.465348039482,38.827364615639,114.477856438384,268.452839640581,3.07396324397733e-06,NA
+"vernon","published","RQ3","log_income","sunday_loss_percentage_points","log(income_10k)",-23.9107932584472,7.51199740113864,-38.8056964421336,-9.01589007476077,0.00191788608444269,NA
+"vernon","published","RQ3","log_income","sunday_loss_percentage_points","log_density",-14.4696694152164,4.19525636938383,-22.7880878219167,-6.15125100851622,0.000810960043484218,NA
+"vernon","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","(Intercept)",-0.0249439341201901,0.902875771324686,-1.81517980384226,1.76529193560188,0.978011924241965,NA
+"vernon","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","income_10k",-0.313365361125836,0.0698626921928593,-0.45189017427428,-0.174840547977393,1.86633826487459e-05,NA
+"vernon","published","RQ3","absolute_loss","absolute_weekday_minus_sunday_access","log_density",0.492588026553567,0.120091724867785,0.25446832022933,0.730707732877804,8.11209770267697e-05,NA
