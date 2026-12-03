@@ -242,6 +242,9 @@ Outputs in `data/processed/da_networks/`:
 - `da_border_links.csv`: every pair of bordering DAs and whether a bus links them
   on each day.
 - `da_network_summary.csv`, `da_border_summary.csv`: one row per city/day.
+- `da_assortativity.csv`: assortativity by median household income and by
+  population density, per city/day, with a permutation p-value (2,000 shuffles)
+  and the same measure on the border graph for comparison.
 
 Maps are in `figures/da_networks/<city>_da_network.png`.
 
@@ -259,3 +262,27 @@ three systems on both days. The main Sunday effect at DA level is coverage:
 Vernon loses 21 served DAs, and the population living in a DA with a stop falls
 from 61% to 49%. "Served" means a stop lies inside the DA, not that residents are
 within walking distance; 03's accessibility index measures walking distance.
+
+**Assortativity by income.** Assortativity asks whether DAs that are alike are
+linked to each other: +1 means buses link rich DAs with rich and poor with poor,
+0 means no pattern, -1 means buses mostly join unlike DAs. It is the correlation
+between a value at the start and at the end of each DA link (served DAs with a
+known value only). Because neighbouring DAs tend to have similar incomes, the
+border graph gives the level expected from geography alone.
+
+| City | Day | Income, transit graph | Income, border graph (geography) | Density, transit graph |
+|---|---|---:|---:|---:|
+| Kelowna | Weekday | 0.57 | 0.59 | 0.45 |
+| Kelowna | Sunday | 0.55 | 0.58 | 0.41 |
+| Kamloops | Weekday | 0.61 | 0.52 | 0.40 |
+| Kamloops | Sunday | 0.61 | 0.51 | 0.44 |
+| Vernon | Weekday | 0.42 | 0.45 | 0.48 |
+| Vernon | Sunday | 0.50 | 0.47 | 0.42 |
+
+All values are far from 0 (permutation p < 0.001): the bus mostly links
+neighbourhoods of similar income. But they are close to the geography level, so
+the network largely follows how income is already laid out across each city
+rather than separating or mixing income groups by itself. Kamloops is the one
+system clearly above geography (about +0.09). On Sunday the pattern barely
+changes in Kelowna and Kamloops and rises in Vernon (0.42 to 0.50), where
+Sunday links are slightly more income-sorted than geography (0.47).

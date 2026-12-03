@@ -32,6 +32,8 @@
 #                           whether a bus links them on each day
 #   da_network_summary.csv  one row per city/day: size, density, components, reach
 #   da_border_summary.csv   one row per city/day: how many neighbours the bus links
+#   da_assortativity.csv    one row per city/day/attribute: assortativity by income
+#                           and by density, with a permutation p-value
 # Figures: figures/da_networks/<city>_da_network.png
 
 if (basename(getwd()) == "R") setwd("..")
@@ -173,6 +175,45 @@ da_summary <- function(g, city, day) {
   )
 }
 
+# Assortativity: do DAs with similar values link to each other? For a directed
+# graph it is the correlation between the value at the start and at the end of
+# each DA link: +1 = like links with like (e.g. rich-rich, poor-poor),
+# 0 = no pattern, -1 = links join unlike DAs. Only served DAs with a known value
+# are used. The p-value shuffles the values among those DAs n_perm times and
+# counts how often a shuffle is at least as far from 0 as the real value.
+n_perm <- 2000
+assortativity_test <- function(g, attribute, city, day) {
+  x <- vertex_attr(g, attribute)
+  keep <- V(g)$n_stops > 0 & !is.na(x)
+  gs <- induced_subgraph(g, which(keep))
+  x <- x[keep]
+  r <- assortativity(gs, x, directed = TRUE)
+  set.seed(421)
+  null <- replicate(n_perm, assortativity(gs, sample(x), directed = TRUE))
+  data.frame(
+    city, day_type = day, attribute,
+    das_used = vcount(gs),
+    links_used = ecount(gs),
+    assortativity = round(r, 4),
+    null_mean = round(mean(null), 4),
+    p_value = round((sum(abs(null) >= abs(r)) + 1) / (n_perm + 1), 4),
+    stringsAsFactors = FALSE
+  )
+}
+
+# The same measure on the border graph (geography only, no buses), using the same
+# DAs. Nearby DAs tend to have similar incomes, so this is the level we would
+# expect if buses simply linked each DA to its neighbours. Transit assortativity
+# well above it means the bus links like with like more than geography does.
+border_assortativity <- function(border, g, attribute) {
+  x <- setNames(vertex_attr(g, attribute), V(g)$name)
+  keep <- names(x)[V(g)$n_stops > 0 & !is.na(x)]
+  b <- border[border$da_a %in% keep & border$da_b %in% keep, ]
+  gb <- graph_from_data_frame(b[c("da_a", "da_b")], directed = FALSE,
+                              vertices = data.frame(name = keep))
+  round(assortativity(gb, x[V(gb)$name], directed = FALSE), 4)
+}
+
 # Pairs of DAs that share a border line ("rook" neighbours), i < j.
 border_pairs <- function(das) {
   touch <- st_relate(das, das, pattern = "F***1****")
@@ -187,6 +228,7 @@ border_pairs <- function(das) {
 # ---- run -------------------------------------------------------------------
 all_nodes <- list(); all_edges <- list(); all_summary <- list()
 all_border <- list(); all_border_summary <- list(); plot_edges <- list(); plot_das <- list()
+all_assort <- list()
 
 for (city in cfg$cities) {
   keep <- system_stop_ids(city)
@@ -211,6 +253,11 @@ for (city in cfg$cities) {
     ed <- as_data_frame(g, what = "edges")
     all_edges[[length(all_edges) + 1]] <- cbind(city = city, day_type = day, ed)
     all_summary[[length(all_summary) + 1]] <- da_summary(g, city, day)
+    for (a in c("median_household_income_2020", "population_density_km2")) {
+      res <- assortativity_test(g, a, city, day)
+      res$border_assortativity <- border_assortativity(border, g, a)
+      all_assort[[length(all_assort) + 1]] <- res
+    }
 
     # Does the bus link each pair of bordering DAs (either direction)?
     linked <- paste(ed$from, ed$to)
@@ -254,6 +301,8 @@ save_table(do.call(rbind, all_edges), out_dir, "da_edges.csv")
 save_table(do.call(rbind, all_border), out_dir, "da_border_links.csv")
 save_table(summary_out, out_dir, "da_network_summary.csv")
 save_table(border_summary_out, out_dir, "da_border_summary.csv")
+assort_out <- do.call(rbind, all_assort)
+save_table(assort_out, out_dir, "da_assortativity.csv")
 write_session_info(file.path(out_dir, "session_info.txt"), c("igraph", "sf", "ggplot2"))
 
 # ---- figures ---------------------------------------------------------------
@@ -299,3 +348,5 @@ cat("\nDA networks written to", out_dir, "\n\n")
 print(summary_out, row.names = FALSE)
 cat("\n")
 print(border_summary_out, row.names = FALSE)
+cat("\n")
+print(assort_out, row.names = FALSE)
