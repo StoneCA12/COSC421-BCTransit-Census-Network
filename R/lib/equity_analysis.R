@@ -1,10 +1,14 @@
 # RQ2/RQ3/RQ5 helpers. No package installation or upstream data writes.
-# network_resilience.R is reused verbatim from a71b7c23ae0d9f71ded8c4d9f812bb7b4da4b407.
+# Use the same library and processed results as the network resilience analysis.
 source("R/lib/network_resilience.R")
 source("R/lib/gtfs_helpers.R")
 
 equity_config <- list(cities = c("kelowna", "kamloops", "vernon"),
   budget_fraction = 0.10, max_access_m = 800, decay_m = 400, study_buffer_m = 1200)
+equity_network_inputs <- c(
+  indicators = "data/processed/cross_city/cross_city_indicators.csv",
+  retention = "data/processed/sunday/accessibility_retention.csv"
+)
 equity_assert <- function(ok, message) if (!isTRUE(ok)) stop(message, call. = FALSE)
 equity_read <- function(path, ids = character()) {
   read.csv(path, stringsAsFactors = FALSE,
@@ -25,8 +29,7 @@ equity_manifest <- function(paths, dir) {
 equity_input_paths <- function(raw = FALSE) {
   paths <- c("data/processed/census/da_accessibility.csv",
     "data/processed/census/da_accessibility.gpkg", "data/processed/census/stop_to_da.csv",
-    "data/reference/network/accessibility_retention.csv",
-    "data/reference/network/cross_city_indicators.csv",
+    unname(equity_network_inputs),
     unlist(lapply(equity_config$cities, function(city) {
       file.path("data/processed/merged", paste0(city, "_",
         c("weekday_nodes.csv", "weekday_edges.csv", "sunday_nodes.csv", "sunday_edges.csv")))
@@ -69,7 +72,7 @@ equity_prepare <- function() {
   equity_assert(!anyNA(order) && !anyDuplicated(order), "Census CSV/GPKG keys disagree.")
   study <- study[order, ]
   locations <- equity_read("data/processed/census/stop_to_da.csv", c("final_node_id", "dauid"))
-  reference <- equity_read("data/reference/network/accessibility_retention.csv")
+  reference <- equity_read(equity_network_inputs[["retention"]])
   points <- sf::st_point_on_surface(sf::st_geometry(study))
   tables <- contexts <- validations <- list()
   for (city in equity_config$cities) {

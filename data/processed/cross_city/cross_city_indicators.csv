@@ -80,9 +80,9 @@
 "Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kelowna",0.447085449569266,3
 "Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kamloops",0.528605289939145,2
 "Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","vernon",0.588594677186529,1
-"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","kelowna",0.103337021182931,2
-"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","kamloops",0,1
-"Sunday outcome","Residents losing all access (exchange-linked)","more degraded","vernon",0.161634821774165,3
+"Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","kelowna",0.103337021182931,2
+"Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","kamloops",0,1
+"Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","vernon",0.161634821774165,3
 "Sunday structure","Betweenness centralization on Sunday","more hub-dependent","kelowna",0.193238947560601,1
 "Sunday structure","Betweenness centralization on Sunday","more hub-dependent","kamloops",0.440967463220316,2
 "Sunday structure","Betweenness centralization on Sunday","more hub-dependent","vernon",0.679062579968797,3
