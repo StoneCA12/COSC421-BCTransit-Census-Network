@@ -4,13 +4,12 @@ if (dir.exists(".R-library")) .libPaths(c(".R-library", .libPaths()))
 source("R/lib/equity_analysis.R")
 coef <- equity_read("data/processed/equity/regression_coefficients.csv")
 samples <- equity_read("data/processed/equity/model_samples.csv")
-ranks <- equity_read("data/processed/equity/rank_associations.csv")
 scenario <- equity_read("data/processed/improvements/scenario_summary.csv")
 budgets <- equity_read("data/processed/improvements/service_budgets.csv")
 net <- equity_read("data/processed/improvements/network_comparison.csv", "baseline_hub_id")
 candidate <- equity_read("data/processed/improvements/route_candidate_evaluation.csv")
-reference <- equity_read("data/reference/network/cross_city_indicators.csv")
-retention <- equity_read("data/reference/network/accessibility_retention.csv")
+reference <- equity_read(equity_network_inputs[["indicators"]])
+retention <- equity_read(equity_network_inputs[["retention"]])
 primary <- coef[coef$variant == "exchange_fixed" & coef$specification == "density_adjusted" & coef$term == "income_10k", ]
 find_scenario <- function(city, strategy, group = "all", variant = "exchange_fixed") {
   scenario[scenario$city == city & scenario$strategy == strategy & scenario$income_group == group & scenario$variant == variant, ]
@@ -41,7 +40,7 @@ report <- c("# Income, Sunday service improvements, and network resilience", "",
   "The main index is the network workstream's **exchange_fixed** definition: sum `F × R × exp(-distance/400)` over stops within 800 m of each DA's point-on-surface. `F` is the maximum incoming/outgoing **bus** frequency; walking links contribute no frequency. `R` is outward reachable destinations divided by **weekday system stops minus one** on both days. The fixed base counts destinations lost on Sunday and stays fixed under the improvements.", "",
   "Exchange bays with the same exchange name are linked in both directions within 200 m, at 1.2 m/s. These links represent existing transfer opportunities and are part of every baseline and comparator; they are not a zero-cost RQ5 improvement. Each system is the largest weak component of its weekday exchange-linked graph. This retains all Kelowna and Kamloops stops and excludes the separate Shuswap component from Vernon (268 weekday / 231 Sunday stops). The DA footprint remains fixed across all RQ5 comparisons.", "",
   "The published Census handoff is reproduced first, to an absolute tolerance of 1e-8. The main index then reproduces the completed network workstream's city-level retention to 1e-10. Published scores, including the full Vernon feed and day-specific denominator, are retained as a sensitivity analysis. They change several assumptions together, so that sensitivity is not a clean estimate of any single modeling effect.", "",
-  "| System | Main DAs | Published DAs | Sunday / weekday accessibility, main | As published | Sunday stops connected after exchange transfers |",
+  "| System | Main DAs | Published DAs | Sunday / weekday accessibility, main | As published | Reachable pairs among Sunday stops (exchange-linked) |",
   "|---|---:|---:|---:|---:|---:|")
 for (city in equity_config$cities) {
   m <- retention[retention$city == city & retention$variant == "exchange_fixed", ]
@@ -143,7 +142,11 @@ report <- c(report, "",
   "Across cities, RQ2 describes who lives near frequent, connected service; RQ3 describes how much of that index is lost on Sunday; RQ1/RQ4 describe how paths depend on hubs and alternative routes. The findings support efficient targeted frequency gains under the stated budget, with explicit coverage and inequality tradeoffs. They do not establish that every lower-income area is underserved, that Sunday income effects are uniform, or that frequency additions improve structural resilience.", "",
   "## Limits, provenance and reproduction", "",
   "The index uses straight-line access from a DA point-on-surface, not population-weighted residential locations, walking barriers, jobs, travel-time opportunities, transfer schedules or actual ridership. Whole rural DAs can have points far from service; resident counts refer to the whole DA and are not verified counts of people within walking distance. The Census and GTFS refer to different years. Missing income is not replaced, and income terciles are geographic summaries rather than household-level equity groups. Added service is a fractional template simulation with unchanged Sunday span and no vehicle feasibility or cost calibration. Estimates and intervention benefits are conditional on those assumptions.", "",
-  "Network integration uses immutable reference CSVs and the shared library from commit `a71b7c23ae0d9f71ded8c4d9f812bb7b4da4b407`; see [reference provenance](../data/reference/network/README.md) and [the source network report](https://github.com/StoneCA12/COSC421-BCTransit-Census-Network/blob/a71b7c23ae0d9f71ded8c4d9f812bb7b4da4b407/report/network_resilience.md). Existing baseline and Census files are consumed without modification. Input manifests record file sizes and MD5 hashes, with R/package session information.", "",
+  sprintf(paste("The equity scripts share `R/lib/network_resilience.R` with the reviewed network analysis in PR #3.",
+    "The integrated results use `%s` and `%s` from that analysis.",
+    "Input manifests record file sizes and MD5 hashes alongside R and package versions.",
+    "[Network resilience report](network_resilience.md)."),
+    equity_network_inputs[["indicators"]], equity_network_inputs[["retention"]]), "",
   "From the repository root, with `igraph`, `sf` and `ggplot2` installed:", "",
   "```sh", "Rscript R/00_run_equity_improvements.R", "Rscript tests/test_equity_scenarios.R",
   "Rscript tests/validate_equity_outputs.R", "```", "",
@@ -154,11 +157,12 @@ report <- c(report, "",
 dir.create("report", showWarnings = FALSE)
 writeLines(report, "report/integrated_findings.md")
 equity_save(do.call(rbind, integration), "data/processed/integration", "integrated_city_results.csv")
-equity_manifest(c("R/11_integrate_findings.R", "data/processed/equity/regression_coefficients.csv",
+equity_manifest(c("R/11_integrate_findings.R", "R/lib/equity_analysis.R", "R/lib/network_resilience.R",
+  "data/processed/equity/regression_coefficients.csv",
   "data/processed/equity/model_samples.csv", "data/processed/improvements/scenario_summary.csv",
   "data/processed/improvements/service_budgets.csv", "data/processed/improvements/network_comparison.csv",
-  "data/processed/improvements/route_candidate_evaluation.csv", "data/reference/network/cross_city_indicators.csv",
-  "data/reference/network/accessibility_retention.csv"), "data/processed/integration")
+  "data/processed/improvements/route_candidate_evaluation.csv", unname(equity_network_inputs)),
+  "data/processed/integration")
 
 if (requireNamespace("ggplot2", quietly = TRUE)) {
   library(ggplot2)

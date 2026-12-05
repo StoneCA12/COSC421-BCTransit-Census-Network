@@ -20,7 +20,7 @@ Exchange bays with the same exchange name are linked in both directions within 2
 
 The published Census handoff is reproduced first, to an absolute tolerance of 1e-8. The main index then reproduces the completed network workstream's city-level retention to 1e-10. Published scores, including the full Vernon feed and day-specific denominator, are retained as a sensitivity analysis. They change several assumptions together, so that sensitivity is not a clean estimate of any single modeling effect.
 
-| System | Main DAs | Published DAs | Sunday / weekday accessibility, main | As published | Sunday stops connected after exchange transfers |
+| System | Main DAs | Published DAs | Sunday / weekday accessibility, main | As published | Reachable pairs among Sunday stops (exchange-linked) |
 |---|---:|---:|---:|---:|---:|
 | Kelowna | 270 | 270 | 44.7% | 33.3% | 100% |
 | Kamloops | 153 | 153 | 52.9% | 55.2% | 100% |
@@ -126,7 +126,7 @@ Across cities, RQ2 describes who lives near frequent, connected service; RQ3 des
 
 The index uses straight-line access from a DA point-on-surface, not population-weighted residential locations, walking barriers, jobs, travel-time opportunities, transfer schedules or actual ridership. Whole rural DAs can have points far from service; resident counts refer to the whole DA and are not verified counts of people within walking distance. The Census and GTFS refer to different years. Missing income is not replaced, and income terciles are geographic summaries rather than household-level equity groups. Added service is a fractional template simulation with unchanged Sunday span and no vehicle feasibility or cost calibration. Estimates and intervention benefits are conditional on those assumptions.
 
-Network integration uses immutable reference CSVs and the shared library from commit `a71b7c23ae0d9f71ded8c4d9f812bb7b4da4b407`; see [reference provenance](../data/reference/network/README.md) and [the source network report](https://github.com/StoneCA12/COSC421-BCTransit-Census-Network/blob/a71b7c23ae0d9f71ded8c4d9f812bb7b4da4b407/report/network_resilience.md). Existing baseline and Census files are consumed without modification. Input manifests record file sizes and MD5 hashes, with R/package session information.
+The equity scripts share `R/lib/network_resilience.R` with the reviewed network analysis in PR #3. The integrated results use `data/processed/cross_city/cross_city_indicators.csv` and `data/processed/sunday/accessibility_retention.csv` from that analysis. Input manifests record file sizes and MD5 hashes alongside R and package versions. [Network resilience report](network_resilience.md).
 
 From the repository root, with `igraph`, `sf` and `ggplot2` installed:
 

@@ -1,45 +1,48 @@
 # Branch requirements audit and integration order
 
-Inspected origin references on 2026-12-03; fetched before the review. This is a
-local integration/finalization branch, not a change to origin/main. Assignment
+Inspected origin references on 2026-12-03 and refreshed them on 2026-12-05.
+This is the integration/finalization branch, not a change to origin/main. Assignment
 and proposal coverage below concern analysis/code; presentation and final-paper
 submission are separate deliverables.
 
 | Branch | Reviewed tip | Coverage and dependency |
 |---|---|---|
-| `origin/main` | `1d67711` | Original Census work and six network/baseline outputs are already merged. |
+| `origin/main` | `f0fdc34` | Census, baseline, Kaedyn's reviewed metrics and Bao's DA-network work are already merged. |
 | `mridul-census-accessibility` | `c146b5b` | Original Census processing, node-to-DA mapping, legacy access and QC; already in origin/main. |
 | `weekday_sunday_networks` | `204be35` | Network construction, baseline metrics and tests; already in origin/main. |
-| `metrics-and-analysis` | `6f7ff5a` | RQ1, network RQ3 and RQ4; addresses prior review with degree interpretation, connectivity wording, explicit aggregation and session versions. |
-| `bao/da-networks` | `211098c` | Includes metrics branch; confirms transfer/scope rules, builds six directed DA graphs, border graphs, income/density assortativity and validation. |
-| `density-adjusted-income/accessibility` | `792e835` | RQ2 and equity RQ3: density-adjusted city fits, HC3, sensitivities and inclusion logs. RQ5: one targeted route per city versus the same 10% revenue-hour untargeted budget; evaluated networks and integration. Based on origin/main with an older copied network helper. |
+| `metrics-and-analysis` | `6f7ff5a` | Already in main: RQ1, network RQ3 and RQ4, degree interpretation, connectivity wording, explicit aggregation and session versions. |
+| `bao/da-networks` | `211098c` | Already in main: confirmed transfer/scope rules, six DA graphs, border graphs, income/density assortativity and validation. |
+| `density-adjusted-income/accessibility` | `60dd559` | RQ2, equity RQ3 and equal-budget RQ5; now integrates current main and reads live reviewed network outputs instead of deleted reference snapshots. Its complete runner and validators pass independently. |
 | `mridul/finalize-accessibility` | this branch | Integrates those dependencies locally and supplies the single versioned primary handoff, consumer checks and independent score/geometry validation. |
 
 ## Recommended merge order
 
-1. `metrics-and-analysis` into main (includes the PR review fixes).
-2. `bao/da-networks` into main (depends on the metrics/network rules).
-3. `density-adjusted-income/accessibility` into main, resolving the two overlaps
-   below without downgrading network helpers or removing documentation.
-4. `mridul/finalize-accessibility` into main last. Its local history contains the
-   reviewed dependency tips and the integration resolution, so after the earlier
-   branches are merged the remaining substantive changes are the final handoff.
+The first two stages of the original order (Kaedyn, then Bao) are complete.
+The remaining order is:
+
+1. `density-adjusted-income/accessibility` into main, using reviewed tip `60dd559`.
+2. `mridul/finalize-accessibility` into main last. This branch incorporates that
+   updated equity tip and resolves its overlap with the canonical handoff.
 
 This order assumes the reviewed tips are retained. If a dependency changes or is
 squash-merged, update/rebase this branch and rerun validation before merging.
-The local main branch was behind origin/main and was not used as the base.
+Neither review nor finalization merges directly into main.
 
 ### Known conflicts and resolutions
 
-- `R/lib/network_resilience.R`: add/add, because Emmanuel copied the older helper
-  into a branch based on main. Retain Kaedyn's latest reviewed helper, including
-  `degree_summary`, `top_degree_stops` and `write_session_info`. It is compatible
-  with the equity and scenario functions; do not replace it with the older copy.
-- `README.md`: retain both additions (Kaedyn/Bao methods and Emmanuel's equity
-  instructions), plus the final handoff section. These are complementary sections.
+- `R/lib/equity_analysis.R`: retain both `equity_network_inputs` (the live
+  `data/processed/cross_city/` and `data/processed/sunday/` sources) and the
+  canonical accessibility inputs plus `apply_final_accessibility_handoff()`.
+  Do not restore the deleted `data/reference/network/` snapshots.
+- `README.md`: retain one current Emmanuel section with the `07c` prerequisite,
+  alongside the canonical, network and DA sections. Remove the older duplicate.
+- The three equity/improvements/integration input manifests must be regenerated
+  by their scripts after resolving code, not resolved by choosing old MD5 rows.
+- Preserve Emmanuel's updated integration-report wording/provenance and the
+  finalization branch's canonical-model explanation together.
 
-The local integration merge resolves both. Nothing is pushed or merged into main
-by this workflow. A future merge of the earlier PRs remains a team action.
+All resolutions are confined to Mridul's branch. Publishing fixes to that branch
+does not merge either pending PR into main or modify Emmanuel's branch.
 
 ## Requirements status in the integrated code
 
