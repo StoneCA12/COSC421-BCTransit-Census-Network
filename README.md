@@ -11,7 +11,7 @@ Each system is modelled as a directed, weighted stop network for a typical **wee
 
 ## Data
 - **BC Transit GTFS** feeds for Kelowna, Kamloops, and Vernon (`data/raw/<city>/`)
-- **Statistics Canada 2021 Census**: dissemination-area population, density, median household income (`data/raw/census/`, to be added)
+- **Statistics Canada 2021 Census**: dissemination-area population, density, median household income (processed handoff in `data/processed/census/`; optional raw downloads in `data/raw/Census/`)
 
 ## Project structure
 ```
@@ -21,6 +21,11 @@ data/
     clean/             networks built straight from GTFS + route shapes
     merged/            networks after merging duplicate stops (use these)
     baseline/          graph/stop metrics, weekday/Sunday changes and QC
+    sunday/            Sunday resilience and accessibility retention
+    cross_city/        network indicators and cross-city comparisons
+    equity/            density-adjusted income/access and Sunday-loss analyses
+    improvements/      equal-budget Sunday route scenarios and evaluation
+    integration/       cross-workstream results
 R/                     network, baseline and Census analysis scripts
 figures/               saved plots
 report/                generated baseline report and final write-up
@@ -204,6 +209,56 @@ the R, platform and package versions to
 the same platform reproduces the CSVs exactly. Other versions or platforms can
 differ in the last few digits, which can reorder near-tied ranks and shift some
 rank correlations slightly.
+
+## Income, Sunday improvements and integrated findings (Emmanuel)
+
+The [integrated report](report/integrated_findings.md) and its
+[PDF copy](output/pdf/bc_transit_integrated_report.pdf) cover RQ2, the income
+side of RQ3, and RQ5 alongside the network results. Run from the repository
+root with `igraph`, `sf` and `ggplot2` installed:
+
+```sh
+Rscript R/00_run_equity_improvements.R
+Rscript tests/test_equity_scenarios.R
+Rscript tests/validate_equity_outputs.R
+```
+
+This workflow uses the checked-in merged networks, Census handoff and GeoPackage,
+raw GTFS, and reviewed network results. The input tables come from
+`data/processed/cross_city/` and `data/processed/sunday/`. Missing packages can
+be installed into `.R-library` using the installation approach above. The
+three stages can also run separately:
+
+```sh
+Rscript R/09_income_accessibility.R
+Rscript R/10_sunday_improvements.R
+Rscript R/11_integrate_findings.R
+```
+
+RQ2 fits income/accessibility associations adjusted for population density;
+RQ3 fits income/Sunday percentage-loss associations on DAs with positive
+weekday access. Results include HC3 confidence intervals, primary-test Holm
+adjustments, sample/exclusion records, rank associations and sensitivity fits.
+The main definition uses exchange transfers, a fixed weekday reachability
+base and the same system scope as the completed network work. Published Census
+scores are reproduced and retained as a sensitivity check. Definitions and
+network provenance are in [the resilience report](report/network_resilience.md).
+
+RQ5 selects **one Sunday route improvement per city**, comparing it with a
+uniform increase of all existing Sunday trips. Each strategy adds exactly 10%
+of that city's scheduled Sunday revenue bus-hours. The selected routes are
+10-KEL (North Rutland / Downtown), 2-KAM (Parkcrest), and 5-VER (South Vernon).
+The simulation exports route rankings, trip allocations, modified networks,
+service-budget checks, DA/group outcomes and network/resilience comparisons.
+Trip additions are fractional planning equivalents, not executable timetables.
+
+Lower-income accessibility gains exceed the untargeted comparator, but the
+selected frequency boosts add no coverage or structural redundancy and raise
+the overall accessibility Gini. The report presents those tradeoffs alongside
+the regression findings, including Vernon's greater adjusted Sunday percentage
+loss at lower income. Outputs are in `data/processed/equity/`,
+`data/processed/improvements/`, and `data/processed/integration/`; plots are in
+`figures/equity/`. Input hashes and R/package versions accompany the results.
 
 ## DA-to-DA neighbourhood graphs (Bao)
 

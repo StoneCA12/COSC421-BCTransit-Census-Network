@@ -1,0 +1,4 @@
+"city","reconstructed_sunday_edges","max_edge_trip_count_error","sunday_revenue_trips","weekday_revenue_trips","route_candidates","eligible_candidates","selected_scenarios","budget_verified"
+"kelowna",882,0,570,1353,30,7,1,TRUE
+"kamloops",608,0,382,871,26,7,1,TRUE
+"vernon",257,0,144,310,12,11,1,TRUE
