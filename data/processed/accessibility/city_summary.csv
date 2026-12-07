@@ -1,0 +1,4 @@
+"city","model_version","das","population","missing_population","missing_density","missing_income","weekday_zero_access_das","sunday_zero_access_das","weekday_served_population","ratio_of_population_weighted_access","population_weighted_mean_da_retention","share_weekday_served_population_losing_all","sunday_gains"
+"kamloops","exchange_fixed_v1",153,104840,0,0,6,19,19,89896,0.528605289939166,0.523465662237106,0,0
+"kelowna","exchange_fixed_v1",270,217363,0,0,15,54,71,172639,0.447085449569271,0.40005008651801,0.103337021182931,0
+"vernon","exchange_fixed_v1",144,100726,0,0,2,56,71,56838,0.588594677186518,0.487681127161733,0.161634821774165,0

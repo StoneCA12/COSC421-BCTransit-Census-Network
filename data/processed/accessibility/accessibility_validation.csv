@@ -1,0 +1,7 @@
+"city","day_type","system_nodes","reachability_denominator","das_checked","in_system_das","max_abs_score_error_vs_07b","unknown_final_node_ids"
+"kelowna","weekday",854,853,270,270,1.10247810880537e-10,0
+"kelowna","sunday",719,853,270,270,5.27720089849026e-11,0
+"kamloops","weekday",533,532,153,153,1.07029052287544e-10,0
+"kamloops","sunday",510,532,153,153,6.53805898309656e-11,0
+"vernon","weekday",268,267,177,144,8.95674645562394e-11,0
+"vernon","sunday",231,267,177,144,5.92113025277285e-11,0

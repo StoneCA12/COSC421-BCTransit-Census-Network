@@ -1,7 +1,8 @@
 # RQ2/RQ3/RQ5 helpers. No package installation or upstream data writes.
-# Use the same library and processed results as the network resilience analysis.
+# Reuse the reviewed shared network helpers; do not restore the older copy when merging.
 source("R/lib/network_resilience.R")
 source("R/lib/gtfs_helpers.R")
+source("R/lib/final_accessibility.R")
 
 equity_config <- list(cities = c("kelowna", "kamloops", "vernon"),
   budget_fraction = 0.10, max_access_m = 800, decay_m = 400, study_buffer_m = 1200)
@@ -29,6 +30,9 @@ equity_manifest <- function(paths, dir) {
 equity_input_paths <- function(raw = FALSE) {
   paths <- c("data/processed/census/da_accessibility.csv",
     "data/processed/census/da_accessibility.gpkg", "data/processed/census/stop_to_da.csv",
+    "data/processed/accessibility/da_accessibility.csv",
+    "data/processed/accessibility/da_accessibility_all_das.csv",
+    "data/processed/accessibility/model_definition.csv", "R/lib/final_accessibility.R",
     unname(equity_network_inputs),
     unlist(lapply(equity_config$cities, function(city) {
       file.path("data/processed/merged", paste0(city, "_",
@@ -104,6 +108,9 @@ equity_prepare <- function() {
         published_max_abs_error = err, system_nodes = nrow(net$nodes),
         weekday_destination_base = nrow(wk$nodes))
     }
+    # Recalculation is a validation, not a competing baseline: consume Mridul's
+    # versioned primary values and explicit out-of-scope NA values for analysis.
+    x <- apply_final_accessibility_handoff(x)
     own <- x[x$in_system, ]
     retention <- sum(own$population * own$sunday_exchange_fixed) /
       sum(own$population * own$weekday_exchange_fixed)

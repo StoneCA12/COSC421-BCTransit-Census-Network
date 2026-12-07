@@ -25,7 +25,7 @@
 "redundancy","Independent cycles per 100 stops","more redundant","vernon",14.1791044776119,3
 "redundancy","Meshedness (alpha index)","more redundant","kelowna",0.178508514386377,1
 "redundancy","Meshedness (alpha index)","more redundant","kamloops",0.171536286522149,2
-"redundancy","Meshedness (alpha index)","more redundant","vernon",0.0715630885122411,3
+"redundancy","Meshedness (alpha index)","more redundant","vernon",0.071563088512241,3
 "redundancy","Stops in the largest biconnected block","more redundant","kelowna",0.812646370023419,1
 "redundancy","Stops in the largest biconnected block","more redundant","kamloops",0.74484052532833,2
 "redundancy","Stops in the largest biconnected block","more redundant","vernon",0.477611940298507,3
@@ -47,12 +47,12 @@
 "connectivity","Reachable stop pairs, exchange-linked","more connected","kelowna",1,1
 "connectivity","Reachable stop pairs, exchange-linked","more connected","kamloops",0.992505889489201,3
 "connectivity","Reachable stop pairs, exchange-linked","more connected","vernon",1,1
-"connectivity","Mean travel time between connected stops (min)","less efficient","kelowna",39.1253036907363,3
+"connectivity","Mean travel time between connected stops (min)","less efficient","kelowna",39.1253036907371,3
 "connectivity","Mean travel time between connected stops (min)","less efficient","kamloops",31.7705094114836,1
 "connectivity","Mean travel time between connected stops (min)","less efficient","vernon",36.2689340061018,2
-"connectivity","Global efficiency (1/h)","more efficient","kelowna",2.44401364388087,3
-"connectivity","Global efficiency (1/h)","more efficient","kamloops",3.17671501788455,1
-"connectivity","Global efficiency (1/h)","more efficient","vernon",3.01448589644238,2
+"connectivity","Global efficiency (1/h)","more efficient","kelowna",2.44401364388091,3
+"connectivity","Global efficiency (1/h)","more efficient","kamloops",3.1767150178845,1
+"connectivity","Global efficiency (1/h)","more efficient","vernon",3.01448589644235,2
 "Sunday outcome","Scheduled trips kept","more retained","kelowna",0.421286031042129,3
 "Sunday outcome","Scheduled trips kept","more retained","kamloops",0.43857634902411,2
 "Sunday outcome","Scheduled trips kept","more retained","vernon",0.464516129032258,1
@@ -77,9 +77,9 @@
 "Sunday outcome","Accessibility kept (03 as published)","more retained","kelowna",0.333169115581567,3
 "Sunday outcome","Accessibility kept (03 as published)","more retained","kamloops",0.552491187126965,2
 "Sunday outcome","Accessibility kept (03 as published)","more retained","vernon",0.719943000556021,1
-"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kelowna",0.447085449569266,3
-"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kamloops",0.528605289939145,2
-"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","vernon",0.588594677186529,1
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kelowna",0.447085449569271,3
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","kamloops",0.528605289939166,2
+"Sunday outcome","Accessibility kept (system, fixed denominator, exchange-linked)","more retained","vernon",0.588594677186518,1
 "Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","kelowna",0.103337021182931,2
 "Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","kamloops",0,1
 "Sunday outcome","Residents with weekday access losing all access (exchange-linked)","more degraded","vernon",0.161634821774165,3

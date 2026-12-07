@@ -12,6 +12,8 @@ Representative dates: Tuesday 2026-11-17 and Sunday 2026-11-15. Census populatio
 
 ## Common definitions and connection to the network results
 
+The versioned primary baseline is **exchange_fixed_v1**, read from `data/processed/accessibility/da_accessibility.csv`. The equity and scenario workflows validate their independent reconstruction and consume that handoff; out-of-scope DAs have NA primary scores and are excluded through `in_system`. The original 03 scores remain a separately named sensitivity. See `report/accessibility_handoff.md` for the complete contract.
+
 The main index is the network workstream's **exchange_fixed** definition: sum `F × R × exp(-distance/400)` over stops within 800 m of each DA's point-on-surface. `F` is the maximum incoming/outgoing **bus** frequency; walking links contribute no frequency. `R` is outward reachable destinations divided by **weekday system stops minus one** on both days. The fixed base counts destinations lost on Sunday and stays fixed under the improvements.
 
 Exchange bays with the same exchange name are linked in both directions within 200 m, at 1.2 m/s. These links represent existing transfer opportunities and are part of every baseline and comparator; they are not a zero-cost RQ5 improvement. Each system is the largest weak component of its weekday exchange-linked graph. This retains all Kelowna and Kamloops stops and excludes the separate Shuswap component from Vernon (268 weekday / 231 Sunday stops). The DA footprint remains fixed across all RQ5 comparisons.
